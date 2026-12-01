@@ -1,0 +1,83 @@
+==============================================================================
+DAILY REVIEW - 2026-11-30
+==============================================================================
+
+OCTOBER GOAL:
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-01: $98,438.32  (-1.56%, -31% of the way)
+  Peak $99,999.88, now -1.56% from peak
+  Goal window closed $6,561.68 short.
+
+TRADES CLOSED:
+  Since 2026-11-30: no closed trades yet
+  October to date: 12 closed, 2 profitable / 10 not (17% win rate), net $-1,599.29
+    avg win  $+181.04
+    avg loss $-196.14
+    profit factor 0.18 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+
+PREDICTIONS:
+Predictions graded today: 10
+Correct: 2/10 = 20%
+Baseline 'always up': 80%
+Your edge vs always_up: -60%
+
+CORRECT (2):
+  MSFT   called down@50%  -> down (-1.32%)
+    Close $492.66 is below SMA20 ($514.66) and SMA50 ($518.63), with SMA20 below SMA
+  TSLA   called up  @52%  -> up   (+3.29%)
+    Close $400.30 is above SMA20 ($382.00) and SMA50 ($377.86), with SMA20 above SMA
+
+WRONG (8):
+  AAPL   called up  @52%  -> down (-1.67%)
+    Signals: close_above_sma20, close_above_sma50, sma20_above_sma50
+    Close $358.57 is above SMA20 ($349.14) and SMA50 ($343.33), with SMA20 above SMA
+  AMZN   called down@50%  -> up   (+1.54%)
+    Signals: close_below_sma20, close_below_sma50, sma20_above_sma50
+    Close $254.21 is below SMA20 ($257.74) and SMA50 ($255.20) even though SMA20 sit
+  GOOGL  called down@50%  -> up   (+7.35%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    Close $274.71 is below SMA20 ($282.61) and SMA50 ($316.79), with SMA20 below SMA
+  META   called down@50%  -> up   (+0.39%)
+    Signals: close_above_sma20, close_below_sma50, sma20_below_sma50
+    Close $630.00 is above SMA20 ($615.61) but below SMA50 ($671.38), with SMA20 bel
+  NVDA   called down@50%  -> up   (+1.19%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    Close $150.60 is below SMA20 ($169.34) and SMA50 ($202.30), with SMA20 below SMA
+  QQQ    called down@50%  -> up   (+1.11%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    Close $650.80 is below SMA20 ($663.63) and SMA50 ($705.74), with SMA20 below SMA
+  SMH    called down@50%  -> up   (+2.23%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    Close $438.63 is below SMA20 ($470.41) and SMA50 ($538.64), with SMA20 below SMA
+  SPY    called down@50%  -> up   (+0.45%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    Close $728.86 is below SMA20 ($738.40) and SMA50 ($757.26), with SMA20 below SMA
+
+WHAT WENT WELL:
+  Most reliable signals today:
+    - close_below_sma20: 1/2 correct predictions
+    - close_below_sma50: 1/2 correct predictions
+    - sma20_below_sma50: 1/2 correct predictions
+
+WHAT WENT WRONG:
+  Signals that led to misses:
+    - close_below_sma50: 7/8 wrong predictions
+    - close_below_sma20: 6/8 wrong predictions
+    - sma20_below_sma50: 6/8 wrong predictions
+  Biggest magnitude misses:
+    - SMH: called down, actual up (+2.23%)
+    - GOOGL: called down, actual up (+7.35%)
+
+==============================================================================
