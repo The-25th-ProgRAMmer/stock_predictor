@@ -575,7 +575,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "rating_change",
+          "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
+          "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d",
+          "created_at": "2026-12-01T11:32:31Z"
+        }
+      ]
     },
     "TSLA": {
       "latest_close": 413.46,
@@ -753,18 +760,18 @@
     },
     "bonds": {
       "TLT": {
-        "close": 81.49,
-        "pct_1d": 0.16,
-        "pct_5d": 0.074,
-        "vs_sma20_pct": 0.58,
+        "close": 81.16,
+        "pct_1d": 0.148,
+        "pct_5d": 0.062,
+        "vs_sma20_pct": 0.57,
         "rsi14": 56.2
       },
       "IEF": {
-        "close": 91.63,
+        "close": 91.32,
         "pct_1d": -0.044,
         "pct_5d": 0.0,
         "vs_sma20_pct": 0.44,
-        "rsi14": 58.7
+        "rsi14": 58.6
       }
     },
     "credit": {
@@ -903,7 +910,7 @@
       "SPY_realized_vol_20d_annualized_pct": 31.53
     },
     "correlations_20d_vs_SPY": {
-      "TLT": -0.159,
+      "TLT": -0.161,
       "GLD": 0.537,
       "HYG": 0.643,
       "UUP": 0.14
@@ -926,11 +933,151 @@
       "symbols": [
         "AMZN"
       ],
-      "headline": "Teamsters Organize Rallies at Amazon Facilities on Cyber Monday",
-      "summary": "Teamsters union members held rallies at Amazon facilities in Los Angeles and Chicago on Cyber Monday to demand union recognition and improved working conditions.",
+      "headline": "OptiSigns Collaborates with Amazon for New Signage Display",
+      "summary": "OptiSigns announced a partnership with Amazon to support the new Amazon Signage Display, a 55-inch 4K screen with an integrated media player.",
       "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261130ph08575/amazon-teamsters-take-action-on-cyber-monday",
-      "created_at": "2026-11-30T21:31:40Z"
+      "url": "https://www.prnewswire.com/news-releases/optisigns-and-amazon-signage-announce-hardware-and-software-partnership-302954333.html",
+      "created_at": "2026-12-01T20:01:32Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Announces Upcoming Launch of Social Event App 'IRL'",
+      "summary": "Meta is developing a new social application called IRL, designed to help users discover local events and coordinate plans with friends.",
+      "source": "fiscal.ai",
+      "url": "https://newsfilter.io/articles/metas-next-social-app-irl-is-designed-to-get-people-offline-ba3a0a97f49c59fab29253d8973cf780",
+      "created_at": "2026-12-01T19:02:15Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration",
+      "summary": "Meta and Mercedes-Benz Group AG have entered into a strategic partnership to integrate Meta's AI glasses technology into the in-vehicle experience.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lgtro0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FNVDY-US%2Fcommunity%22%7D",
+      "created_at": "2026-12-01T19:02:15Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Launches (RED) Donation Campaign for World AIDS Day",
+      "summary": "Apple is donating $5 to the Global Fund for every purchase made with Apple Pay at Apple Stores through December 4, 2026.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261201dc09380/red-marks-20-years-in-the-fight-against-aids-on-world-aids-day-the-end-starts-now",
+      "created_at": "2026-12-01T19:01:35Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Unveils New AI-Powered Bugfinder Service",
+      "summary": "Amazon Web Services introduced a new service, Project C2, designed to identify software bugs and errors using simple prompts.",
+      "source": "fiscal.ai",
+      "url": "https://www.manilatimes.net/2026/12/02/business/foreign-business/amazon-unveils-software-bugfinder-service/2481430",
+      "created_at": "2026-12-01T19:01:31Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
+      "summary": "Expensify has launched a direct integration with Microsoft Dynamics 365 Business Central to enable automated expense and card transaction synchronization.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1lgrhtg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FSMCZ-US%22%7D",
+      "created_at": "2026-12-01T16:02:02Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe",
+      "summary": "Tesla reported varied vehicle registration figures across major European markets in November 2026, with significant growth in France and declines in Norway.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/tesla-november-registrations-increase-in-france-sweden-denmark-fall-in-norway-ce7851dfda8df221",
+      "created_at": "2026-12-01T16:02:01Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "iVisa Partners with Amazon to Offer Travel Document Services",
+      "summary": "iVisa has launched a collaboration with Amazon to allow customers to purchase visas and travel documents directly through Amazon's U.S. online store.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413001/0/en/ivisa-collaborates-with-amazon-to-bring-visas-and-travel-documents-to-amazon-s-online-store.html",
+      "created_at": "2026-12-01T14:31:35Z"
+    },
+    {
+      "symbols": [
+        "QQQ"
+      ],
+      "headline": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project",
+      "summary": "Questcorp Mining Inc. and partner Riverside Resources have initiated Phase 2B drilling at the Luis Hill area of the La Union Project in Sonora, Mexico.",
+      "source": "fiscal.ai",
+      "url": "https://juniorminingstocks.org/drilling-updates/",
+      "created_at": "2026-12-01T14:04:55Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+      "summary": "NVIDIA is working with supply chain partners to expand U.S. production of computing systems and components while launching new workforce training programs.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
+      "created_at": "2026-12-01T12:31:32Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
+      "summary": "Scotiabank analyst Nat Schindler upgraded Meta Platforms, Inc. from \"Sector Perform\" to \"Sector Outperform\" and increased the price target to $750.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d",
+      "created_at": "2026-12-01T11:32:31Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+      "summary": "NVIDIA unveiled new infrastructure and software, including the Groq 3 LPX platform and Vera RTX PRO Server, to enhance the performance and governance of AI agents.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+      "created_at": "2026-12-01T11:31:51Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+      "summary": "NVIDIA announced the NVIDIA Space Computing platform, featuring Kyber Galaxy AI infrastructure designed for orbital data centers in partnership with SpaceX.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html",
+      "created_at": "2026-12-01T11:31:51Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Updates Legal Complaint Against OpenAI",
+      "summary": "Apple has expanded its legal action against OpenAI, alleging the theft of at least 481 trade secrets related to hardware development.",
+      "source": "fiscal.ai",
+      "url": "https://www.milanofinanza.it/news/apple-si-scalda-la-battaglia-legale-con-openai-la-mela-accusa-la-madre-di-chatgpt-di-furto-di-segreti-202612011043421658",
+      "created_at": "2026-12-01T11:31:30Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
+      "summary": "Persistent Systems and Microsoft have collaborated on a new Forward Deployed Engineering (FDE) program designed to accelerate the deployment of enterprise-grade AI solutions on Microsoft Azure.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry-to-accelerate-enterprise-agentic-ai-adoption-302953789.html",
+      "created_at": "2026-12-01T11:31:27Z"
     },
     {
       "symbols": [
@@ -944,16 +1091,6 @@
     },
     {
       "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA Announces Massive AI Infrastructure Buildout in Israel",
-      "summary": "NVIDIA is collaborating with partners to deploy over 200,000 GPUs across new AI factories in Israel, with infrastructure coming online in phases through 2030.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1006162635/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
-      "created_at": "2026-11-30T19:01:22Z"
-    },
-    {
-      "symbols": [
         "AAPL"
       ],
       "headline": "Apple Partners with Global News Publishers for Siri AI",
@@ -961,66 +1098,6 @@
       "source": "fiscal.ai",
       "url": "https://newsfilter.io/articles/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful-fdf04d1f26355b63a06bf4de40250729",
       "created_at": "2026-11-30T16:01:57Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Launches New (RED) Collection for World AIDS Day",
-      "summary": "Apple introduced a new (RED) product collection, including updated HomePod, Apple Watch, AirTag, and AirPods models, to commemorate 20 years of partnership with (RED) in the fight against AIDS.",
-      "source": "fiscal.ai",
-      "url": "https://www.streetinsider.com/news.php?id=27411192&classic=1",
-      "created_at": "2026-11-30T16:01:57Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
-      "summary": "eGain Corporation announced the integration of its AI Knowledge Hub with Amazon Bedrock and Amazon Quick to enhance enterprise AI assistant capabilities.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html",
-      "created_at": "2026-11-30T16:01:32Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Serve Robotics Expands Collaboration with NVIDIA",
-      "summary": "Serve Robotics has announced an expansion of its work with NVIDIA, focusing on autonomous vehicle connectivity and closed-loop simulation testing for robotics.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411879/0/en/serve-robotics-advances-physical-ai-services-with-nvidia.html",
-      "created_at": "2026-11-30T16:01:31Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation",
-      "summary": "TierPoint has achieved the Microsoft Azure Expert Managed Services Provider (MSP) designation and expanded its managed services for Azure Site Recovery.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411960/0/en/tierpoint-earns-azure-expert-msp-designation-expands-azure-managed-services.html",
-      "created_at": "2026-11-30T14:31:28Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Densitas Launches radVox\u00ae Assist for Dragon Copilot on Microsoft Marketplace",
-      "summary": "Densitas has made its radVox\u00ae Assist application available on the Microsoft Marketplace, integrating breast density reporting tools with Microsoft Dragon Copilot.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/densitas-radvox-assist-now-available-in-the-microsoft-marketplace-302951343.html",
-      "created_at": "2026-11-30T14:31:28Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA Expands National Security and Export Control Compliance Programs",
-      "summary": "NVIDIA has announced an expansion of its national security and export control compliance programs to strengthen oversight of its technology deployment and sales.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411956/0/en/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.html",
-      "created_at": "2026-11-30T14:31:21Z"
     },
     {
       "symbols": [
@@ -1041,26 +1118,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/tesla-ceo-elon-musk-s-compensation-package-to-see-opposition-vote-by-norway-wealth-fund-ce7851dedc8df621",
       "created_at": "2026-11-30T12:32:17Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Unveils AWS Quick AI-Powered Productivity Suite",
-      "summary": "Amazon Web Services (AWS) introduced \"AWS Quick,\" a new suite of AI-powered productivity applications including word processing and spreadsheet tools, during the AWS re:Invent conference.",
-      "source": "fiscal.ai",
-      "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
-      "created_at": "2026-11-30T11:31:29Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Commits to Simplifying Illegal Content Reporting for EU Users",
-      "summary": "Meta Platforms has agreed to update its reporting mechanisms in the European Union to make it easier for users to flag suspected illegal content, aligning with Digital Services Act requirements.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/eu-says-meta-agreed-to-make-it-easier-to-flag-suspected-illegal-content-ce7851dedc8bf32d",
-      "created_at": "2026-11-30T11:31:24Z"
     }
   ]
 }
