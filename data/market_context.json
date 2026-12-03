@@ -225,7 +225,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
+          "url": "https://glenbrook.com/payments-news/all-payments-news/",
+          "created_at": "2026-12-03T11:31:33Z"
+        }
+      ]
     },
     "MSFT": {
       "latest_close": 476.65,
@@ -512,7 +519,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+          "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d",
+          "created_at": "2026-12-03T13:01:49Z"
+        }
+      ]
     },
     "META": {
       "latest_close": 646.37,
@@ -931,23 +945,143 @@
   "news": [
     {
       "symbols": [
+        "META"
+      ],
+      "headline": "Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI",
+      "summary": "Zocdoc has announced an integration with Meta's AI agent, Muse, allowing users to book healthcare appointments directly through the AI.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/zocdoc-brings-seamless-reliable-appointment-booking-to-muse-from-meta-302957024.html",
+      "created_at": "2026-12-03T20:01:20Z"
+    },
+    {
+      "symbols": [
         "AAPL"
       ],
-      "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
-      "summary": "Apple retail stores are reportedly experiencing shortages of screens and other repair components for the iPhone Duo model.",
+      "headline": "Apple Announces Winners of the 2026 App Store Awards",
+      "summary": "Apple has officially named the 17 winners of the 2026 App Store Awards, recognizing apps and games for their technical excellence, design, and impact.",
       "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/apple-stores-run-short-of-iphone-duo-screens-repair-parts-ce7851dcd08bfe23",
-      "created_at": "2026-12-03T01:01:41Z"
+      "url": "https://www.barchart.com/press-releases/9120501/apple-reveals-the-winners-of-the-2026-app-store-awards",
+      "created_at": "2026-12-03T14:32:34Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities",
+      "summary": "Ambetter Health, a product of Centene Corporation, has launched a collaboration allowing eligible members to earn an Amazon Prime membership by completing qualifying wellness activities.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261203cg11092/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities",
+      "created_at": "2026-12-03T14:31:28Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+      "summary": "New reports indicate that NVIDIA previously agreed to restrict certain technology access in the U.S. to secure Chinese regulatory approval for its acquisition of Mellanox Technologies.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d",
+      "created_at": "2026-12-03T13:01:49Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year",
+      "summary": "Tesla saw a significant surge in new vehicle registrations in Germany during November, outperforming the broader market.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.net/nachricht/aktien/deutscher-automarkt-waechst-im-november-um-4-4-prozent-16099994",
+      "created_at": "2026-12-03T13:01:26Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
+      "summary": "AWS has announced an expanded AI strategy featuring new collaborations with OpenAI and Anthropic, including the introduction of GPT-6 Cyber on Amazon Bedrock.",
+      "source": "fiscal.ai",
+      "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
+      "created_at": "2026-12-03T13:01:17Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
+      "summary": "CGI and Microsoft have entered a strategic collaboration to further develop the Azure Trusted Research Environment (TRE) accelerator for secure data analysis.",
+      "source": "fiscal.ai",
+      "url": "https://technologymagazine.com/news/how-cgi-is-strengthening-nhs-data-access-with-microsoft",
+      "created_at": "2026-12-03T13:01:15Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla Scraps Plan for New AI Chip for Full Self-Driving",
+      "summary": "Tesla has reportedly cancelled its AI4.5\u8f66\u8f7d (in-vehicle) chip project due to memory bandwidth limitations.",
+      "source": "fiscal.ai",
+      "url": "https://ca.marketscreener.com/news/tesla-scraps-plan-for-new-ai-chip-to-power-full-self-driving-ce7851ddda89f52d",
+      "created_at": "2026-12-03T11:32:09Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Snowflake Expands Partnership with Microsoft",
+      "summary": "Snowflake has significantly increased its multi-year commitment to Microsoft Azure infrastructure to support growing demand for enterprise data and AI workloads.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/snowflake-expands-microsoft-partnership-with-multibillion-dollar-azure-commitment",
+      "created_at": "2026-12-03T11:32:07Z"
     },
     {
       "symbols": [
         "META"
       ],
-      "headline": "Meta Promotes AI-Powered Glasses for Holiday Season",
-      "summary": "Meta is highlighting its AI-integrated eyewear lineup as a primary consumer offering for the 2026 holiday season.",
+      "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
+      "summary": "The European Commission has stated that Meta may be in violation of the Digital Services Act due to its handling of scam advertisements on Facebook and Instagram.",
       "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414404/0/en/tackle-holiday-gifting-with-wearable-tech-designed-for-every-lifestyle.html",
-      "created_at": "2026-12-03T00:01:39Z"
+      "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426",
+      "created_at": "2026-12-03T11:31:47Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
+      "summary": "The U.S. Court of Appeals for the Ninth Circuit has denied Apple's request to appeal the class certification in a multibillion-dollar antitrust lawsuit regarding its mobile wallet market.",
+      "source": "fiscal.ai",
+      "url": "https://glenbrook.com/payments-news/all-payments-news/",
+      "created_at": "2026-12-03T11:31:33Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
+      "summary": "Apple, alongside other major technology companies, issued a joint statement supporting U.S. government guidance to accelerate the migration to Post-Quantum Cryptography (PQC) standards.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/marketwatch/20261203131/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger",
+      "created_at": "2026-12-03T11:31:33Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Teamsters Organize Protest at Amazon Chicago Facility",
+      "summary": "Teamsters union members and elected officials are scheduled to protest at Amazon's DXH5 facility in Chicago to demand union recognition and collective bargaining.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261202ph11215/teamsters-to-protest-amazon-in-chicago",
+      "created_at": "2026-12-03T03:01:30Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines",
+      "summary": "Meta has partnered with Smart Communications to allow international travelers to purchase and install data-only eSIMs directly through the WhatsApp application.",
+      "source": "fiscal.ai",
+      "url": "https://www.manilatimes.net/2026/12/03/business/sunday-business-it/meta-smart-to-offer-whatsapp-esims-to-philippine-visitors/2482582/amp",
+      "created_at": "2026-12-03T03:01:25Z"
     },
     {
       "symbols": [
@@ -971,26 +1105,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon MGM Theatrical Receives OOH Media Plan Award",
-      "summary": "Amazon MGM Theatrical and Canvas Worldwide were recognized at the 2026 OOH Media Plan Awards for their marketing campaign for the film \"Project Hail Mary.\"",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414249/0/en/amazon-mgm-theatrical-and-canvas-worldwide-take-top-honors-at-oaaa-s-2026-ooh-media-plan-awards-for-project-hail-mary-campaign.html",
-      "created_at": "2026-12-03T00:01:22Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language",
-      "summary": "Business Iceland and the nonprofit AI Iceland have launched a campaign urging Apple to incorporate the Icelandic language into its iOS operating system.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/iceland-calls-on-us-tech-companies-to-help-preserve-icelandic-302955720.html",
-      "created_at": "2026-12-03T00:01:20Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "Tesla to Expand Cybercab Robotaxi Service to Miami",
@@ -1008,106 +1122,6 @@
       "source": "fiscal.ai",
       "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence",
       "created_at": "2026-12-02T21:31:37Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Implements Workforce Reductions",
-      "summary": "Amazon has confirmed a new round of job cuts affecting hundreds of employees across various units, including books, Kindle, Amazon Business, and human resources.",
-      "source": "fiscal.ai",
-      "url": "https://www.manilatimes.net/2026/12/03/business/foreign-business/amazon-cuts-more-jobs-as-it-hosts-weeklong-show/2482325",
-      "created_at": "2026-12-02T20:02:07Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
-      "summary": "Amazon Web Services and OpenAI have expanded their partnership to enhance cyber defense capabilities and support AI deployment.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
-      "created_at": "2026-12-02T20:02:07Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
-      "summary": "Meta Platforms is reportedly in advanced discussions to lease artificial intelligence chips from a venture backed by Google and Blackstone.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-nearing-deal-to-rent-ai-chips-from-google-blackstone-venture-ce7851dcd189f52d",
-      "created_at": "2026-12-02T20:01:50Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Lunit FMS Now Available on Microsoft Marketplace",
-      "summary": "Healthcare organizations can now access Lunit's AI-powered radiology foundation models through the Microsoft Marketplace.",
-      "source": "fiscal.ai",
-      "url": "https://en.prnasia.com/releases/global/lunit-fms-now-available-in-the-microsoft-marketplace-558987.shtml",
-      "created_at": "2026-12-02T20:01:24Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
-      "summary": "ALICE has released seven new evaluation datasets as part of the open Model Risk Bench, developed in collaboration with NVIDIA and partners.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html",
-      "created_at": "2026-12-02T20:01:21Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features",
-      "summary": "Meta has updated its Facebook Dating service to include deeper integration with Instagram and new AI-powered dating assistant features.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-platforms-deepens-instagram-link-in-facebook-dating-adds-ai-dating-assistant-features-ce7851dcde81f126",
-      "created_at": "2026-12-02T19:02:22Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Evaluates Energy Investments in Mexico for Data Center Operations",
-      "summary": "Microsoft is exploring potential energy investments in Mexico to support the power requirements of its expanding data center infrastructure.",
-      "source": "fiscal.ai",
-      "url": "https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/",
-      "created_at": "2026-12-02T19:01:32Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
-      "summary": "A joint venture between Tesla and SpaceX has reportedly delayed the delivery of chipmaking machinery from ASML until 2027.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325",
-      "created_at": "2026-12-02T16:02:16Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Reports Decline in China-Made EV Sales for November",
-      "summary": "Tesla's sales of China-manufactured electric vehicles experienced a year-on-year decline of 1.1% in November 2026.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523",
-      "created_at": "2026-12-02T14:32:23Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-      "summary": "Apple has successfully overturned a $502 million patent infringement award in a legal dispute with Optis in the United Kingdom.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/apple-wins-appeal-against-502-million-patent-fee-in-optis-dispute-ce7851dcda81f520",
-      "created_at": "2026-12-02T11:31:57Z"
     }
   ]
 }
