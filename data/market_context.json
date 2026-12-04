@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-02",
-  "for_date": "2026-12-03",
+  "as_of": "2026-12-03",
+  "for_date": "2026-12-04",
   "anchor": "SPY",
   "targets": [
     "SPY",
@@ -18,31 +18,23 @@
   "missing_symbols": [],
   "target_data": {
     "SPY": {
-      "latest_close": 738.85,
-      "prev_close": 739.16,
-      "prev_day_direction": "down",
-      "prev_day_pct": -0.043,
-      "pct_5d": 2.773,
-      "pct_20d": -2.059,
+      "latest_close": 739.03,
+      "prev_close": 738.85,
+      "prev_day_direction": "up",
+      "prev_day_pct": 0.025,
+      "pct_5d": 3.111,
+      "pct_20d": -3.613,
       "indicators": {
-        "sma20": 735.8,
-        "sma50": 755.29,
-        "close_vs_sma20_pct": 0.414,
-        "close_vs_sma50_pct": -2.177,
+        "sma20": 734.41,
+        "sma50": 754.71,
+        "close_vs_sma20_pct": 0.629,
+        "close_vs_sma50_pct": -2.078,
         "sma20_vs_sma50": "below",
-        "rsi14": 49.44,
-        "macd_hist": 1.9459,
-        "atr14_pct_of_close": 2.099
+        "rsi14": 49.6,
+        "macd_hist": 2.4813,
+        "atr14_pct_of_close": 2.084
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 731.75,
-          "h": 735.73,
-          "l": 728.95,
-          "c": 732.13,
-          "v": 1620279
-        },
         {
           "t": "2026-12-01",
           "o": 735.55,
@@ -58,6 +50,14 @@
           "l": 736.77,
           "c": 738.85,
           "v": 883412
+        },
+        {
+          "t": "2026-12-03",
+          "o": 733.13,
+          "h": 740.7,
+          "l": 733.0,
+          "c": 739.03,
+          "v": 829163
         }
       ],
       "signal": {
@@ -71,16 +71,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 735.8,
-          "sma50": 755.29,
-          "sma50_slope_10d_pct": -0.998,
-          "rsi14": 49.4,
-          "stretch_atr_from_sma20": 0.2,
-          "relative_volume_20d": 0.51,
-          "up_down_volume_ratio_20d": 0.58,
+          "sma20": 734.41,
+          "sma50": 754.71,
+          "sma50_slope_10d_pct": -0.995,
+          "rsi14": 49.6,
+          "stretch_atr_from_sma20": 0.3,
+          "relative_volume_20d": 0.49,
+          "up_down_volume_ratio_20d": 0.53,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": -2.06,
+          "pct_20d": -3.61,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -88,31 +88,23 @@
       "material_news": []
     },
     "QQQ": {
-      "latest_close": 666.21,
-      "prev_close": 670.16,
-      "prev_day_direction": "down",
-      "prev_day_pct": -0.589,
-      "pct_5d": 4.402,
-      "pct_20d": -2.788,
+      "latest_close": 672.1,
+      "prev_close": 666.21,
+      "prev_day_direction": "up",
+      "prev_day_pct": 0.883,
+      "pct_5d": 6.022,
+      "pct_20d": -2.832,
       "indicators": {
-        "sma20": 660.5,
-        "sma50": 701.44,
-        "close_vs_sma20_pct": 0.865,
-        "close_vs_sma50_pct": -5.022,
+        "sma20": 659.52,
+        "sma50": 700.06,
+        "close_vs_sma20_pct": 1.907,
+        "close_vs_sma50_pct": -3.994,
         "sma20_vs_sma50": "below",
-        "rsi14": 48.48,
-        "macd_hist": 3.6074,
-        "atr14_pct_of_close": 3.146
+        "rsi14": 50.39,
+        "macd_hist": 4.5502,
+        "atr14_pct_of_close": 3.091
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 655.76,
-          "h": 661.74,
-          "l": 653.45,
-          "c": 658.03,
-          "v": 636002
-        },
         {
           "t": "2026-12-01",
           "o": 661.46,
@@ -128,6 +120,14 @@
           "l": 662.04,
           "c": 666.21,
           "v": 318006
+        },
+        {
+          "t": "2026-12-03",
+          "o": 664.52,
+          "h": 675.45,
+          "l": 663.46,
+          "c": 672.1,
+          "v": 403105
         }
       ],
       "signal": {
@@ -141,16 +141,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 660.5,
-          "sma50": 701.44,
-          "sma50_slope_10d_pct": -1.948,
-          "rsi14": 48.5,
-          "stretch_atr_from_sma20": 0.27,
-          "relative_volume_20d": 0.4,
-          "up_down_volume_ratio_20d": 0.72,
+          "sma20": 659.52,
+          "sma50": 700.06,
+          "sma50_slope_10d_pct": -1.988,
+          "rsi14": 50.4,
+          "stretch_atr_from_sma20": 0.61,
+          "relative_volume_20d": 0.52,
+          "up_down_volume_ratio_20d": 0.69,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": -2.79,
+          "pct_20d": -2.83,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -158,31 +158,23 @@
       "material_news": []
     },
     "AAPL": {
-      "latest_close": 351.07,
-      "prev_close": 351.17,
+      "latest_close": 346.83,
+      "prev_close": 351.07,
       "prev_day_direction": "down",
-      "prev_day_pct": -0.027,
-      "pct_5d": -0.893,
-      "pct_20d": 5.921,
+      "prev_day_pct": -1.209,
+      "pct_5d": -2.461,
+      "pct_20d": -0.704,
       "indicators": {
-        "sma20": 351.16,
-        "sma50": 344.15,
-        "close_vs_sma20_pct": -0.023,
-        "close_vs_sma50_pct": 2.013,
+        "sma20": 351.03,
+        "sma50": 344.35,
+        "close_vs_sma20_pct": -1.197,
+        "close_vs_sma50_pct": 0.72,
         "sma20_vs_sma50": "above",
-        "rsi14": 52.43,
-        "macd_hist": -0.4268,
-        "atr14_pct_of_close": 1.965
+        "rsi14": 47.91,
+        "macd_hist": -0.8152,
+        "atr14_pct_of_close": 2.039
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 358.99,
-          "h": 359.38,
-          "l": 352.21,
-          "c": 352.57,
-          "v": 1691248
-        },
         {
           "t": "2026-12-01",
           "o": 350.88,
@@ -198,6 +190,14 @@
           "l": 349.46,
           "c": 351.07,
           "v": 1018433
+        },
+        {
+          "t": "2026-12-03",
+          "o": 348.48,
+          "h": 348.57,
+          "l": 343.73,
+          "c": 346.83,
+          "v": 1060081
         }
       ],
       "signal": {
@@ -211,16 +211,16 @@
           "sma20_vs_sma50": 1
         },
         "evidence": {
-          "sma20": 351.16,
-          "sma50": 344.15,
-          "sma50_slope_10d_pct": 1.159,
-          "rsi14": 52.4,
-          "stretch_atr_from_sma20": -0.01,
-          "relative_volume_20d": 0.66,
-          "up_down_volume_ratio_20d": 0.76,
+          "sma20": 351.03,
+          "sma50": 344.35,
+          "sma50_slope_10d_pct": 0.999,
+          "rsi14": 47.9,
+          "stretch_atr_from_sma20": -0.59,
+          "relative_volume_20d": 0.72,
+          "up_down_volume_ratio_20d": 0.59,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": 5.92,
+          "pct_20d": -0.7,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -235,31 +235,23 @@
       ]
     },
     "MSFT": {
-      "latest_close": 476.65,
-      "prev_close": 475.29,
-      "prev_day_direction": "up",
-      "prev_day_pct": 0.288,
-      "pct_5d": -3.929,
-      "pct_20d": -8.307,
+      "latest_close": 467.13,
+      "prev_close": 476.65,
+      "prev_day_direction": "down",
+      "prev_day_pct": -1.997,
+      "pct_5d": -4.664,
+      "pct_20d": -15.832,
       "indicators": {
-        "sma20": 509.22,
-        "sma50": 517.59,
-        "close_vs_sma20_pct": -6.395,
-        "close_vs_sma50_pct": -7.909,
+        "sma20": 504.83,
+        "sma50": 516.94,
+        "close_vs_sma20_pct": -7.466,
+        "close_vs_sma50_pct": -9.635,
         "sma20_vs_sma50": "below",
-        "rsi14": 35.25,
-        "macd_hist": -3.6157,
-        "atr14_pct_of_close": 3.206
+        "rsi14": 31.83,
+        "macd_hist": -3.8732,
+        "atr14_pct_of_close": 3.304
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 493.91,
-          "h": 495.82,
-          "l": 485.81,
-          "c": 486.14,
-          "v": 1176981
-        },
         {
           "t": "2026-12-01",
           "o": 484.27,
@@ -275,6 +267,14 @@
           "l": 468.15,
           "c": 476.65,
           "v": 780502
+        },
+        {
+          "t": "2026-12-03",
+          "o": 469.61,
+          "h": 470.02,
+          "l": 465.59,
+          "c": 467.13,
+          "v": 876001
         }
       ],
       "signal": {
@@ -288,55 +288,40 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 509.22,
-          "sma50": 517.59,
-          "sma50_slope_10d_pct": -0.203,
-          "rsi14": 35.3,
-          "stretch_atr_from_sma20": -2.13,
-          "relative_volume_20d": 0.71,
-          "up_down_volume_ratio_20d": 0.63,
+          "sma20": 504.83,
+          "sma50": 516.94,
+          "sma50_slope_10d_pct": -0.393,
+          "rsi14": 31.8,
+          "stretch_atr_from_sma20": -2.44,
+          "relative_volume_20d": 0.84,
+          "up_down_volume_ratio_20d": 0.46,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -8.31,
+          "pct_20d": -15.83,
           "spy_regime": "below_sma50"
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "corporate",
-          "headline": "Microsoft Declares Quarterly Dividend",
-          "url": "https://www.prnewswire.com/news-releases/microsoft-announces-quarterly-dividend-302956002.html",
-          "created_at": "2026-12-03T00:01:32Z"
-        }
-      ]
+      "material_news": []
     },
     "GOOGL": {
-      "latest_close": 291.76,
-      "prev_close": 300.0,
+      "latest_close": 291.66,
+      "prev_close": 291.76,
       "prev_day_direction": "down",
-      "prev_day_pct": -2.743,
-      "pct_5d": 4.57,
-      "pct_20d": 4.237,
+      "prev_day_pct": -0.036,
+      "pct_5d": 6.837,
+      "pct_20d": 0.924,
       "indicators": {
-        "sma20": 285.0,
-        "sma50": 313.42,
-        "close_vs_sma20_pct": 2.374,
-        "close_vs_sma50_pct": -6.908,
+        "sma20": 285.13,
+        "sma50": 312.49,
+        "close_vs_sma20_pct": 2.289,
+        "close_vs_sma50_pct": -6.667,
         "sma20_vs_sma50": "below",
-        "rsi14": 48.95,
-        "macd_hist": 3.6325,
-        "atr14_pct_of_close": 4.266
+        "rsi14": 48.91,
+        "macd_hist": 3.6297,
+        "atr14_pct_of_close": 4.129
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 278.48,
-          "h": 295.74,
-          "l": 278.48,
-          "c": 294.89,
-          "v": 2033470
-        },
         {
           "t": "2026-12-01",
           "o": 295.26,
@@ -352,6 +337,14 @@
           "l": 290.81,
           "c": 291.76,
           "v": 1304867
+        },
+        {
+          "t": "2026-12-03",
+          "o": 290.06,
+          "h": 292.13,
+          "l": 288.8,
+          "c": 291.66,
+          "v": 857485
         }
       ],
       "signal": {
@@ -365,16 +358,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 285.0,
-          "sma50": 313.42,
-          "sma50_slope_10d_pct": -3.84,
-          "rsi14": 49.0,
+          "sma20": 285.13,
+          "sma50": 312.49,
+          "sma50_slope_10d_pct": -3.838,
+          "rsi14": 48.9,
           "stretch_atr_from_sma20": 0.54,
-          "relative_volume_20d": 0.87,
-          "up_down_volume_ratio_20d": 0.92,
+          "relative_volume_20d": 0.59,
+          "up_down_volume_ratio_20d": 0.76,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": 4.24,
+          "pct_20d": 0.92,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -382,31 +375,23 @@
       "material_news": []
     },
     "AMZN": {
-      "latest_close": 262.57,
-      "prev_close": 262.59,
+      "latest_close": 258.72,
+      "prev_close": 262.57,
       "prev_day_direction": "down",
-      "prev_day_pct": -0.008,
-      "pct_5d": 4.091,
-      "pct_20d": 4.726,
+      "prev_day_pct": -1.466,
+      "pct_5d": 5.89,
+      "pct_20d": -2.786,
       "indicators": {
-        "sma20": 260.07,
-        "sma50": 255.52,
-        "close_vs_sma20_pct": 0.963,
-        "close_vs_sma50_pct": 2.758,
+        "sma20": 259.7,
+        "sma50": 255.71,
+        "close_vs_sma20_pct": -0.376,
+        "close_vs_sma50_pct": 1.177,
         "sma20_vs_sma50": "above",
-        "rsi14": 53.82,
-        "macd_hist": 0.1518,
-        "atr14_pct_of_close": 3.9
+        "rsi14": 51.02,
+        "macd_hist": 0.1711,
+        "atr14_pct_of_close": 3.959
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 256.77,
-          "h": 261.19,
-          "l": 255.67,
-          "c": 258.13,
-          "v": 1439713
-        },
         {
           "t": "2026-12-01",
           "o": 254.19,
@@ -422,29 +407,37 @@
           "l": 260.89,
           "c": 262.57,
           "v": 1707059
+        },
+        {
+          "t": "2026-12-03",
+          "o": 258.13,
+          "h": 260.94,
+          "l": 255.19,
+          "c": 258.72,
+          "v": 1240754
         }
       ],
       "signal": {
         "direction": "up",
         "confidence": 52,
         "rule": "direction follows SMA trend alignment; tie -> up (base rate)",
-        "basis": "close above SMA20, above SMA50; SMA20 above SMA50 (net +3 of 3)",
+        "basis": "close below SMA20, above SMA50; SMA20 above SMA50 (net +1 of 3)",
         "trend_votes": {
-          "close_vs_sma20": 1,
+          "close_vs_sma20": -1,
           "close_vs_sma50": 1,
           "sma20_vs_sma50": 1
         },
         "evidence": {
-          "sma20": 260.07,
-          "sma50": 255.52,
-          "sma50_slope_10d_pct": 0.267,
-          "rsi14": 53.8,
-          "stretch_atr_from_sma20": 0.24,
-          "relative_volume_20d": 0.82,
-          "up_down_volume_ratio_20d": 0.96,
+          "sma20": 259.7,
+          "sma50": 255.71,
+          "sma50_slope_10d_pct": 0.22,
+          "rsi14": 51.0,
+          "stretch_atr_from_sma20": -0.1,
+          "relative_volume_20d": 0.64,
+          "up_down_volume_ratio_20d": 0.72,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": 4.73,
+          "pct_20d": -2.79,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -452,31 +445,23 @@
       "material_news": []
     },
     "NVDA": {
-      "latest_close": 151.83,
-      "prev_close": 156.5,
+      "latest_close": 150.5,
+      "prev_close": 151.83,
       "prev_day_direction": "down",
-      "prev_day_pct": -2.984,
-      "pct_5d": -2.19,
-      "pct_20d": -26.382,
+      "prev_day_pct": -0.876,
+      "pct_5d": 0.953,
+      "pct_20d": -24.694,
       "indicators": {
-        "sma20": 161.47,
-        "sma50": 197.64,
-        "close_vs_sma20_pct": -5.97,
-        "close_vs_sma50_pct": -23.178,
+        "sma20": 159.0,
+        "sma50": 196.14,
+        "close_vs_sma20_pct": -5.348,
+        "close_vs_sma50_pct": -23.271,
         "sma20_vs_sma50": "below",
-        "rsi14": 39.81,
-        "macd_hist": 1.6257,
-        "atr14_pct_of_close": 9.274
+        "rsi14": 39.35,
+        "macd_hist": 1.7653,
+        "atr14_pct_of_close": 8.462
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 147.07,
-          "h": 153.21,
-          "l": 146.66,
-          "c": 152.15,
-          "v": 5935869
-        },
         {
           "t": "2026-12-01",
           "o": 156.89,
@@ -492,6 +477,14 @@
           "l": 149.22,
           "c": 151.83,
           "v": 3085109
+        },
+        {
+          "t": "2026-12-03",
+          "o": 146.16,
+          "h": 152.32,
+          "l": 146.16,
+          "c": 150.5,
+          "v": 4675901
         }
       ],
       "signal": {
@@ -505,21 +498,27 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 161.47,
-          "sma50": 197.64,
-          "sma50_slope_10d_pct": -6.521,
-          "rsi14": 39.8,
-          "stretch_atr_from_sma20": -0.68,
-          "relative_volume_20d": 0.25,
+          "sma20": 159.0,
+          "sma50": 196.14,
+          "sma50_slope_10d_pct": -6.587,
+          "rsi14": 39.3,
+          "stretch_atr_from_sma20": -0.67,
+          "relative_volume_20d": 0.38,
           "up_down_volume_ratio_20d": 0.28,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": -26.38,
+          "pct_20d": -24.69,
           "spy_regime": "below_sma50"
         },
         "notes": []
       },
       "material_news": [
+        {
+          "event": "corporate",
+          "headline": "NVIDIA CEO Comments on New Chip Export Rules",
+          "url": "https://www.moomoo.com/news/post/1006590681/nvidia-ceo-huang-says-trump-s-new-chip-export-rules",
+          "created_at": "2026-12-03T21:31:25Z"
+        },
         {
           "event": "regulatory_legal",
           "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
@@ -529,31 +528,23 @@
       ]
     },
     "META": {
-      "latest_close": 646.37,
-      "prev_close": 648.19,
+      "latest_close": 627.4,
+      "prev_close": 646.37,
       "prev_day_direction": "down",
-      "prev_day_pct": -0.281,
-      "pct_5d": 9.573,
-      "pct_20d": 4.104,
+      "prev_day_pct": -2.935,
+      "pct_5d": 2.856,
+      "pct_20d": -0.395,
       "indicators": {
-        "sma20": 619.85,
-        "sma50": 667.06,
-        "close_vs_sma20_pct": 4.279,
-        "close_vs_sma50_pct": -3.102,
+        "sma20": 619.72,
+        "sma50": 664.73,
+        "close_vs_sma20_pct": 1.239,
+        "close_vs_sma50_pct": -5.616,
         "sma20_vs_sma50": "below",
-        "rsi14": 54.29,
-        "macd_hist": 7.0646,
-        "atr14_pct_of_close": 3.679
+        "rsi14": 49.21,
+        "macd_hist": 6.224,
+        "atr14_pct_of_close": 3.906
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 630.74,
-          "h": 641.82,
-          "l": 621.96,
-          "c": 632.47,
-          "v": 533498
-        },
         {
           "t": "2026-12-01",
           "o": 633.36,
@@ -569,6 +560,14 @@
           "l": 637.77,
           "c": 646.37,
           "v": 611785
+        },
+        {
+          "t": "2026-12-03",
+          "o": 636.48,
+          "h": 636.81,
+          "l": 625.0,
+          "c": 627.4,
+          "v": 430869
         }
       ],
       "signal": {
@@ -582,48 +581,47 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 619.85,
-          "sma50": 667.06,
-          "sma50_slope_10d_pct": -1.907,
-          "rsi14": 54.3,
-          "stretch_atr_from_sma20": 1.12,
-          "relative_volume_20d": 0.94,
-          "up_down_volume_ratio_20d": 1.06,
+          "sma20": 619.72,
+          "sma50": 664.73,
+          "sma50_slope_10d_pct": -2.144,
+          "rsi14": 49.2,
+          "stretch_atr_from_sma20": 0.31,
+          "relative_volume_20d": 0.69,
+          "up_down_volume_ratio_20d": 0.85,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": 4.1,
+          "pct_20d": -0.4,
           "spy_regime": "below_sma50"
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "corporate",
+          "headline": "Meta Announces Quarterly Cash Dividend",
+          "url": "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html",
+          "created_at": "2026-12-04T00:01:21Z"
+        }
+      ]
     },
     "TSLA": {
-      "latest_close": 424.63,
-      "prev_close": 424.86,
-      "prev_day_direction": "down",
-      "prev_day_pct": -0.054,
-      "pct_5d": 10.305,
-      "pct_20d": 6.635,
+      "latest_close": 424.71,
+      "prev_close": 424.63,
+      "prev_day_direction": "up",
+      "prev_day_pct": 0.02,
+      "pct_5d": 11.708,
+      "pct_20d": 10.258,
       "indicators": {
-        "sma20": 385.05,
-        "sma50": 380.75,
-        "close_vs_sma20_pct": 10.279,
-        "close_vs_sma50_pct": 11.524,
+        "sma20": 387.02,
+        "sma50": 381.64,
+        "close_vs_sma20_pct": 9.738,
+        "close_vs_sma50_pct": 11.286,
         "sma20_vs_sma50": "above",
-        "rsi14": 62.72,
-        "macd_hist": 4.9063,
-        "atr14_pct_of_close": 4.573
+        "rsi14": 62.84,
+        "macd_hist": 5.124,
+        "atr14_pct_of_close": 4.515
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 415.3,
-          "h": 416.81,
-          "l": 404.16,
-          "c": 413.46,
-          "v": 1059470
-        },
         {
           "t": "2026-12-01",
           "o": 417.91,
@@ -639,6 +637,14 @@
           "l": 415.57,
           "c": 424.63,
           "v": 675936
+        },
+        {
+          "t": "2026-12-03",
+          "o": 420.01,
+          "h": 430.41,
+          "l": 418.15,
+          "c": 424.71,
+          "v": 614306
         }
       ],
       "signal": {
@@ -652,16 +658,16 @@
           "sma20_vs_sma50": 1
         },
         "evidence": {
-          "sma20": 385.05,
-          "sma50": 380.75,
-          "sma50_slope_10d_pct": 1.399,
-          "rsi14": 62.7,
-          "stretch_atr_from_sma20": 2.04,
-          "relative_volume_20d": 0.71,
-          "up_down_volume_ratio_20d": 0.93,
+          "sma20": 387.02,
+          "sma50": 381.64,
+          "sma50_slope_10d_pct": 1.551,
+          "rsi14": 62.8,
+          "stretch_atr_from_sma20": 1.97,
+          "relative_volume_20d": 0.67,
+          "up_down_volume_ratio_20d": 1.12,
           "obv_10d": "rising",
           "macd_hist_sign": "positive",
-          "pct_20d": 6.63,
+          "pct_20d": 10.26,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -669,31 +675,23 @@
       "material_news": []
     },
     "SMH": {
-      "latest_close": 455.04,
-      "prev_close": 467.08,
-      "prev_day_direction": "down",
-      "prev_day_pct": -2.579,
-      "pct_5d": 6.482,
-      "pct_20d": -12.228,
+      "latest_close": 469.36,
+      "prev_close": 455.04,
+      "prev_day_direction": "up",
+      "prev_day_pct": 3.148,
+      "pct_5d": 11.065,
+      "pct_20d": -6.962,
       "indicators": {
-        "sma20": 461.46,
-        "sma50": 530.53,
-        "close_vs_sma20_pct": -1.393,
-        "close_vs_sma50_pct": -14.23,
+        "sma20": 459.71,
+        "sma50": 527.89,
+        "close_vs_sma20_pct": 2.1,
+        "close_vs_sma50_pct": -11.088,
         "sma20_vs_sma50": "below",
-        "rsi14": 44.91,
-        "macd_hist": 3.7962,
-        "atr14_pct_of_close": 6.496
+        "rsi14": 48.16,
+        "macd_hist": 5.3796,
+        "atr14_pct_of_close": 6.208
       },
       "last_3_days": [
-        {
-          "t": "2026-11-30",
-          "o": 445.46,
-          "h": 454.51,
-          "l": 444.11,
-          "c": 448.43,
-          "v": 310838
-        },
         {
           "t": "2026-12-01",
           "o": 458.55,
@@ -709,29 +707,37 @@
           "l": 449.55,
           "c": 455.04,
           "v": 309489
+        },
+        {
+          "t": "2026-12-03",
+          "o": 456.13,
+          "h": 473.66,
+          "l": 454.83,
+          "c": 469.36,
+          "v": 402218
         }
       ],
       "signal": {
         "direction": "down",
         "confidence": 50,
         "rule": "direction follows SMA trend alignment; tie -> up (base rate)",
-        "basis": "close below SMA20, below SMA50; SMA20 below SMA50 (net -3 of 3)",
+        "basis": "close above SMA20, below SMA50; SMA20 below SMA50 (net -1 of 3)",
         "trend_votes": {
-          "close_vs_sma20": -1,
+          "close_vs_sma20": 1,
           "close_vs_sma50": -1,
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 461.46,
-          "sma50": 530.53,
-          "sma50_slope_10d_pct": -4.474,
-          "rsi14": 44.9,
-          "stretch_atr_from_sma20": -0.22,
-          "relative_volume_20d": 0.52,
-          "up_down_volume_ratio_20d": 0.6,
+          "sma20": 459.71,
+          "sma50": 527.89,
+          "sma50_slope_10d_pct": -4.555,
+          "rsi14": 48.2,
+          "stretch_atr_from_sma20": 0.33,
+          "relative_volume_20d": 0.7,
+          "up_down_volume_ratio_20d": 0.73,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": -12.23,
+          "pct_20d": -6.96,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -742,130 +748,130 @@
   "context_data": {
     "volatility": {
       "VIXY": {
-        "close": 18.22,
-        "pct_1d": -2.567,
-        "pct_5d": -18.661,
-        "vs_sma20_pct": -9.92,
-        "rsi14": 45.1
+        "close": 18.28,
+        "pct_1d": 0.329,
+        "pct_5d": -21.511,
+        "vs_sma20_pct": -10.05,
+        "rsi14": 45.4
       },
       "VXX": {
-        "close": 19.06,
-        "pct_1d": -2.456,
-        "pct_5d": -18.582,
-        "vs_sma20_pct": -9.76,
-        "rsi14": 45.2
+        "close": 19.12,
+        "pct_1d": 0.315,
+        "pct_5d": -21.478,
+        "vs_sma20_pct": -9.9,
+        "rsi14": 45.4
       }
     },
     "metals": {
       "GLD": {
-        "close": 335.4,
-        "pct_1d": 1.424,
-        "pct_5d": 3.054,
-        "vs_sma20_pct": -3.73,
-        "rsi14": 39.7
+        "close": 342.74,
+        "pct_1d": 2.188,
+        "pct_5d": 4.666,
+        "vs_sma20_pct": -1.21,
+        "rsi14": 45.7
       },
       "SLV": {
-        "close": 40.26,
-        "pct_1d": 3.165,
-        "pct_5d": 9.24,
-        "vs_sma20_pct": -4.63,
-        "rsi14": 40.5
+        "close": 41.52,
+        "pct_1d": 3.142,
+        "pct_5d": 11.914,
+        "vs_sma20_pct": -0.97,
+        "rsi14": 45.2
       }
     },
     "bonds": {
       "TLT": {
-        "close": 79.79,
-        "pct_1d": -0.15,
-        "pct_5d": -1.688,
-        "vs_sma20_pct": -0.98,
-        "rsi14": 45.1
+        "close": 79.88,
+        "pct_1d": 0.107,
+        "pct_5d": -2.473,
+        "vs_sma20_pct": -0.77,
+        "rsi14": 46.0
       },
       "IEF": {
-        "close": 90.4,
-        "pct_1d": -0.133,
-        "pct_5d": -1.029,
-        "vs_sma20_pct": -0.51,
+        "close": 90.38,
+        "pct_1d": -0.022,
+        "pct_5d": -1.504,
+        "vs_sma20_pct": -0.48,
         "rsi14": 46.0
       }
     },
     "credit": {
       "HYG": {
-        "close": 76.31,
-        "pct_1d": 0.092,
-        "pct_5d": 0.348,
-        "vs_sma20_pct": -0.19,
-        "rsi14": 47.3
+        "close": 76.34,
+        "pct_1d": 0.033,
+        "pct_5d": 0.276,
+        "vs_sma20_pct": -0.1,
+        "rsi14": 48.3
       },
       "LQD": {
-        "close": 102.91,
-        "pct_1d": 0.073,
-        "pct_5d": -0.469,
-        "vs_sma20_pct": -0.35,
-        "rsi14": 47.1
+        "close": 102.97,
+        "pct_1d": 0.063,
+        "pct_5d": -0.857,
+        "vs_sma20_pct": -0.24,
+        "rsi14": 48.2
       }
     },
     "dollar": {
       "UUP": {
-        "close": 29.96,
-        "pct_1d": 0.134,
-        "pct_5d": 1.114,
-        "vs_sma20_pct": 1.59,
-        "rsi14": 73.8
+        "close": 30.04,
+        "pct_1d": 0.267,
+        "pct_5d": 1.469,
+        "vs_sma20_pct": 1.67,
+        "rsi14": 75.4
       }
     },
     "energy": {
       "USO": {
-        "close": 145.47,
-        "pct_1d": 1.348,
-        "pct_5d": 7.401,
-        "vs_sma20_pct": 2.95,
-        "rsi14": 51.5
+        "close": 140.21,
+        "pct_1d": -3.619,
+        "pct_5d": 0.229,
+        "vs_sma20_pct": -0.59,
+        "rsi14": 45.3
       }
     },
     "breadth": {
       "IWM": {
-        "close": 276.94,
-        "pct_1d": 0.508,
-        "pct_5d": 3.645,
-        "vs_sma20_pct": 1.34,
-        "rsi14": 53.4
+        "close": 276.67,
+        "pct_1d": -0.097,
+        "pct_5d": 2.913,
+        "vs_sma20_pct": 1.38,
+        "rsi14": 53.2
       }
     },
     "semis": {
       "AMD": {
-        "close": 457.61,
-        "pct_1d": -1.32,
-        "pct_5d": 10.772,
-        "vs_sma20_pct": -3.99,
-        "rsi14": 46.0
+        "close": 490.57,
+        "pct_1d": 7.203,
+        "pct_5d": 20.902,
+        "vs_sma20_pct": 2.91,
+        "rsi14": 50.7
       },
       "AVGO": {
-        "close": 340.31,
-        "pct_1d": -0.5,
-        "pct_5d": 12.958,
-        "vs_sma20_pct": 4.18,
-        "rsi14": 53.2
+        "close": 344.11,
+        "pct_1d": 1.117,
+        "pct_5d": 14.471,
+        "vs_sma20_pct": 5.05,
+        "rsi14": 54.4
       },
       "TSM": {
-        "close": 370.78,
-        "pct_1d": -1.933,
-        "pct_5d": 6.11,
-        "vs_sma20_pct": 0.0,
-        "rsi14": 47.2
+        "close": 375.84,
+        "pct_1d": 1.365,
+        "pct_5d": 9.821,
+        "vs_sma20_pct": 1.64,
+        "rsi14": 48.7
       },
       "MU": {
-        "close": 719.41,
-        "pct_1d": -1.715,
-        "pct_5d": 14.176,
-        "vs_sma20_pct": 1.78,
-        "rsi14": 47.1
+        "close": 761.89,
+        "pct_1d": 5.905,
+        "pct_5d": 26.897,
+        "vs_sma20_pct": 8.04,
+        "rsi14": 50.9
       },
       "INTC": {
-        "close": 60.5,
-        "pct_1d": -3.223,
-        "pct_5d": 10.2,
-        "vs_sma20_pct": 5.38,
-        "rsi14": 44.2
+        "close": 63.08,
+        "pct_1d": 4.264,
+        "pct_5d": 15.828,
+        "vs_sma20_pct": 9.42,
+        "rsi14": 47.5
       }
     }
   },
@@ -873,76 +879,166 @@
     "mag7_breadth": {
       "n": 7,
       "up_today": 1,
-      "above_sma20": 4,
-      "median_move_pct": -0.054
+      "above_sma20": 3,
+      "median_move_pct": -1.209
     },
     "semi_breadth": {
       "n": 6,
-      "up_today": 0,
-      "above_sma20": 4,
-      "median_move_pct": -1.824
+      "up_today": 5,
+      "above_sma20": 5,
+      "median_move_pct": 2.815
     },
     "ratios": [
       {
         "pair": "HYG/LQD",
-        "value": 0.7416,
-        "pct_1d": 0.019,
-        "pct_5d": 0.821,
-        "percentile_60d": 28.8,
+        "value": 0.7414,
+        "pct_1d": -0.03,
+        "pct_5d": 1.143,
+        "percentile_60d": 25.4,
         "reads": "credit risk appetite; rising = risk-on"
       },
       {
         "pair": "IWM/SPY",
-        "value": 0.3748,
-        "pct_1d": 0.551,
-        "pct_5d": 0.849,
+        "value": 0.3744,
+        "pct_1d": -0.123,
+        "pct_5d": -0.192,
         "percentile_60d": 83.1,
         "reads": "small-cap breadth; rising = broad participation"
       },
       {
         "pair": "GLD/SLV",
-        "value": 8.3319,
-        "pct_1d": -1.687,
-        "pct_5d": -5.663,
-        "percentile_60d": 84.7,
+        "value": 8.2548,
+        "pct_1d": -0.925,
+        "pct_5d": -6.476,
+        "percentile_60d": 79.7,
         "reads": "rising = defensive within metals"
       },
       {
         "pair": "QQQ/SPY",
-        "value": 0.9017,
-        "pct_1d": -0.547,
-        "pct_5d": 1.585,
-        "percentile_60d": 22.0,
+        "value": 0.9094,
+        "pct_1d": 0.858,
+        "pct_5d": 2.824,
+        "percentile_60d": 37.3,
         "reads": "rising = tech leadership, narrow market"
       }
     ],
     "volatility": {
-      "VIXY_pct_1d": -2.567,
-      "VIXY_pct_5d": -18.661,
+      "VIXY_pct_1d": 0.329,
+      "VIXY_pct_5d": -21.511,
       "VIXY_percentile_60d": 74.6,
       "note": "VIXY bleeds to contango - read the change and percentile, not the level",
-      "SPY_realized_vol_20d_annualized_pct": 31.7
+      "SPY_realized_vol_20d_annualized_pct": 31.05
     },
     "correlations_20d_vs_SPY": {
-      "TLT": -0.189,
-      "GLD": 0.547,
-      "HYG": 0.638,
-      "UUP": 0.145
+      "TLT": -0.255,
+      "GLD": 0.502,
+      "HYG": 0.669,
+      "UUP": 0.228
     },
     "risk_on_score": {
-      "score": 4,
+      "score": 0,
       "of": 5,
       "components": {
-        "credit_risk_on": true,
-        "breadth_risk_on": true,
-        "vol_risk_on": true,
-        "rates_risk_on": true,
+        "credit_risk_on": false,
+        "breadth_risk_on": false,
+        "vol_risk_on": false,
+        "rates_risk_on": false,
         "gold_risk_on": false
       },
       "reads": "count of cross-asset signals pointing risk-on today; 0-1 is risk-off, 4-5 risk-on"
     }
   },
   "news": [
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta CTO Discusses Hardware Strategy and AI Integration",
+      "summary": "Meta Chief Technology Officer Andrew Bosworth indicated that the company is reconsidering previously shelved hardware projects, such as smartwatches, in light of its new AI assistant, Muse.",
+      "source": "fiscal.ai",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/",
+      "created_at": "2026-12-04T03:01:33Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "3M and Amazon Web Services Announce Strategic AI Collaboration",
+      "summary": "3M has selected Amazon Web Services (AWS) as its preferred cloud provider and strategic agentic AI partner to accelerate its enterprise-wide AI transformation.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai-302957339.html",
+      "created_at": "2026-12-04T01:01:26Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "SentinelOne Integrates Prompt Security with Amazon Bedrock AgentCore",
+      "summary": "SentinelOne has integrated its Prompt Security offering with Amazon Bedrock AgentCore to provide enhanced security guardrails for AI agents.",
+      "source": "fiscal.ai",
+      "url": "https://www.newswire.ca/news-releases/ai-agents-move-to-the-center-of-software-security-and-operations-879129715.html",
+      "created_at": "2026-12-04T01:01:26Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report",
+      "summary": "Infotech has named Microsoft Dynamics 365 as a champion in its 2026 Enterprise Resource Planning (ERP) Emotional Footprint Report, citing its effectiveness in enabling productivity.",
+      "source": "fiscal.ai",
+      "url": "https://www.newswire.ca/news-releases/infotech-names-four-erp-solutions-as-champions-in-2026-emotional-footprint-report-835890101.html",
+      "created_at": "2026-12-04T00:01:54Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "PixelWerks Selects AWS as Cloud Infrastructure Provider",
+      "summary": "PixelWerks announced it has chosen Amazon Web Services (AWS) as its foundational cloud and intelligence infrastructure provider for the launch of its PixelWerks One mobility platform.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415330/0/en/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category.html",
+      "created_at": "2026-12-04T00:01:29Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Announces Quarterly Cash Dividend",
+      "summary": "Meta Platforms, Inc. declared a quarterly cash dividend of $0.525 per share for its Class A and Class B common stock.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html",
+      "created_at": "2026-12-04T00:01:21Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "CalPERS Votes Against Elon Musk's Compensation Package",
+      "summary": "The California Public Employees' Retirement System (CalPERS) has officially voted against the approval of Elon Musk's compensation package ahead of the annual shareholder meeting.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/tesla-shareholder-california-public-employees-retirement-system-votes-against-musk-s-pay-package-ce7851ddde8af327",
+      "created_at": "2026-12-03T21:31:45Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA CEO Comments on New Chip Export Rules",
+      "summary": "NVIDIA CEO Jensen Huang characterized the latest U.S. chip export regulations as a positive development for the industry.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1006590681/nvidia-ceo-huang-says-trump-s-new-chip-export-rules",
+      "created_at": "2026-12-03T21:31:25Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "American Council of the Blind and Microsoft Collaborate on Accessibility Training",
+      "summary": "Microsoft and LinkedIn have partnered with the American Council of the Blind (ACB) to launch a new training initiative for individuals who are blind or have low vision.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/acb-microsoft-and-linkedin-collaborate-to-launch-training-for-people-who-are-blind-or-have-low-vision-302957280.html",
+      "created_at": "2026-12-03T21:31:22Z"
+    },
     {
       "symbols": [
         "META"
@@ -962,16 +1058,6 @@
       "source": "fiscal.ai",
       "url": "https://www.barchart.com/press-releases/9120501/apple-reveals-the-winners-of-the-2026-app-store-awards",
       "created_at": "2026-12-03T14:32:34Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities",
-      "summary": "Ambetter Health, a product of Centene Corporation, has launched a collaboration allowing eligible members to earn an Amazon Prime membership by completing qualifying wellness activities.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261203cg11092/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities",
-      "created_at": "2026-12-03T14:31:28Z"
     },
     {
       "symbols": [
@@ -995,16 +1081,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
-      "summary": "AWS has announced an expanded AI strategy featuring new collaborations with OpenAI and Anthropic, including the introduction of GPT-6 Cyber on Amazon Bedrock.",
-      "source": "fiscal.ai",
-      "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
-      "created_at": "2026-12-03T13:01:17Z"
-    },
-    {
-      "symbols": [
         "MSFT"
       ],
       "headline": "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
@@ -1022,26 +1098,6 @@
       "source": "fiscal.ai",
       "url": "https://ca.marketscreener.com/news/tesla-scraps-plan-for-new-ai-chip-to-power-full-self-driving-ce7851ddda89f52d",
       "created_at": "2026-12-03T11:32:09Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Snowflake Expands Partnership with Microsoft",
-      "summary": "Snowflake has significantly increased its multi-year commitment to Microsoft Azure infrastructure to support growing demand for enterprise data and AI workloads.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/snowflake-expands-microsoft-partnership-with-multibillion-dollar-azure-commitment",
-      "created_at": "2026-12-03T11:32:07Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
-      "summary": "The European Commission has stated that Meta may be in violation of the Digital Services Act due to its handling of scam advertisements on Facebook and Instagram.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426",
-      "created_at": "2026-12-03T11:31:47Z"
     },
     {
       "symbols": [
@@ -1065,36 +1121,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "Teamsters Organize Protest at Amazon Chicago Facility",
-      "summary": "Teamsters union members and elected officials are scheduled to protest at Amazon's DXH5 facility in Chicago to demand union recognition and collective bargaining.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261202ph11215/teamsters-to-protest-amazon-in-chicago",
-      "created_at": "2026-12-03T03:01:30Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines",
-      "summary": "Meta has partnered with Smart Communications to allow international travelers to purchase and install data-only eSIMs directly through the WhatsApp application.",
-      "source": "fiscal.ai",
-      "url": "https://www.manilatimes.net/2026/12/03/business/sunday-business-it/meta-smart-to-offer-whatsapp-esims-to-philippine-visitors/2482582/amp",
-      "created_at": "2026-12-03T03:01:25Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Declares Quarterly Dividend",
-      "summary": "Microsoft Corporation has announced a quarterly dividend of $0.98 per share for its shareholders.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/microsoft-announces-quarterly-dividend-302956002.html",
-      "created_at": "2026-12-03T00:01:32Z"
-    },
-    {
-      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
@@ -1102,26 +1128,6 @@
       "source": "fiscal.ai",
       "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/",
       "created_at": "2026-12-03T00:01:30Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla to Expand Cybercab Robotaxi Service to Miami",
-      "summary": "Tesla announced that its autonomous Cybercab robotaxi service will begin operations in Miami on December 10, 2026.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/marketwatch/20261202161/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami",
-      "created_at": "2026-12-02T22:31:28Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
-      "summary": "NVIDIA CEO Jensen Huang made his first major public appearance since his recent reinstatement, joining a panel at the company's GTC developer conference.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/marketwatch/20261202158/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence",
-      "created_at": "2026-12-02T21:31:37Z"
     }
   ]
 }
