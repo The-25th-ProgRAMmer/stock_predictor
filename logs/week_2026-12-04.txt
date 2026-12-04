@@ -1,0 +1,246 @@
+==============================================================================
+WEEKLY TRADING PREDICTOR ANALYSIS - Week ending 2026-12-04
+==============================================================================
+
+Total predictions logged: 435
+Graded so far:            415
+
+--- OCTOBER GOAL ---
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-03: $98,438.32  (-1.56%, -31% of the way)
+  Peak $99,999.88, now -1.56% from peak
+  Goal window closed $6,561.68 short.
+
+--- TRADES CLOSED THIS WEEK (what actually made or lost money) ---
+  This week: no closed trades yet
+  October to date: 12 closed, 2 profitable / 10 not (17% win rate), net $-1,599.29
+    avg win  $+181.04
+    avg loss $-196.14
+    profit factor 0.18 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+
+--- THIS WEEK (pooled) ---
+  This week (n=50 over 5 trading days):
+    Agent accuracy:          25/50 = 50.0%
+    Baseline 'always up':    48.0%
+    Baseline 'prev day':     66.0%
+    Agent vs always_up:      +2.0%
+    Agent vs prev_day:       -16.0%
+    Agent up-rate:           26.0%
+
+--- ALL TIME (pooled) ---
+  All-time (n=415 over 46 trading days):
+    Agent accuracy:          201/415 = 48.4%
+    Baseline 'always up':    43.9%
+    Baseline 'prev day':     53.0%
+    Agent vs always_up:      +4.6%
+    Agent vs prev_day:       -4.6%
+    Agent up-rate:           47.2%
+
+--- PER SYMBOL, ALL TIME (the number that counts) ---
+  symbol     n    agent  alwaysUp  prevDay   vs aUp   upRate  status
+  AAPL      41    43.9%     46.3%    39.0%    -2.4%    92.7%  ready
+  AMZN      41    34.1%     48.8%    48.8%   -14.6%    56.1%  ready
+  GOOGL     41    61.0%     48.8%    53.7%   +12.2%    24.4%  ready
+  META      41    46.3%     36.6%    61.0%    +9.8%    36.6%  ready
+  MSFT      41    56.1%     48.8%    39.0%    +7.3%    73.2%  ready
+  NVDA      41    61.0%     31.7%    58.5%   +29.3%    17.1%  ready
+  QQQ       41    43.9%     43.9%    51.2%    +0.0%    26.8%  ready
+  SMH       41    48.8%     36.6%    61.0%   +12.2%    19.5%  ready
+  SPY       46    45.7%     47.8%    56.5%    -2.2%    41.3%  ready
+  TSLA      41    43.9%     48.8%    61.0%    -4.9%    85.4%  ready
+
+--- PER SYMBOL, THIS WEEK ---
+  symbol     n    agent  alwaysUp  prevDay   vs aUp   upRate  status
+  AAPL       5    40.0%     40.0%    80.0%    +0.0%   100.0%  need 25
+  AMZN       5    40.0%     40.0%    80.0%    +0.0%    60.0%  need 25
+  GOOGL      5    60.0%     40.0%    80.0%   +20.0%     0.0%  need 25
+  META       5    40.0%     60.0%    60.0%   -20.0%     0.0%  need 25
+  MSFT       5    80.0%     20.0%    40.0%   +60.0%     0.0%  need 25
+  NVDA       5    60.0%     40.0%    80.0%   +20.0%     0.0%  need 25
+  QQQ        5    40.0%     60.0%    60.0%   -20.0%     0.0%  need 25
+  SMH        5    40.0%     60.0%    60.0%   -20.0%     0.0%  need 25
+  SPY        5    40.0%     60.0%    60.0%   -20.0%     0.0%  need 25
+  TSLA       5    60.0%     60.0%    60.0%    +0.0%   100.0%  need 25
+
+--- CALIBRATION (all-time, pooled) ---
+      bucket     n    accuracy
+    50- 59%   410      48.0%
+    60- 69%     5      80.0%
+
+--- INDEPENDENCE CHECK ---
+  Agent called every symbol the same direction on 4/41 multi-symbol days (10%).
+  High values mean the extra targets are echoing one market call, not adding independent tests.
+
+--- THIS WEEK'S PREDICTIONS ---
+  2026-11-24  AAPL   pred:up  @52%  actual:up   (+1.39%)  [CORRECT]
+    Reasoning: Close $349.40 is 0.5% above SMA20 ($347.68) and 2.2% above SMA50 ($341.96), with SMA20 above SMA50 (net +3 of 3) and RSI14 at 53.1, so trend alignment calls up. No material news flagged for AAPL.
+  2026-11-24  AMZN   pred:up  @52%  actual:down (-1.16%)  [WRONG]
+    Reasoning: Close $255.21 is 1.0% below SMA20 ($257.78) but 0.04% above SMA50 ($255.09), with SMA20 above SMA50, netting +1 of 3 votes and RSI14 at 48.3, so trend alignment calls up. Material news flagged: Amazon agreeing to acquire AI startup Decart (a deal, which agrees with the up call) and a jury verdict rejecting Amazon's fraud claim while awarding only a fraction of the sought damages (regulatory/legal, mixed but minor) - neither plainly reverses the computed call, so no override.
+  2026-11-24  GOOGL  pred:down@50%  actual:down (-1.13%)  [CORRECT]
+    Reasoning: Close $282.21 is 1.9% below SMA20 ($287.75) and 12.1% below SMA50 ($320.96), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 41.2, so trend alignment calls down. No material news flagged for GOOGL.
+  2026-11-24  META   pred:down@50%  actual:down (-1.32%)  [CORRECT]
+    Reasoning: Close $597.82 is 3.1% below SMA20 ($616.98) and 11.5% below SMA50 ($675.28), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 41.8, so trend alignment calls down. No material news flagged for META.
+  2026-11-24  MSFT   pred:down@50%  actual:up   (+0.65%)  [WRONG]
+    Reasoning: Close $492.95 is 5.3% below SMA20 ($520.27) and 5.0% below SMA50 ($518.70), though SMA20 is still above SMA50, netting -1 of 3 votes, and RSI14 is 39.6. The trend-alignment rule calls down. No material news flagged for MSFT.
+  2026-11-24  NVDA   pred:down@50%  actual:down (-5.88%)  [CORRECT]
+    Reasoning: Close $165.19 is 7.7% below SMA20 ($178.92) and 19.9% below SMA50 ($206.10), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 42.9, so trend alignment calls down. Material news flagged: Jensen Huang reinstated as President/CEO amid Trump administration pressure and his agreement to Senate testimony (corporate events) - the direction of the net effect is ambiguous (leadership stability vs. ongoing political/legal scrutiny), so it does not plainly reverse the call and no override is made. Relative volume is 1.94x normal, which is heavy but not confirmation per the rule.
+  2026-11-24  QQQ    pred:down@50%  actual:down (-2.01%)  [CORRECT]
+    Reasoning: Close $651.18 is 3.6% below SMA20 ($675.60) and 8.3% below SMA50 ($709.76), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 42.0, so trend alignment calls down. Relative volume is 1.68x normal, which is heavy but not confirmation per the rule; no material news flagged.
+  2026-11-24  SMH    pred:down@50%  actual:down (-7.06%)  [CORRECT]
+    Reasoning: Close $459.79 is 6.2% below SMA20 ($490.35) and 15.8% below SMA50 ($545.84), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 42.4, so trend alignment calls down. No material news flagged for SMH.
+  2026-11-24  SPY    pred:down@50%  actual:down (-0.51%)  [CORRECT]
+    Reasoning: Close $722.56 sits 3.1% below SMA20 ($745.75) and 4.8% below SMA50 ($759.34), with SMA20 below SMA50 (net -3 of 3) and RSI14 at 41.5, so the trend-alignment rule calls down. No material news flagged for SPY.
+  2026-11-24  TSLA   pred:up  @52%  actual:down (-0.06%)  [WRONG]
+    Reasoning: Close $385.19 is 0.2% above SMA20 ($384.49) and 2.4% above SMA50 ($376.17), with SMA20 above SMA50 (net +3 of 3), RSI14 at 52.0, and 10-day OBV rising. Trend alignment calls up. No material news flagged for TSLA.
+  2026-11-25  AAPL   pred:up  @52%  actual:up   (+0.38%)  [CORRECT]
+    Reasoning: Close $354.24 is 1.8% above SMA20 ($348.05) and 3.5% above SMA50 ($342.43), with SMA50 sloping up +1.6% over 10 days, keeping the trend-alignment call at up (net +3 of 3) despite a negative MACD histogram (-0.37). No material news flagged for AAPL.
+  2026-11-25  AMZN   pred:down@50%  actual:down (-3.14%)  [CORRECT]
+    Reasoning: Close $252.25 is 2.1% below SMA20 ($257.74) and 1.1% below SMA50 ($255.17), while SMA20 still sits above SMA50, netting -1 of 3 votes and keeping the call at down. The flagged corporate headline on AWS's AI-security architecture stance is commentary on policy, not a direction-relevant event for AMZN, so it does not override.
+  2026-11-25  GOOGL  pred:down@50%  actual:down (-2.16%)  [CORRECT]
+    Reasoning: Close $279.01 is 2.3% below SMA20 ($285.67) and 12.7% below SMA50 ($319.64), with SMA50 sloping down -3.3% over 10 days (net -3 of 3). No material news flagged for GOOGL.
+  2026-11-25  META   pred:down@50%  actual:up   (+3.40%)  [WRONG]
+    Reasoning: Close $589.90 is 4.2% below SMA20 ($615.47) and 12.4% below SMA50 ($673.67), with all three trend votes negative and MACD histogram at -1.98. No material news flagged for META.
+  2026-11-25  MSFT   pred:down@50%  actual:down (-1.24%)  [CORRECT]
+    Reasoning: Close $496.15 is 4.3% below SMA20 ($518.55) and 4.3% below SMA50 ($518.70), with SMA20 just below SMA50 (net -3 of 3) and a deeply negative MACD histogram (-4.41). No material news flagged for MSFT.
+  2026-11-25  NVDA   pred:down@50%  actual:down (-3.96%)  [CORRECT]
+    Reasoning: Close $155.48 is 11.6% below SMA20 ($175.80) and 24.1% below SMA50 ($204.96), with SMA50 sloping down -6.0% over 10 days (net -3 of 3) - a deep, intact downtrend. The flagged CEO-reinstatement and Senate-testimony headlines are positive for leadership stability but don't plainly reverse a trend this strong, so the call stays down rather than overriding.
+  2026-11-25  QQQ    pred:down@50%  actual:down (-0.66%)  [CORRECT]
+    Reasoning: Close $638.12 is 5.0% below SMA20 ($671.44) and 9.9% below SMA50 ($708.45), all three trend votes negative with MACD histogram at -2.82, consistent with the broader semis/mega-cap weakness in today's breadth data. No material news flagged for QQQ.
+  2026-11-25  SMH    pred:down@50%  actual:down (-1.11%)  [CORRECT]
+    Reasoning: Close $427.33 is 11.7% below SMA20 ($483.83) and 21.4% below SMA50 ($543.54), with SMA50 sloping down -3.4% over 10 days, matching the sector's steep decline (semis breadth median move -6.9% today). No material news flagged for SMH.
+  2026-11-25  SPY    pred:down@50%  actual:down (-0.30%)  [CORRECT]
+    Reasoning: Close $718.91 is 3.3% below SMA20 ($743.21) and 5.2% below SMA50 ($758.60), with SMA20 below SMA50 and a negative MACD histogram (-3.53) confirming the bearish trend alignment (net -3 of 3). No material news flagged for SPY.
+  2026-11-25  TSLA   pred:up  @52%  actual:down (-1.24%)  [WRONG]
+    Reasoning: Close $384.96 is 0.4% above SMA20 ($383.36) and 2.2% above SMA50 ($376.73), with SMA50 sloping up +1.0% (net +3 of 3). The flagged analyst-coverage headlines (RBC and Seaport initiating, Seaport at Buy) agree with the bullish call, so they reinforce rather than override it.
+  2026-11-30  AAPL   pred:up  @52%  actual:down (-1.67%)  [WRONG]
+    Reasoning: Close $358.57 is above SMA20 ($349.14) and SMA50 ($343.33), with SMA20 above SMA50 (net +3 of 3); RSI14 60.4, MACD histogram positive, SMA50 rising +1.50% over 10 days. No material news flagged for AAPL.
+  2026-11-30  AMZN   pred:down@50%  actual:up   (+1.54%)  [WRONG]
+    Reasoning: Close $254.21 is below SMA20 ($257.74) and SMA50 ($255.20) even though SMA20 sits above SMA50 (net -1 of 3); RSI14 48.9, MACD histogram negative. No material news flagged for AMZN.
+  2026-11-30  GOOGL  pred:down@50%  actual:up   (+7.35%)  [WRONG]
+    Reasoning: Close $274.71 is below SMA20 ($282.61) and SMA50 ($316.79), with SMA20 below SMA50 (net -3 of 3); RSI14 38.5 and SMA50 sloping down -3.75% over 10 days despite a positive MACD histogram. No material news flagged for GOOGL.
+  2026-11-30  META   pred:down@50%  actual:up   (+0.39%)  [WRONG]
+    Reasoning: Close $630.00 is above SMA20 ($615.61) but below SMA50 ($671.38), with SMA20 below SMA50 (net -1 of 3); RSI14 50.8 despite a positive MACD histogram. No material news flagged for META.
+  2026-11-30  MSFT   pred:down@50%  actual:down (-1.32%)  [CORRECT]
+    Reasoning: Close $492.66 is below SMA20 ($514.66) and SMA50 ($518.63), with SMA20 below SMA50 (net -3 of 3); RSI14 40.8, MACD histogram negative. A flagged headline on Microsoft AI CEO Suleyman's AI-safety-threshold warning is a corporate-event story but doesn't plainly argue for a reversal, so it does not override the computed call.
+  2026-11-30  NVDA   pred:down@50%  actual:up   (+1.19%)  [WRONG]
+    Reasoning: Close $150.60 is below SMA20 ($169.34) and SMA50 ($202.30), with SMA20 below SMA50 (net -3 of 3); RSI14 38.3, SMA50 sloping down -6.32% over 10 days. A flagged headline on new U.S. export controls facing NVIDIA is bearish and agrees with the computed down call, so it does not change the method.
+  2026-11-30  QQQ    pred:down@50%  actual:up   (+1.11%)  [WRONG]
+    Reasoning: Close $650.80 is below SMA20 ($663.63) and SMA50 ($705.74), with SMA20 below SMA50 (net -3 of 3); RSI14 43.9, MACD histogram negative, SMA50 slope -1.77% over 10 days. No material news flagged for QQQ.
+  2026-11-30  SMH    pred:down@50%  actual:up   (+2.23%)  [WRONG]
+    Reasoning: Close $438.63 is below SMA20 ($470.41) and SMA50 ($538.64), with SMA20 below SMA50 (net -3 of 3); RSI14 40.8, SMA50 sloping down -4.00% over 10 days. No material news flagged for SMH.
+  2026-11-30  SPY    pred:down@50%  actual:up   (+0.45%)  [WRONG]
+    Reasoning: Close $728.86 is below SMA20 ($738.40) and SMA50 ($757.26), with SMA20 below SMA50 (net -3 of 3 trend votes); RSI14 is 45.3 and MACD histogram is negative with SMA50 sloping down -0.94% over 10 days. No material news flagged for SPY.
+  2026-11-30  TSLA   pred:up  @52%  actual:up   (+3.29%)  [CORRECT]
+    Reasoning: Close $400.30 is above SMA20 ($382.00) and SMA50 ($377.86), with SMA20 above SMA50 (net +3 of 3); RSI14 56.6, MACD histogram positive. A flagged headline that Tesla filed plans to acquire German company Emag is an M&A event but doesn't plainly cut against the uptrend, so it does not override the computed call.
+  2026-12-01  AAPL   pred:up  @52%  actual:down (-0.40%)  [WRONG]
+    Reasoning: SMA trend alignment is net +3 of 3: close ($352.57) is above SMA20 ($349.54) and SMA50 ($343.67), with SMA20 above SMA50 and a +1.43% rising SMA50 slope, giving an up call at 52% confidence. No material news was flagged for AAPL.
+  2026-12-01  AMZN   pred:up  @52%  actual:up   (+1.73%)  [CORRECT]
+    Reasoning: SMA trend alignment is net +1 of 3: close ($258.13) is below SMA20 ($258.63) but above SMA50 ($255.29), with SMA20 above SMA50, giving an up call at 52% confidence. A headline on Teamsters rallies at Amazon facilities appeared in the day's feed but was not flagged as a material event (labor-relations opinion/protest, not earnings/guidance/M&A/etc.), so it doesn't override.
+  2026-12-01  GOOGL  pred:down@50%  actual:up   (+1.73%)  [WRONG]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($294.89) is above SMA20 ($283.36) but below SMA50 ($315.70), with SMA20 below SMA50 and SMA50 slope -3.80%, giving a down call at 50% confidence. No material news was flagged for GOOGL.
+  2026-12-01  META   pred:down@50%  actual:up   (+2.49%)  [WRONG]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($632.47) is above SMA20 ($616.49) but below SMA50 ($670.73), with SMA20 below SMA50, giving a down call at 50% confidence. No material news was flagged for META.
+  2026-12-01  MSFT   pred:down@50%  actual:down (-2.23%)  [CORRECT]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($486.14) is below SMA20 ($512.92) and SMA50 ($518.51), with SMA20 below SMA50, giving a down call at 50% confidence. A headline on a Teams-integration product update (AnywhereNow Tendfor 3.21) was in the day's news feed but was not flagged as material for MSFT, so it doesn't factor in.
+  2026-12-01  NVDA   pred:down@50%  actual:up   (+2.86%)  [WRONG]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($152.39) is below SMA20 ($166.73) and SMA50 ($200.90), with SMA20 below SMA50 and a steep -6.40% SMA50 slope, giving a down call at 50% confidence. No material news was flagged for NVDA.
+  2026-12-01  QQQ    pred:down@50%  actual:up   (+1.84%)  [WRONG]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($658.03) sits below SMA20 ($662.01) and SMA50 ($704.49), with SMA20 below SMA50 and SMA50 slope -1.84% over 10 days, giving a down call at 50% confidence. No material news was flagged for QQQ.
+  2026-12-01  SMH    pred:down@50%  actual:up   (+4.16%)  [WRONG]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($448.43) is below SMA20 ($466.68) and SMA50 ($536.15), with SMA20 below SMA50 and a steep -4.22% SMA50 slope, giving a down call at 50% confidence. No material news was flagged for SMH.
+  2026-12-01  SPY    pred:down@50%  actual:up   (+0.96%)  [WRONG]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($732.13) is below SMA20 ($737.22) and SMA50 ($756.67), with SMA20 below SMA50 and SMA50 sloping down -0.97% over 10 days, so the computed call is down at 50% confidence. No material news was flagged for SPY.
+  2026-12-01  TSLA   pred:up  @52%  actual:up   (+2.76%)  [CORRECT]
+    Reasoning: SMA trend alignment is net +3 of 3: close ($413.46) is above SMA20 ($382.68) and SMA50 ($378.84), with SMA20 above SMA50 and a +1.10% rising SMA50 slope, giving an up call at 52% confidence. No material news was flagged for TSLA.
+  2026-12-03  AAPL   pred:up  @52%  actual:down (-1.21%)  [WRONG]
+    Reasoning: SMA trend alignment is net +1 of 3: close ($351.07) is just below SMA20 ($351.16) but above SMA50 ($344.15), with SMA20 above SMA50, RSI14 at 52.4. No material news flagged for AAPL today.
+  2026-12-03  AMZN   pred:up  @52%  actual:down (-1.47%)  [WRONG]
+    Reasoning: SMA trend alignment is net +3 of 3: close ($262.57) is above both SMA20 ($260.07) and SMA50 ($255.52), with SMA20 above SMA50 and RSI14 at 53.8. No material news flagged for AMZN today.
+  2026-12-03  GOOGL  pred:down@50%  actual:down (-0.04%)  [CORRECT]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($291.76) is above SMA20 ($285.00) but below SMA50 ($313.42), with SMA20 below SMA50, RSI14 at 49.0. No material news flagged for GOOGL today.
+  2026-12-03  META   pred:down@50%  actual:down (-2.93%)  [CORRECT]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($646.37) is above SMA20 ($619.85) but below SMA50 ($667.06), with SMA20 below SMA50, RSI14 at 54.3. No material news flagged for META today.
+  2026-12-03  MSFT   pred:down@50%  actual:down (-2.00%)  [CORRECT]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($476.65) is below both SMA20 ($509.22) and SMA50 ($517.59), with SMA20 below SMA50 and RSI14 weak at 35.3. A flagged headline (quarterly dividend declaration) is routine corporate news that doesn't bear on next-day direction, so it does not override the call.
+  2026-12-03  NVDA   pred:down@50%  actual:down (-0.88%)  [CORRECT]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($151.83) is below both SMA20 ($161.47) and SMA50 ($197.64), with SMA20 below SMA50 and RSI14 at 39.8. No material news flagged for NVDA today.
+  2026-12-03  QQQ    pred:down@50%  actual:up   (+0.88%)  [WRONG]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($666.21) is above SMA20 ($660.50) but below SMA50 ($701.44), with SMA20 below SMA50, RSI14 at 48.5. No material news flagged for QQQ today.
+  2026-12-03  SMH    pred:down@50%  actual:up   (+3.15%)  [WRONG]
+    Reasoning: SMA trend alignment is net -3 of 3: close ($455.04) is below both SMA20 ($461.46) and SMA50 ($530.53), with SMA20 below SMA50 and RSI14 at 44.9. No material news flagged for SMH today.
+  2026-12-03  SPY    pred:down@50%  actual:up   (+0.03%)  [WRONG]
+    Reasoning: SMA trend alignment is net -1 of 3: close ($738.85) sits above SMA20 ($735.80) but below SMA50 ($755.29), with SMA20 itself below SMA50, RSI14 at 49.4. No material news flagged for SPY today.
+  2026-12-03  TSLA   pred:up  @52%  actual:up   (+0.02%)  [CORRECT]
+    Reasoning: SMA trend alignment is net +3 of 3: close ($424.63) is above both SMA20 ($385.05) and SMA50 ($380.75), with SMA20 above SMA50 and RSI14 at 62.7. No material news flagged for TSLA today.
+
+--- MISSES THIS WEEK (25) ---
+  2026-11-24 AMZN: predicted up@52%, actual down (-1.16%)
+    Signals cited: close_below_sma20, close_above_sma50, sma20_above_sma50
+  2026-11-24 MSFT: predicted down@50%, actual up (+0.65%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_above_sma50
+  2026-11-24 TSLA: predicted up@52%, actual down (-0.06%)
+    Signals cited: close_above_sma20, close_above_sma50, sma20_above_sma50
+  2026-11-25 META: predicted down@50%, actual up (+3.40%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-25 TSLA: predicted up@52%, actual down (-1.24%)
+    Signals cited: close_above_sma20, close_above_sma50, sma20_above_sma50
+  2026-11-30 AAPL: predicted up@52%, actual down (-1.67%)
+    Signals cited: close_above_sma20, close_above_sma50, sma20_above_sma50
+  2026-11-30 AMZN: predicted down@50%, actual up (+1.54%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_above_sma50
+  2026-11-30 GOOGL: predicted down@50%, actual up (+7.35%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-30 META: predicted down@50%, actual up (+0.39%)
+    Signals cited: close_above_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-30 NVDA: predicted down@50%, actual up (+1.19%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-30 QQQ: predicted down@50%, actual up (+1.11%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-30 SMH: predicted down@50%, actual up (+2.23%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-11-30 SPY: predicted down@50%, actual up (+0.45%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 AAPL: predicted up@52%, actual down (-0.40%)
+    Signals cited: close_above_sma20, close_above_sma50, sma20_above_sma50
+  2026-12-01 GOOGL: predicted down@50%, actual up (+1.73%)
+    Signals cited: close_above_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 META: predicted down@50%, actual up (+2.49%)
+    Signals cited: close_above_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 NVDA: predicted down@50%, actual up (+2.86%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 QQQ: predicted down@50%, actual up (+1.84%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 SMH: predicted down@50%, actual up (+4.16%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-01 SPY: predicted down@50%, actual up (+0.96%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-03 AAPL: predicted up@52%, actual down (-1.21%)
+    Signals cited: close_below_sma20, close_above_sma50, sma20_above_sma50
+  2026-12-03 AMZN: predicted up@52%, actual down (-1.47%)
+    Signals cited: close_above_sma20, close_above_sma50, sma20_above_sma50
+  2026-12-03 QQQ: predicted down@50%, actual up (+0.88%)
+    Signals cited: close_above_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-03 SMH: predicted down@50%, actual up (+3.15%)
+    Signals cited: close_below_sma20, close_below_sma50, sma20_below_sma50
+  2026-12-03 SPY: predicted down@50%, actual up (+0.03%)
+    Signals cited: close_above_sma20, close_below_sma50, sma20_below_sma50
+
+--- CAVEATS ---
+  ! 415 predictions span only 46 trading days. Same-day calls are correlated, so treat ~46 as the honest sample size for any aggregate number above.
+
+==============================================================================
+Note: the bar is 30+ graded predictions PER SYMBOL,
+      not pooled across symbols. Pooled counts flatter the sample.
+==============================================================================

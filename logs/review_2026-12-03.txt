@@ -1,0 +1,80 @@
+==============================================================================
+DAILY REVIEW - 2026-12-03
+==============================================================================
+
+OCTOBER GOAL:
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-03: $98,438.32  (-1.56%, -31% of the way)
+  Peak $99,999.88, now -1.56% from peak
+  Goal window closed $6,561.68 short.
+
+TRADES CLOSED:
+  Since 2026-12-03: no closed trades yet
+  October to date: 12 closed, 2 profitable / 10 not (17% win rate), net $-1,599.29
+    avg win  $+181.04
+    avg loss $-196.14
+    profit factor 0.18 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+
+PREDICTIONS:
+Predictions graded today: 10
+Correct: 5/10 = 50%
+Baseline 'always up': 40%
+Your edge vs always_up: +10%
+
+CORRECT (5):
+  GOOGL  called down@50%  -> down (-0.04%)
+    SMA trend alignment is net -1 of 3: close ($291.76) is above SMA20 ($285.00) but
+  META   called down@50%  -> down (-2.93%)
+    SMA trend alignment is net -1 of 3: close ($646.37) is above SMA20 ($619.85) but
+  MSFT   called down@50%  -> down (-2.00%)
+    SMA trend alignment is net -3 of 3: close ($476.65) is below both SMA20 ($509.22
+  NVDA   called down@50%  -> down (-0.88%)
+    SMA trend alignment is net -3 of 3: close ($151.83) is below both SMA20 ($161.47
+  TSLA   called up  @52%  -> up   (+0.02%)
+    SMA trend alignment is net +3 of 3: close ($424.63) is above both SMA20 ($385.05
+
+WRONG (5):
+  AAPL   called up  @52%  -> down (-1.21%)
+    Signals: close_below_sma20, close_above_sma50, sma20_above_sma50
+    SMA trend alignment is net +1 of 3: close ($351.07) is just below SMA20 ($351.16
+  AMZN   called up  @52%  -> down (-1.47%)
+    Signals: close_above_sma20, close_above_sma50, sma20_above_sma50
+    SMA trend alignment is net +3 of 3: close ($262.57) is above both SMA20 ($260.07
+  QQQ    called down@50%  -> up   (+0.88%)
+    Signals: close_above_sma20, close_below_sma50, sma20_below_sma50
+    SMA trend alignment is net -1 of 3: close ($666.21) is above SMA20 ($660.50) but
+  SMH    called down@50%  -> up   (+3.15%)
+    Signals: close_below_sma20, close_below_sma50, sma20_below_sma50
+    SMA trend alignment is net -3 of 3: close ($455.04) is below both SMA20 ($461.46
+  SPY    called down@50%  -> up   (+0.03%)
+    Signals: close_above_sma20, close_below_sma50, sma20_below_sma50
+    SMA trend alignment is net -1 of 3: close ($738.85) sits above SMA20 ($735.80) b
+
+WHAT WENT WELL:
+  Most reliable signals today:
+    - close_below_sma50: 4/5 correct predictions
+    - sma20_below_sma50: 4/5 correct predictions
+    - close_above_sma20: 3/5 correct predictions
+
+WHAT WENT WRONG:
+  Signals that led to misses:
+    - close_above_sma20: 3/5 wrong predictions
+    - close_below_sma50: 3/5 wrong predictions
+    - sma20_below_sma50: 3/5 wrong predictions
+  Biggest magnitude misses:
+    - AMZN: called up, actual down (-1.47%)
+    - SMH: called down, actual up (+3.15%)
+
+==============================================================================
