@@ -225,14 +225,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "regulatory_legal",
-          "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
-          "url": "https://glenbrook.com/payments-news/all-payments-news/",
-          "created_at": "2026-12-03T11:31:33Z"
-        }
-      ]
+      "material_news": []
     },
     "MSFT": {
       "latest_close": 450.2,
@@ -969,6 +962,16 @@
       "symbols": [
         "AAPL"
       ],
+      "headline": "Apple Announces 400,000 Apps Optimized for iPhone Duo",
+      "summary": "Apple reported that over 400,000 applications are now optimized for its foldable iPhone Duo, doubling the count from two weeks prior.",
+      "source": "fiscal.ai",
+      "url": "https://www.nasdaq.com/articles/apple-says-over-400000-apps-are-optimized-iphone-duo",
+      "created_at": "2026-12-05T03:01:20Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
       "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
       "summary": "Apple is reportedly adjusting its production schedule for the upcoming iPhone 18 and iPhone 18e models, with mass production now expected to begin in January 2027.",
       "source": "fiscal.ai",
@@ -1134,16 +1137,6 @@
       "source": "fiscal.ai",
       "url": "https://technologymagazine.com/news/how-cgi-is-strengthening-nhs-data-access-with-microsoft",
       "created_at": "2026-12-03T13:01:15Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
-      "summary": "The U.S. Court of Appeals for the Ninth Circuit has denied Apple's request to appeal the class certification in a multibillion-dollar antitrust lawsuit regarding its mobile wallet market.",
-      "source": "fiscal.ai",
-      "url": "https://glenbrook.com/payments-news/all-payments-news/",
-      "created_at": "2026-12-03T11:31:33Z"
     }
   ]
 }
