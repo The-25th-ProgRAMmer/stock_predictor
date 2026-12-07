@@ -1,0 +1,78 @@
+==============================================================================
+DAILY REVIEW - 2026-12-04
+==============================================================================
+
+OCTOBER GOAL:
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-05: $98,438.32  (-1.56%, -31% of the way)
+  Peak $99,999.88, now -1.56% from peak
+  Goal window closed $6,561.68 short.
+
+TRADES CLOSED:
+  Since 2026-12-04: no closed trades yet
+  October to date: 12 closed, 2 profitable / 10 not (17% win rate), net $-1,599.29
+    avg win  $+181.04
+    avg loss $-196.14
+    profit factor 0.18 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+
+PREDICTIONS:
+Predictions graded today: 10
+Correct: 7/10 = 70%
+Baseline 'always up': 0%
+Your edge vs always_up: +70%
+
+CORRECT (7):
+  GOOGL  called down@50%  -> down (-2.14%)
+    Close ($291.66) is above SMA20 ($285.13) but below SMA50 ($312.49), SMA20 below 
+  META   called down@50%  -> down (-0.26%)
+    Close ($627.40) is above SMA20 ($619.72) but below SMA50 ($664.73), SMA20 below 
+  MSFT   called down@50%  -> down (-3.63%)
+    Close ($467.13) is below both SMA20 ($504.83) and SMA50 ($516.94), a net -3/3 tr
+  NVDA   called down@50%  -> down (-7.87%)
+    Close ($150.50) is below both SMA20 ($159.00) and SMA50 ($196.14), a net -3/3 tr
+  QQQ    called down@50%  -> down (-2.61%)
+    Close ($672.10) is above SMA20 ($659.52) but below SMA50 ($700.06), SMA20 below 
+  SMH    called down@50%  -> down (-6.10%)
+    Close ($469.36) is above SMA20 ($459.71) but below SMA50 ($527.89), SMA20 below 
+  SPY    called down@50%  -> down (-1.47%)
+    Close ($739.03) sits above SMA20 ($734.41) but below SMA50 ($754.71), with SMA20
+
+WRONG (3):
+  AAPL   called up  @52%  -> down (-0.32%)
+    Signals: close<SMA20 but >SMA50 (net +1/3), RSI14 47.9 neutral, SMA50 slope +1.0%/10d
+    Close ($346.83) is just below SMA20 ($351.03) but above SMA50 ($344.35), with SM
+  AMZN   called up  @52%  -> down (-1.67%)
+    Signals: close<SMA20 but >SMA50 (net +1/3), RSI14 51.0 neutral, SMA50 slope +0.2%/10d
+    Close ($258.72) is just below SMA20 ($259.70) but above SMA50 ($255.71), SMA20 a
+  TSLA   called up  @52%  -> down (-3.32%)
+    Signals: close>SMA20 and >SMA50 (net +3/3), RSI14 62.8 (not a reversal signal), pct_20d +10.3%
+    Close ($424.71) is above both SMA20 ($387.02) and SMA50 ($381.64), a net +3/3 tr
+
+WHAT WENT WELL:
+  Most reliable signals today:
+    - close>SMA20 but <SMA50 (net -1/3): 5/7 correct predictions
+    - close<SMA20 and <SMA50 (net -3/3): 2/7 correct predictions
+    - RSI14 49.6 neutral: 1/7 correct predictions
+
+WHAT WENT WRONG:
+  Signals that led to misses:
+    - close<SMA20 but >SMA50 (net +1/3): 2/3 wrong predictions
+    - RSI14 47.9 neutral: 1/3 wrong predictions
+    - SMA50 slope +1.0%/10d: 1/3 wrong predictions
+  Biggest magnitude misses:
+    - AMZN: called up, actual down (-1.67%)
+    - TSLA: called up, actual down (-3.32%)
+
+==============================================================================
