@@ -508,6 +508,12 @@
       "material_news": [
         {
           "event": "corporate",
+          "headline": "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+          "url": "https://www.marketscreener.com/news/nvidia-investor-accuses-board-of-breaching-duties-in-reinstating-ceo-jensen-huang-ce7850dad98cf621",
+          "created_at": "2026-12-08T11:32:05Z"
+        },
+        {
+          "event": "corporate",
           "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
           "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to",
           "created_at": "2026-12-07T12:31:32Z"
@@ -654,7 +660,14 @@
           "Volume 2.2x its 20-day average. Heavy volume has preceded reversals slightly more often than continuation; context only."
         ]
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "rating_change",
+          "headline": "BNP Paribas Downgrades Tesla to Underperform",
+          "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-tesla-to-underperform-from-neutral-price-target-is-268-ce7850dad888f421",
+          "created_at": "2026-12-08T12:31:51Z"
+        }
+      ]
     },
     "SMH": {
       "latest_close": 423.14,
@@ -933,6 +946,116 @@
   "news": [
     {
       "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
+      "summary": "Microsoft is reportedly moving to end nondisclosure agreements with local government officials regarding its data center developments.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1kubcmg&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F5248-BMS%22%7D",
+      "created_at": "2026-12-08T13:02:20Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
+      "summary": "Apple is strengthening its presence in Germany by opening its first European app developer support center in Berlin and expanding its existing chip design facility in Munich.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.at/nachrichten/aktien/apple-aktie-tiefer-erstes-europaisches-entwicklerzentrum-entsteht-in-berlin-1036831129",
+      "created_at": "2026-12-08T12:32:30Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "BNP Paribas Downgrades Tesla to Underperform",
+      "summary": "BNP Paribas has downgraded Tesla's stock rating from Neutral to Underperform, setting a price target of $268.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-tesla-to-underperform-from-neutral-price-target-is-268-ce7850dad888f421",
+      "created_at": "2026-12-08T12:31:51Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon expands same-day fresh grocery delivery to over 3,000 US cities",
+      "summary": "Amazon has expanded its same-day fresh grocery delivery service to more than 3,000 cities and towns across the United States, introducing new shopping features and delivery-window options.",
+      "source": "fiscal.ai",
+      "url": "https://stockhouse.com/news/newswire/2026/12/08/amazon-expands-same-day-fresh-grocery-delivery-to-3-000-us-cities",
+      "created_at": "2026-12-08T12:31:25Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
+      "summary": "Microsoft, Nvidia, and OpenAI are partnering with Notion to simplify the transfer of data between AI agents, aiming to improve interoperability for users.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/nvidia-microsoft-and-openai-team-up-to-help-ai-agents-share-data",
+      "created_at": "2026-12-08T12:31:25Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Platforms Unveils 'Scam Alert' to Protect WhatsApp Users",
+      "summary": "Meta has introduced a new 'Scam Alert' feature designed to enhance security for WhatsApp users on mobile devices.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/meta-platforms-unveils-scam-alert-to-protect-mobile-phone-whatsapp-users-ce7850dad98bf52c",
+      "created_at": "2026-12-08T11:32:05Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Weighs India Launch for AI Agent Muse",
+      "summary": "Meta is considering the introduction of its personal AI agent, Muse, in India, one of its largest markets for WhatsApp and Instagram.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/meta-likely-to-bring-muse-to-india-in-december",
+      "created_at": "2026-12-08T11:32:05Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+      "summary": "An investor has initiated legal action against the NVIDIA board, alleging a breach of fiduciary duties related to the reinstatement of CEO Jensen Huang.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-investor-accuses-board-of-breaching-duties-in-reinstating-ceo-jensen-huang-ce7850dad98cf621",
+      "created_at": "2026-12-08T11:32:05Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Legal Proceedings Resume in Amazon Quebec Warehouse Closures Case",
+      "summary": "Hearings have resumed at the Quebec Labour Administrative Tribunal regarding the 2025 closure of seven Amazon warehouses in the province, which resulted in over 4,500 job losses.",
+      "source": "fiscal.ai",
+      "url": "https://www.newswire.ca/fr/news-releases/fermetures-sauvages-le-proces-d-amazon-reprend-aujourd-hui-866958635.html",
+      "created_at": "2026-12-08T11:31:49Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "EU Designates Amazon Cloud Services as Gatekeeper Under Digital Markets Act",
+      "summary": "The European Commission has officially designated Amazon's cloud computing business as a gatekeeper under the EU's Digital Markets Act (DMA), requiring compliance within six months.",
+      "source": "fiscal.ai",
+      "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
+      "created_at": "2026-12-08T11:31:49Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
+      "summary": "The European Commission has officially designated Microsoft's cloud computing business, Azure, as a gatekeeper under the EU's Digital Markets Act (DMA), requiring the company to comply with new interoperability and data access regulations.",
+      "source": "fiscal.ai",
+      "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
+      "created_at": "2026-12-08T11:31:28Z"
+    },
+    {
+      "symbols": [
         "META"
       ],
       "headline": "Meta to Implement New Online Safety Measures for Teenagers in the UK",
@@ -950,16 +1073,6 @@
       "source": "fiscal.ai",
       "url": "https://appleosophy.com/2026/12/07/apple-rolls-out-rc-versions-of-ios-27-3-watchos-27-3-macos-27-3-and-more/",
       "created_at": "2026-12-08T03:01:32Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Integrates Muse AI with ALL Accor Booking Platform",
-      "summary": "Meta has integrated its Muse AI agent with the ALL Accor hotel booking and loyalty program to facilitate travel planning.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fdadacai-101774928%22%7D",
-      "created_at": "2026-12-08T01:03:03Z"
     },
     {
       "symbols": [
@@ -983,56 +1096,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "Meta Launches Muse AI Agent in the European Union",
-      "summary": "Meta has expanded the availability of its Muse AI agent by launching the service in the European Union via the iOS App Store.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhdifg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FUYG-US%22%7D",
-      "created_at": "2026-12-07T20:01:51Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
-      "summary": "A security test indicates that the Microsoft Graph API does not yet support post-quantum cryptography, despite the company's public commitment to the transition.",
-      "source": "fiscal.ai",
-      "url": "https://www.securitymagazine.com/articles/102770-is-microsofts-api-ready-for-post-quantum-computing",
-      "created_at": "2026-12-07T19:01:24Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE",
-      "summary": "Space42 and Amazon Leo have entered into an agreement to deliver high-capacity low Earth orbit (LEO) broadband services to public sector, enterprise, and residential customers in the UAE, with services expected by Q4 2027.",
-      "source": "fiscal.ai",
-      "url": "https://www.newswirenz.co.nz/media-releases.html?id=1063484&headline=space42-and-amazon-leo-establish-low-earth-orbit-broadband-services-in-the-uae",
-      "created_at": "2026-12-07T13:01:34Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Participates in Blue Origin's $10 Billion Series A Funding Round",
-      "summary": "Amazon has invested in Blue Origin's first external funding round, which raised over $10 billion at a $140 billion valuation to accelerate the development of rocket manufacturing and satellite constellations.",
-      "source": "fiscal.ai",
-      "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/",
-      "created_at": "2026-12-07T13:01:34Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
-      "summary": "AWS unveiled a suite of new AI-focused technologies, including the Trainium3SR inference system, the Amazon Ergo model, and the AWS Greenlight governance service, to support scalable and secure AI agent deployment.",
-      "source": "fiscal.ai",
-      "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index",
-      "created_at": "2026-12-07T12:31:38Z"
-    },
-    {
-      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
@@ -1053,26 +1116,6 @@
     },
     {
       "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Explores Potential App Store for AI Agents",
-      "summary": "Apple has reportedly held internal discussions regarding the creation of an App Store specifically for artificial intelligence agents.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27",
-      "created_at": "2026-12-07T11:31:53Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
-      "summary": "Microsoft has issued a security advisory regarding a vulnerability in its Exchange Server software, identified as CVE-2026-145693.",
-      "source": "fiscal.ai",
-      "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft",
-      "created_at": "2026-12-07T11:31:23Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "Tesla Expands Robotaxi Service Area in Austin",
@@ -1080,26 +1123,6 @@
       "source": "fiscal.ai",
       "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
       "created_at": "2026-12-07T02:01:23Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "California Judge Issues Tentative Ruling in Tesla Race Discrimination Case",
-      "summary": "A California judge issued a tentative decision finding that race discrimination was a 'standard operating procedure' at Tesla's Fremont factory.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/stock/002594-SZ?chain_id=Name1K9-3FXPhg.1lh99c0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A61%2C%22invite%22%3A%22103066836%22%2C%22promote_content%22%3A%22mm%3Afeed%3A111187552960518%22%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F300339-SZ%22%7D",
-      "created_at": "2026-12-06T14:03:46Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Releases Preview of MAI-Transcribe-2.5 Speech Model",
-      "summary": "Microsoft has launched a public preview of its new speech transcription model, MAI-Transcribe-2.5, which supports 65 languages.",
-      "source": "fiscal.ai",
-      "url": "https://www.actuia.com/veille/2026-12-06/",
-      "created_at": "2026-12-06T14:02:43Z"
     }
   ]
 }
