@@ -56,7 +56,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="resolve and print, send nothing")
     ap.add_argument("--force", action="store_true", help="skip the pre-open timing window check")
+    ap.add_argument("--strict", action="store_true",
+                    help="exit 1 when outside the entry window, so a missed morning fails the run loudly")
     args = ap.parse_args()
+    miss = 1 if args.strict else 0
 
     acct = broker.assert_paper_account()
     portfolio = float(acct["equity"])
@@ -70,14 +73,15 @@ def main() -> int:
     if clk["is_open"]:
         print("market is already open - opening-auction orders are no longer accepted")
         if not args.force and not args.dry_run:
-            return 0
+            return miss
     elif not args.force and not args.dry_run:
         if minutes > MAX_MINUTES_BEFORE_OPEN:
             print(f"next open is {minutes:.0f} min away (> {MAX_MINUTES_BEFORE_OPEN}) - too early, exiting")
-            return 0
+            # Far off means a holiday or weekend push, not a missed morning.
+            return miss if minutes <= 200 else 0
         if minutes < MIN_MINUTES_BEFORE_OPEN:
             print(f"next open is {minutes:.0f} min away (< {MIN_MINUTES_BEFORE_OPEN}) - too late, exiting")
-            return 0
+            return miss
 
     # A forced run during the session is a manual catch-up after a missed open:
     # the auction is gone, so enter at market in the regular session instead.

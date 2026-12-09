@@ -32,6 +32,7 @@ API = "https://api.github.com/repos/The-25th-ProgRAMmer/stock_predictor"
 PREDICTIONS = Path(__file__).parent / "logs" / "predictions.jsonl"
 NY = ZoneInfo("America/New_York")
 OPEN_STEPS = (
+    "Wait for the pre-open window",
     "Enter positions",
     "Wait for the opening fills",
     "Arm take-profit and stop",
@@ -72,7 +73,9 @@ def check(day: date) -> tuple[list[str], list[str], list[str]]:
     lo, hi = entry_window(day)
     run = None
     runs = gh(f"/actions/workflows/paper-trade.yml/runs?event=push&created={iso}&per_page=30")["workflow_runs"]
-    in_window = [r for r in runs if lo <= utc(r["created_at"]) <= hi]
+    # The open leg waits on the runner for the window, so a run that started up
+    # to ~3h early still enters on time; only a start after the window is a miss.
+    in_window = [r for r in runs if hi - timedelta(minutes=200) <= utc(r["created_at"]) <= hi]
     if not runs:
         fails.append("no push-triggered Paper Trade run today: the predictions push did not "
                      "start the trade workflow")

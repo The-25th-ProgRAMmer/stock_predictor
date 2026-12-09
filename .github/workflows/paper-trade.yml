@@ -72,7 +72,7 @@ concurrency:
 jobs:
   trade:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -109,6 +109,35 @@ jobs:
             echo "dry=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # The push arrives at a fixed UTC time but the open moves with US daylight
+      # saving (13:30 UTC in summer, 14:30 in winter). In winter the push lands
+      # ~135 min before the open - outside enter_trades.py's 75-min window - and
+      # every entry was silently skipped from Nov 2 to Dec 9 2026. So wait here
+      # until the window opens; the repo is public, so runner minutes are free.
+      - name: Wait for the pre-open window
+        if: steps.leg.outputs.leg == 'open'
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          python - <<'PY'
+          import time
+          from datetime import datetime, timezone
+          import broker
+          clk = broker.clock()
+          if clk["is_open"]:
+              raise SystemExit(0)
+          minutes = (datetime.fromisoformat(clk["next_open"]) - datetime.now(timezone.utc)).total_seconds() / 60
+          target = 65  # inside enter_trades.py's 3-75 min window, with margin both sides
+          if minutes <= target:
+              print(f"open is {minutes:.0f} min away - already in the window")
+          elif minutes > 200:
+              print(f"open is {minutes:.0f} min away - not a trading morning, not waiting")
+          else:
+              print(f"open is {minutes:.0f} min away - waiting {minutes - target:.0f} min for the entry window")
+              time.sleep((minutes - target) * 60)
+          PY
+
       - name: Enter positions
         if: steps.leg.outputs.leg == 'enter' || steps.leg.outputs.leg == 'open'
         env:
@@ -118,6 +147,10 @@ jobs:
         run: |
           if [ "${{ steps.leg.outputs.dry }}" = "true" ]; then
             python enter_trades.py --dry-run
+          elif [ "${{ steps.leg.outputs.leg }}" = "open" ]; then
+            # Strict: the open leg missing the window fails the run, and GitHub
+            # emails the owner - entries were skipped silently for five weeks.
+            python enter_trades.py --strict
           else
             python enter_trades.py
           fi
