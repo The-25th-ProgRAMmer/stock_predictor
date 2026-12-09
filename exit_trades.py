@@ -98,8 +98,9 @@ def main() -> int:
         entry = tradelog.entry_for_symbol(log, sym)
         coid = f"flat-{today}-{sym}"
         try:
-            o = broker.submit(sym, qty, "sell" if side == "long" else "buy", "cls", coid)
-            print(f"         -> market-on-close {o['id']} ({o['status']})")
+            # "day", not "cls": paper does not simulate the closing auction.
+            o = broker.submit(sym, qty, "sell" if side == "long" else "buy", "day", coid)
+            print(f"         -> market {o['id']} ({o['status']})")
             rows.append({
                 "event": "exit_submitted",
                 "symbol": sym,

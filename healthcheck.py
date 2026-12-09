@@ -32,9 +32,9 @@ API = "https://api.github.com/repos/The-25th-ProgRAMmer/stock_predictor"
 PREDICTIONS = Path(__file__).parent / "logs" / "predictions.jsonl"
 NY = ZoneInfo("America/New_York")
 OPEN_STEPS = (
-    "Wait for the pre-open window",
+    "Wait for the open",
     "Enter positions",
-    "Wait for the opening fills",
+    "Wait for the fills",
     "Arm take-profit and stop",
     "Reconcile fills and P&L",
 )
@@ -47,9 +47,9 @@ def gh(path: str) -> dict:
 
 
 def entry_window(day: date) -> tuple[datetime, datetime]:
-    """When enter_trades.py will act: 75..3 minutes before the 09:30 ET open."""
+    """When enter_trades.py will act: 1..30 minutes after the 09:30 ET open."""
     opens = datetime.combine(day, time(9, 30), NY).astimezone(timezone.utc)
-    return opens - timedelta(minutes=75), opens - timedelta(minutes=3)
+    return opens + timedelta(minutes=1), opens + timedelta(minutes=30)
 
 
 def utc(stamp: str) -> datetime:

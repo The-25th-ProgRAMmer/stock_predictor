@@ -128,9 +128,12 @@ def main() -> int:
         else:
             coid = f"time-{today}-{sym}"
             try:
+                # Regular-session market, not "cls": Alpaca paper does not simulate
+                # the auctions, and an unfilled exit after cancelling the bracket
+                # would leave the position with no stop at all.
                 o = broker.submit(sym, qty, "sell" if side == "long" else "buy",
-                                  "cls", coid)
-                print(f"         -> market-on-close {o['id']} ({o['status']})")
+                                  "day", coid)
+                print(f"         -> market {o['id']} ({o['status']})")
                 rows.append({
                     "event": "exit_submitted",
                     "symbol": sym,

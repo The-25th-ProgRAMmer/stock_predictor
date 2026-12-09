@@ -4,18 +4,21 @@ name: Paper Trade
 # only reach github.com and pypi.org, so it cannot talk to Alpaca at all.
 #
 # The morning is driven by a PUSH, not the clock. GitHub starts scheduled runs
-# hours late (measured 5-8h in October 2026), and enter_trades.py only acts
-# between 75 and 3 minutes before the open, because opening-auction orders are
-# refused once trading starts. A push starts a run within seconds, so the cloud
-# routine committing the day's predictions (~12:25 UTC) is what fires the
-# "open" leg: enter, wait for the opening fills, arm their brackets, reconcile.
+# hours late (measured 5-8h in October 2026). A push starts a run within
+# seconds, so the cloud routine committing the day's predictions (~12:15 UTC)
+# fires the "open" leg: wait on the runner until 2 min after the open (09:30 ET,
+# so 13:30 UTC in summer, 14:30 in winter), enter with regular-session market
+# orders, wait for the fills, arm their brackets, reconcile.
+#
+# No auction orders anywhere: Alpaca paper does not simulate the opening or
+# closing auction, and 86 of 90 opg entries in October 2026 expired unfilled.
 #
 # The scheduled legs remain as a backup and for the evening sweep. Every script
 # gates on Alpaca's own /v2/clock, so a run outside its window exits untouched:
 #
-#   enter  12:20-14:20 UTC, every 20 min   opening-auction orders
-#   arm    13:45 / 14:45 UTC               attach a take-profit / stop pair to each fill
-#   sweep  19:30 / 20:30 UTC               time-stop 21+ sessions old; flag unbracketed
+#   enter  13:35 / 13:50 / 14:35 / 14:50 UTC   1-30 min after the open (EDT / EST)
+#   arm    13:45 / 14:45 UTC                   attach a take-profit / stop pair to each fill
+#   sweep  19:30 / 20:30 UTC                   time-stop 21+ sessions old; flag unbracketed
 #
 # Duplicates are free: the client_order_id is deterministic, so Alpaca rejects a
 # second entry instead of doubling up, and arming skips protected positions.
@@ -37,13 +40,10 @@ on:
     branches: [main]
     paths: [logs/predictions.jsonl]
   schedule:
-    - cron: "20 12 * * 1-5"
-    - cron: "40 12 * * 1-5"
-    - cron: "0 13 * * 1-5"
-    - cron: "20 13 * * 1-5"
-    - cron: "40 13 * * 1-5"
-    - cron: "0 14 * * 1-5"
-    - cron: "20 14 * * 1-5"
+    - cron: "35 13 * * 1-5"
+    - cron: "50 13 * * 1-5"
+    - cron: "35 14 * * 1-5"
+    - cron: "50 14 * * 1-5"
     - cron: "45 13 * * 1-5"
     - cron: "45 14 * * 1-5"
     - cron: "30 19 * * 1-5"
@@ -96,9 +96,8 @@ jobs:
             # a silent fallback would quietly run the wrong leg at the wrong hour
             # if a schedule were added here and not mapped below.
             case "${{ github.event.schedule }}" in
-              "20 12 * * 1-5"|"40 12 * * 1-5"|"0 13 * * 1-5"|\
-              "20 13 * * 1-5"|"40 13 * * 1-5"|"0 14 * * 1-5"|\
-              "20 14 * * 1-5")                  echo "leg=enter" >> "$GITHUB_OUTPUT" ;;
+              "35 13 * * 1-5"|"50 13 * * 1-5"|\
+              "35 14 * * 1-5"|"50 14 * * 1-5")  echo "leg=enter" >> "$GITHUB_OUTPUT" ;;
               "45 13 * * 1-5"|"45 14 * * 1-5")  echo "leg=arm"   >> "$GITHUB_OUTPUT" ;;
               "30 19 * * 1-5"|"30 20 * * 1-5")  echo "leg=sweep" >> "$GITHUB_OUTPUT" ;;
               *)
@@ -110,11 +109,11 @@ jobs:
           fi
 
       # The push arrives at a fixed UTC time but the open moves with US daylight
-      # saving (13:30 UTC in summer, 14:30 in winter). In winter the push lands
-      # ~135 min before the open - outside enter_trades.py's 75-min window - and
-      # every entry was silently skipped from Nov 2 to Dec 9 2026. So wait here
-      # until the window opens; the repo is public, so runner minutes are free.
-      - name: Wait for the pre-open window
+      # saving (13:30 UTC in summer, 14:30 in winter), so wait on the runner
+      # until just after it. Entries were silently skipped Nov 2 - Dec 9 2026
+      # when a fixed window stopped lining up. The repo is public, so runner
+      # minutes are free.
+      - name: Wait for the open
         if: steps.leg.outputs.leg == 'open'
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
@@ -126,16 +125,14 @@ jobs:
           import broker
           clk = broker.clock()
           if clk["is_open"]:
+              print("market already open")
               raise SystemExit(0)
           minutes = (datetime.fromisoformat(clk["next_open"]) - datetime.now(timezone.utc)).total_seconds() / 60
-          target = 65  # inside enter_trades.py's 3-75 min window, with margin both sides
-          if minutes <= target:
-              print(f"open is {minutes:.0f} min away - already in the window")
-          elif minutes > 200:
+          if minutes > 200:
               print(f"open is {minutes:.0f} min away - not a trading morning, not waiting")
           else:
-              print(f"open is {minutes:.0f} min away - waiting {minutes - target:.0f} min for the entry window")
-              time.sleep((minutes - target) * 60)
+              print(f"open is {minutes:.0f} min away - waiting until 2 min after it")
+              time.sleep((minutes + 2) * 60)
           PY
 
       - name: Enter positions
@@ -155,29 +152,11 @@ jobs:
             python enter_trades.py
           fi
 
-      # Arming needs real fill prices, which only exist once the opening auction
-      # has run. Waiting here keeps the brackets from depending on a late cron.
-      - name: Wait for the opening fills
+      # Arming needs real fill prices. Session market orders fill in seconds
+      # (all 9 of the 2026-12-09 catch-up did within 20s); a minute is margin.
+      - name: Wait for the fills
         if: steps.leg.outputs.leg == 'open'
-        env:
-          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-        run: |
-          python - <<'PY'
-          import time
-          from datetime import datetime, timezone
-          import broker
-          clk = broker.clock()
-          if clk["is_open"]:
-              print("market already open - arming now")
-              raise SystemExit(0)
-          wait = (datetime.fromisoformat(clk["next_open"]) - datetime.now(timezone.utc)).total_seconds() + 300
-          if wait > 100 * 60:
-              print(f"next open is {wait / 60:.0f} min away - nothing was entered, not waiting")
-              raise SystemExit(0)
-          print(f"waiting {wait / 60:.0f} min for the open and its fills")
-          time.sleep(wait)
-          PY
+        run: sleep 60
 
       - name: Arm take-profit and stop
         if: steps.leg.outputs.leg == 'arm' || steps.leg.outputs.leg == 'open'

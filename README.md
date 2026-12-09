@@ -131,7 +131,9 @@ rounds to zero shares is reported as a skip, never silently dropped.
 
 ### How a position is exited
 
-Entry is a market-on-open (`opg`) order. Positions are **not** flattened at the
+Entry is a regular-session market order sent 1-30 minutes after the open. Not an
+opening-auction (`opg`) order: Alpaca paper does not simulate the auction, and
+86 of 90 `opg` entries in October 2026 expired unfilled. Positions are **not** flattened at the
 close — each one is held until one of three things happens.
 
 1. **Take-profit**, at `2 x` the symbol's average daily move from entry.
@@ -269,8 +271,9 @@ GitHub Actions (11:45 UTC)      cloud routine (12:00 UTC)
                                    append_prediction.py -> logs/predictions.jsonl
                                    git push
 
-GitHub Actions, market hours (both crons of each pair gate on /v2/clock)
-  13:00 / 14:00  enter_trades.py  -> opg orders from today's predictions
+GitHub Actions, market hours (every leg gates on /v2/clock)
+  on the predictions push: wait for open+2min, enter, arm, reconcile
+  13:35-14:50    enter_trades.py  -> backup: market orders 1-30 min after the open
   13:45 / 14:45  arm_exits.py     -> rests one OCO per new fill, then reconcile
   19:30 / 20:30  sweep_exits.py   -> 21-session time stop, then reconcile
                  (between those, the brackets sit at Alpaca and fill by themselves)
@@ -279,8 +282,9 @@ GitHub Actions, market hours (both crons of each pair gate on /v2/clock)
 `predict.py` exits non-zero on missing or stale (>4 days) data rather than letting
 the agent invent numbers.
 
-Reconciliation runs on the morning leg as well as the evening one, because a
-closing-auction exit submitted at 19:30 does not fill until the 20:00 close.
+Reconciliation runs on the morning leg as well as the evening one, because
+brackets can fill overnight-adjacent (at the next open) and are only discovered
+by the next run.
 
 ## Running
 
