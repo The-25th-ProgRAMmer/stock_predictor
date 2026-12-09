@@ -225,7 +225,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "Apple Challenges EU's $2 Billion Antitrust Fine",
+          "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine",
+          "created_at": "2026-12-09T11:31:39Z"
+        }
+      ]
     },
     "MSFT": {
       "latest_close": 476.97,
@@ -435,7 +442,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "rating_change",
+          "headline": "Stifel Initiates Coverage on Amazon with Buy Rating",
+          "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
+          "created_at": "2026-12-09T11:32:34Z"
+        }
+      ]
     },
     "NVDA": {
       "latest_close": 129.77,
@@ -505,14 +519,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "regulatory_legal",
-          "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
-          "url": "https://www.marketscreener.com/news/three-defendants-charged-by-doj-with-conspiring-to-divert-nvidia-technology-to-china-in-superseding-ce7850dadd8df12c",
-          "created_at": "2026-12-08T19:02:06Z"
-        }
-      ]
+      "material_news": []
     },
     "META": {
       "latest_close": 660.37,
@@ -582,7 +589,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
+          "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722",
+          "created_at": "2026-12-09T16:02:42Z"
+        }
+      ]
     },
     "TSLA": {
       "latest_close": 364.52,
@@ -652,7 +666,20 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "rating_change",
+          "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
+          "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
+          "created_at": "2026-12-09T13:01:45Z"
+        },
+        {
+          "event": "corporate",
+          "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
+          "url": "https://www.moomoo.com/futures/XTSLA2706-US",
+          "created_at": "2026-12-09T11:31:28Z"
+        }
+      ]
     },
     "SMH": {
       "latest_close": 423.02,
@@ -933,11 +960,121 @@
       "symbols": [
         "META"
       ],
-      "headline": "Meta Board Updates Officer Designation for CTO Andrew Bosworth",
-      "summary": "Meta's board of directors has determined that Chief Technology Officer Andrew Bosworth no longer meets the criteria for a Section 16 'officer' under SEC rules.",
+      "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
+      "summary": "The UK's Competition and Markets Authority (CMA) has launched an investigation into Meta regarding allegations that it is restricting third-party AI assistants' access to WhatsApp.",
       "source": "fiscal.ai",
-      "url": "https://www.quantisnow.com/insight/meta-platforms-inc-filed-sec-form-8-k-leadership-update-6821078",
-      "created_at": "2026-12-09T03:01:35Z"
+      "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
+      "created_at": "2026-12-09T16:02:42Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
+      "summary": "App developer Simply has launched its 'Simply Sing' application for Meta Ray-Ban smart glasses, enabling a hands-free singing experience with lyrics displayed in the lens.",
+      "source": "fiscal.ai",
+      "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722",
+      "created_at": "2026-12-09T16:02:42Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
+      "summary": "IBM and Amazon Web Services (AWS) have launched the IBM AWS Transformation Group (IATG) to help enterprises modernize business processes using agentic AI and post-quantum cryptography.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks-302962002.html",
+      "created_at": "2026-12-09T16:01:26Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
+      "summary": "Arete has initiated research coverage on Tesla, assigning the stock a Neutral rating and setting a price target of $340.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
+      "created_at": "2026-12-09T13:01:45Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA and Nokia Advance Distributed Intelligence Networks",
+      "summary": "NVIDIA and Nokia are expanding their collaboration on AI-driven network optimization, utilizing digital twin technology to enhance 5G and future 6G network performance.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
+      "created_at": "2026-12-09T13:01:36Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Launches New Instagram Parental Alerts to Combat Sextortion",
+      "summary": "Meta has introduced new parental alerts on Instagram in the U.S., Canada, the U.K., and Australia to notify parents when their teens interact with suspected sextortion accounts.",
+      "source": "fiscal.ai",
+      "url": "https://wjno.iheart.com/content/2026-12-09-meta-adds-parents-alerts-to-fight-sextortion/",
+      "created_at": "2026-12-09T13:01:30Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
+      "summary": "Nvidia, OpenAI, and Microsoft have reportedly formed a consortium focused on the development and deployment of AI agents.",
+      "source": "fiscal.ai",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
+      "created_at": "2026-12-09T12:31:52Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
+      "summary": "Nokia and SK Telecom are utilizing NVIDIA's Aerial Omniverse Digital Twin platform to simulate and optimize 5G network performance.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
+      "created_at": "2026-12-09T12:31:38Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Stifel Initiates Coverage on Amazon with Buy Rating",
+      "summary": "Investment firm Stifel has initiated coverage on Amazon.com, Inc. with a 'buy' rating and a price target of $325.",
+      "source": "fiscal.ai",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
+      "created_at": "2026-12-09T11:32:34Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Restores Services Following Brief Outage",
+      "summary": "Apple resolved a brief service disruption that impacted several of its digital platforms, including the App Store and Apple Music.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007098324/apple-restores-certain-services-following-brief-outage",
+      "created_at": "2026-12-09T11:31:39Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Challenges EU's $2 Billion Antitrust Fine",
+      "summary": "Apple has appeared before the European Union's second-highest court to contest a 1.84 billion-euro ($2 billion) antitrust fine related to its App Store policies.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine",
+      "created_at": "2026-12-09T11:31:39Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
+      "summary": "Tesla Chief Financial Officer Vaibhav Taneja sold 2,898 shares of company stock on December 5, 2026, according to an SEC filing.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/futures/XTSLA2706-US",
+      "created_at": "2026-12-09T11:31:28Z"
     },
     {
       "symbols": [
@@ -971,16 +1108,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "Meta Introduces Muse Ember 1.1 AI Model",
-      "summary": "Meta has released Muse Ember 1.1, an updated artificial intelligence model that offers improved efficiency and lower operational costs.",
-      "source": "fiscal.ai",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
-      "created_at": "2026-12-08T22:31:38Z"
-    },
-    {
-      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
@@ -988,66 +1115,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government",
       "created_at": "2026-12-08T22:31:29Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Reputation Shows Recovery in Western Europe",
-      "summary": "A 2026 study by Reputation and Trust Analytics indicates that Tesla's public reputation is beginning to recover across several Western European countries.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.co.uk/news-releases/reputation-and-trust-analytics-study-exceptionally-strong-reputation-for-nationwide--teslas-reputation-on-the-rise-across-western-europe-302960684.html",
-      "created_at": "2026-12-08T21:31:39Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Launches Managed Financing for iPhone in South Africa",
-      "summary": "Apple has introduced a new managed financing program for iPhone purchases in South Africa, featuring a \"Restricted Mode\" for devices in the event of missed payments.",
-      "source": "fiscal.ai",
-      "url": "https://appleosophy.com/wire/j655606/",
-      "created_at": "2026-12-08T20:01:34Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
-      "summary": "The U.S. Department of Justice has charged three individuals with conspiring to illegally divert advanced NVIDIA technology to China in violation of export restrictions.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/three-defendants-charged-by-doj-with-conspiring-to-divert-nvidia-technology-to-china-in-superseding-ce7850dadd8df12c",
-      "created_at": "2026-12-08T19:02:06Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone",
-      "summary": "Tesla's Shanghai Gigafactory has officially produced its 5 millionth electric vehicle, marking a significant manufacturing milestone for the company's largest global export hub.",
-      "source": "fiscal.ai",
-      "url": "https://www.manilatimes.net/2026/12/09/business/foreign-business/tesla-shanghai-plant-rolls-out-5-millionth-ev/2486127",
-      "created_at": "2026-12-08T19:01:34Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
-      "summary": "Apple has updated its Self Service Repair Store to offer replacement parts for Mac accessories and several new hardware models.",
-      "source": "fiscal.ai",
-      "url": "https://appleosophy.com/wire/t9qox0t/",
-      "created_at": "2026-12-08T19:01:24Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Reco Announces Integration with NVIDIA OpenShell",
-      "summary": "Reco has launched a new security integration for NVIDIA OpenShell to help enforce security policies for AI agents.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417345/0/en/reco-builds-agent-runtime-security-integration-for-nvidia-openshell.html",
-      "created_at": "2026-12-08T16:01:52Z"
     },
     {
       "symbols": [
@@ -1061,16 +1128,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects",
-      "summary": "Meta Platforms, Inc. is terminating nondisclosure agreements with state and local government officials involved in its data center projects to increase transparency.",
-      "source": "fiscal.ai",
-      "url": "https://bigstocks.com/release/58182",
-      "created_at": "2026-12-08T16:01:37Z"
-    },
-    {
-      "symbols": [
         "MSFT"
       ],
       "headline": "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
@@ -1078,36 +1135,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1kubcmg&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F5248-BMS%22%7D",
       "created_at": "2026-12-08T13:02:20Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon expands same-day fresh grocery delivery to over 3,000 US cities",
-      "summary": "Amazon has expanded its same-day fresh grocery delivery service to more than 3,000 cities and towns across the United States, introducing new shopping features and delivery-window options.",
-      "source": "fiscal.ai",
-      "url": "https://stockhouse.com/news/newswire/2026/12/08/amazon-expands-same-day-fresh-grocery-delivery-to-3-000-us-cities",
-      "created_at": "2026-12-08T12:31:25Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
-      "summary": "Microsoft, Nvidia, and OpenAI are partnering with Notion to simplify the transfer of data between AI agents, aiming to improve interoperability for users.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/nvidia-microsoft-and-openai-team-up-to-help-ai-agents-share-data",
-      "created_at": "2026-12-08T12:31:25Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Legal Proceedings Resume in Amazon Quebec Warehouse Closures Case",
-      "summary": "Hearings have resumed at the Quebec Labour Administrative Tribunal regarding the 2025 closure of seven Amazon warehouses in the province, which resulted in over 4,500 job losses.",
-      "source": "fiscal.ai",
-      "url": "https://www.newswire.ca/fr/news-releases/fermetures-sauvages-le-proces-d-amazon-reprend-aujourd-hui-866958635.html",
-      "created_at": "2026-12-08T11:31:49Z"
     }
   ]
 }
