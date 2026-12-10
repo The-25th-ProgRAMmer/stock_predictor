@@ -512,7 +512,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "corporate",
+          "headline": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
+          "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on",
+          "created_at": "2026-12-10T14:31:32Z"
+        }
+      ]
     },
     "META": {
       "latest_close": 651.12,
@@ -671,12 +678,6 @@
           "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
           "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
           "created_at": "2026-12-09T13:01:45Z"
-        },
-        {
-          "event": "corporate",
-          "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
-          "url": "https://www.moomoo.com/futures/XTSLA2706-US",
-          "created_at": "2026-12-09T11:31:28Z"
         }
       ]
     },
@@ -957,33 +958,123 @@
   "news": [
     {
       "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Pay Support Returns to Walmart App and Website",
+      "summary": "Walmart has reinstated support for Apple Pay across its digital platforms, allowing customers to use the payment service on its website and mobile application.",
+      "source": "fiscal.ai",
+      "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
+      "created_at": "2026-12-10T16:01:35Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
+      "summary": "BillingPlatform has made its BP Billing solution available on the AWS Marketplace, enabling enterprise customers to procure the software through their existing Amazon Web Services accounts.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace",
+      "created_at": "2026-12-10T16:01:31Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+      "summary": "Microsoft has released security updates to address a critical vulnerability (CVE-2026-142748) in its Internet Information Services (IIS) environments that allows for remote code execution.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
+      "created_at": "2026-12-10T16:01:27Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
+      "summary": "Matthews International and Tesla have entered into a settlement agreement to resolve their ongoing litigation regarding dry battery electrode (DBE) technology.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d",
+      "created_at": "2026-12-10T16:01:23Z"
+    },
+    {
+      "symbols": [
         "NVDA"
       ],
-      "headline": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
-      "summary": "NVIDIA has filed its Form 10-Q for the quarter ended October 25, 2026, following a previously requested extension, disclosing material weaknesses in financial reporting and information regarding CEO Jensen Huang's personal relationships.",
+      "headline": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
+      "summary": "NVIDIA has disclosed that CEO Jensen Huang is prohibited from participating in cash incentive plans through fiscal 2028 and forfeited unvested equity awards upon his resignation in November.",
       "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
-      "created_at": "2026-12-09T22:31:37Z"
+      "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on",
+      "created_at": "2026-12-10T14:31:32Z"
     },
     {
       "symbols": [
         "AMZN"
       ],
-      "headline": "FINTECH.TV Launches Programming on Amazon Fire TV",
-      "summary": "Fintech Media Group has launched its FINTECH.TV programming on Amazon's Fire TV Free Streaming service, expanding its distribution reach.",
+      "headline": "Displai Integrates POS-Powered Menu Boards with Amazon Signage Devices",
+      "summary": "Displai has launched a solution that enables restaurants to display and update menus and prices on Amazon signage devices.",
       "source": "fiscal.ai",
-      "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/fintech.tv-expands-global-financial-news-distribution-with-launc-1551127",
-      "created_at": "2026-12-09T21:31:36Z"
+      "url": "https://www.prnewswire.com/news-releases/displai-brings-pos-powered-menu-boards-to-amazon-signage-devices-making-it-simple-for-restaurants-to-keep-menus-and-prices-up-to-date-on-every-screen-with-a-free-amazon-signage-stick-to-get-started-302963370.html",
+      "created_at": "2026-12-10T14:31:29Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+      "summary": "NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26",
+      "created_at": "2026-12-10T13:02:49Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+      "summary": "Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction",
+      "created_at": "2026-12-10T12:35:40Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations",
+      "summary": "Microsoft President Brad Smith has urged U.S. lawmakers to implement more stringent safety regulations for artificial intelligence, citing risks related to autonomous AI agents.",
+      "source": "fiscal.ai",
+      "url": "https://www.sycb.gr/169127-neuralese-%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%B1-ai-%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%BF%CF%8D%CE%BD-%CF%83%CE%B5-%CE%BC%CF%85%CF%83%CF%84%CE%B9%CE%BA",
+      "created_at": "2026-12-10T12:31:34Z"
     },
     {
       "symbols": [
         "AMZN"
       ],
-      "headline": "University of Arizona Signs Multiyear Broadcasting Agreement with Amazon",
-      "summary": "The University of Arizona has entered into a multiyear agreement with Amazon to broadcast select basketball games on Prime Video starting in the 2027-28 season.",
+      "headline": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
+      "summary": "The International Brotherhood of Teamsters is mobilizing support for the Delivery Protection Act, a bill scheduled for a vote by the New York City Council on December 17, 2026, which aims to regulate Amazon's delivery subcontracting model.",
       "source": "fiscal.ai",
-      "url": "https://www.barchart.com/story/news/9211824/no-12-arizona-signs-multiyear-deal-with-amazon-to-broadcast-basketball-games",
-      "created_at": "2026-12-09T21:31:36Z"
+      "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
+      "created_at": "2026-12-10T11:32:49Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations",
+      "summary": "Meta Platforms, Inc. has lost a legal challenge against European Union antitrust regulators regarding data requests in ongoing investigations.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/eu-top-court-rejects-meta-s-appeals-over-information-requests-in-facebook-investigations-ce7850dbd18bf427",
+      "created_at": "2026-12-10T11:32:39Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Joins Net Zero Innovation Hub for Data Centers",
+      "summary": "Microsoft is among the founding members of the Net Zero Innovation Hub for Data Centers, a collaborative initiative focused on de-risking and deploying sustainable technologies for the data center industry.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418865/0/en/airjoule-technologies-data4-and-the-net-zero-innovation-hub-deploy-first-of-a-kind-waste-heat-to-water-system-at-an-operating-commercial-data-center-in-france.html",
+      "created_at": "2026-12-10T11:31:12Z"
     },
     {
       "symbols": [
@@ -994,16 +1085,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/tesla-s-full-self-driving-system-has-good-chance-of-eu-approval-german-transport-minister-says-ce7850dbdb89f42d",
       "created_at": "2026-12-09T20:02:35Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows",
-      "summary": "Optimizely has announced the optimization of a Microsoft AI (MAI) model within its marketing platform to improve efficiency and reduce costs for enterprise users.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html",
-      "created_at": "2026-12-09T19:01:14Z"
     },
     {
       "symbols": [
@@ -1027,16 +1108,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
-      "summary": "IBM and Amazon Web Services (AWS) have launched the IBM AWS Transformation Group (IATG) to help enterprises modernize business processes using agentic AI and post-quantum cryptography.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks-302962002.html",
-      "created_at": "2026-12-09T16:01:26Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
@@ -1044,46 +1115,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
       "created_at": "2026-12-09T13:01:45Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA and Nokia Advance Distributed Intelligence Networks",
-      "summary": "NVIDIA and Nokia are expanding their collaboration on AI-driven network optimization, utilizing digital twin technology to enhance 5G and future 6G network performance.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
-      "created_at": "2026-12-09T13:01:36Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Launches New Instagram Parental Alerts to Combat Sextortion",
-      "summary": "Meta has introduced new parental alerts on Instagram in the U.S., Canada, the U.K., and Australia to notify parents when their teens interact with suspected sextortion accounts.",
-      "source": "fiscal.ai",
-      "url": "https://wjno.iheart.com/content/2026-12-09-meta-adds-parents-alerts-to-fight-sextortion/",
-      "created_at": "2026-12-09T13:01:30Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
-      "summary": "Nvidia, OpenAI, and Microsoft have reportedly formed a consortium focused on the development and deployment of AI agents.",
-      "source": "fiscal.ai",
-      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
-      "created_at": "2026-12-09T12:31:52Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
-      "summary": "Nokia and SK Telecom are utilizing NVIDIA's Aerial Omniverse Digital Twin platform to simulate and optimize 5G network performance.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
-      "created_at": "2026-12-09T12:31:38Z"
     },
     {
       "symbols": [
@@ -1104,36 +1135,6 @@
       "source": "fiscal.ai",
       "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine",
       "created_at": "2026-12-09T11:31:39Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
-      "summary": "Tesla Chief Financial Officer Vaibhav Taneja sold 2,898 shares of company stock on December 5, 2026, according to an SEC filing.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/futures/XTSLA2706-US",
-      "created_at": "2026-12-09T11:31:28Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Developing Robotic Smart Display Device",
-      "summary": "Apple is reportedly working on a new robotic version of its HomeView smart display, aiming for a potential consumer release by 2027.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007026378/market-chatter-apple-pushing-to-introduce-robotic-homeview-next-year",
-      "created_at": "2026-12-09T01:01:20Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
-      "summary": "Microsoft President Brad Smith released a policy white paper calling for bipartisan US legislation to establish safety guardrails for frontier AI models.",
-      "source": "fiscal.ai",
-      "url": "https://af.net/zh/realtime/microsoft-urges-congress-to-pass-5-point-ai-safety-law-by-mid-2027/",
-      "created_at": "2026-12-08T16:01:49Z"
     }
   ]
 }
