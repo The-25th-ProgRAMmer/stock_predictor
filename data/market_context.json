@@ -225,14 +225,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "regulatory_legal",
-          "headline": "Apple Challenges EU's $2 Billion Antitrust Fine",
-          "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine",
-          "created_at": "2026-12-09T11:31:39Z"
-        }
-      ]
+      "material_news": []
     },
     "MSFT": {
       "latest_close": 441.51,
@@ -517,9 +510,9 @@
       "material_news": [
         {
           "event": "corporate",
-          "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
-          "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
-          "created_at": "2026-12-11T01:01:41Z"
+          "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+          "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/",
+          "created_at": "2026-12-11T11:31:23Z"
         }
       ]
     },
@@ -667,12 +660,6 @@
           "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
           "url": "https://www.marketscreener.com/news/tesla-s-full-self-driving-system-has-good-chance-of-eu-approval-german-transport-minister-says-ce7850dbdb89f42d",
           "created_at": "2026-12-09T20:02:35Z"
-        },
-        {
-          "event": "rating_change",
-          "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
-          "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
-          "created_at": "2026-12-09T13:01:45Z"
         }
       ]
     },
@@ -953,13 +940,83 @@
   "news": [
     {
       "symbols": [
+        "AMZN"
+      ],
+      "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
+      "summary": "The LVMH-owned skincare brand OLEHENRIKSEN has expanded its retail presence by launching its product line on Amazon's U.S. online store.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261211la17392/olehenriksen-makes-its-amazon-debut",
+      "created_at": "2026-12-11T16:01:43Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
+      "summary": "Meta has introduced a paid subscription model for its video editing application, Edits, offering enhanced storage and AI-powered tools.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/meta-launches-paid-subscription-for-edits-video-editing-app-with-enhanced-ai-features",
+      "created_at": "2026-12-11T16:01:31Z"
+    },
+    {
+      "symbols": [
         "NVDA"
       ],
-      "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
-      "summary": "NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.",
+      "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
+      "summary": "Reports indicate that Megaspeed, a company linked to NVIDIA, engaged in business dealings with Shuwei Shao despite prior denials of such involvement.",
       "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
-      "created_at": "2026-12-11T01:01:41Z"
+      "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c",
+      "created_at": "2026-12-11T14:32:41Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "President Capital Adjusts NVIDIA Price Target to $185",
+      "summary": "President Capital has lowered its price target for NVIDIA Corporation from $220 to $185.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d",
+      "created_at": "2026-12-11T13:02:33Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Launches 'Alexa for Shopping' AI Assistant on Amazon.in",
+      "summary": "Amazon has introduced 'Alexa for Shopping' on its Indian platform and mobile app, integrating its Rufus AI shopping assistant with Alexa+ capabilities.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/amazon-launches-ai-shopping-and-seller-tools-plans-to-train-3-lakh-indians",
+      "created_at": "2026-12-11T13:01:24Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta to Restrict Personal Assistant Access to WhatsApp",
+      "summary": "Meta Platforms, Inc. is implementing new restrictions on how third-party personal assistants can interact with its WhatsApp messaging platform, effective December 14, 2026.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/meta-to-impose-restrictions-on-personal-assistants-access-to-whatsapp-ce7850d8df8ef321",
+      "created_at": "2026-12-11T11:33:40Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+      "summary": "NVIDIA CEO Jensen Huang appeared before a closed-door Congressional hearing to address security failures involving the diversion of high-end AI chips to China.",
+      "source": "fiscal.ai",
+      "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/",
+      "created_at": "2026-12-11T11:31:23Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Releases Emergency Security Update for Critical IIS Vulnerability",
+      "summary": "Microsoft has issued an out-of-schedule emergency security update to address a critical vulnerability in its Internet Information Services (IIS) software that is currently being exploited by attackers.",
+      "source": "fiscal.ai",
+      "url": "https://www.chinadailyasia.com/article/644144",
+      "created_at": "2026-12-11T11:31:23Z"
     },
     {
       "symbols": [
@@ -983,26 +1040,6 @@
     },
     {
       "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
-      "summary": "NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323",
-      "created_at": "2026-12-10T22:31:57Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Implements Reach Limits for Unlabeled AI Content",
-      "summary": "Meta has announced a policy change to limit the distribution of AI-generated content that lacks proper labeling.",
-      "source": "fiscal.ai",
-      "url": "https://www.newswire.com/newsroom",
-      "created_at": "2026-12-10T21:31:38Z"
-    },
-    {
-      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon Developing New Mobile AI Devices for 2027",
@@ -1023,36 +1060,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto",
-      "summary": "The Canadian union Unifor has filed a complaint alleging Amazon is intimidating warehouse workers to prevent unionization efforts.",
-      "source": "fiscal.ai",
-      "url": "https://www.newswire.ca/news-releases/unifor-takes-legal-action-to-block-amazon-policy-change-that-silences-workers-883750890.html",
-      "created_at": "2026-12-10T20:01:26Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security",
-      "summary": "Aleria, an NVIDIA Cloud Partner, announced plans to implement the NVIDIA OpenShell Reference Architecture to enhance AI agent security for government and enterprise clients in the Gulf Cooperation Council (GCC) region.",
-      "source": "fiscal.ai",
-      "url": "https://www.finanzwire.com/press-release/aleria-to-adopt-nvidia-openshell-reference-architecture-to-advance-ai-agent-security-across-the-gcc-8PdpUCvKZBj",
-      "created_at": "2026-12-10T20:01:22Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "New York City Council to Vote on Delivery Protection Act Affecting Amazon",
-      "summary": "The New York City Council is set to vote on the Delivery Protection Act, which aims to regulate the use of third-party delivery service partners by large companies like Amazon.",
-      "source": "fiscal.ai",
-      "url": "https://www.commondreams.org/news/amazon-jobs-nyc-drivers",
-      "created_at": "2026-12-10T19:01:31Z"
-    },
-    {
-      "symbols": [
         "AAPL"
       ],
       "headline": "Apple Pay Support Returns to Walmart App and Website",
@@ -1060,16 +1067,6 @@
       "source": "fiscal.ai",
       "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
       "created_at": "2026-12-10T16:01:35Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
-      "summary": "Microsoft has released security updates to address a critical vulnerability (CVE-2026-142748) in its Internet Information Services (IIS) environments that allows for remote code execution.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
-      "created_at": "2026-12-10T16:01:27Z"
     },
     {
       "symbols": [
@@ -1083,16 +1080,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations",
-      "summary": "Meta Platforms, Inc. has lost a legal challenge against European Union antitrust regulators regarding data requests in ongoing investigations.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/eu-top-court-rejects-meta-s-appeals-over-information-requests-in-facebook-investigations-ce7850dbd18bf427",
-      "created_at": "2026-12-10T11:32:39Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
@@ -1100,36 +1087,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/tesla-s-full-self-driving-system-has-good-chance-of-eu-approval-german-transport-minister-says-ce7850dbdb89f42d",
       "created_at": "2026-12-09T20:02:35Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Arete Initiates Coverage on Tesla with Neutral Rating",
-      "summary": "Arete has initiated research coverage on Tesla, assigning the stock a Neutral rating and setting a price target of $340.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/arete-initiates-coverage-on-tesla-with-neutral-rating-340-price-target-ce7850dbd98df02d",
-      "created_at": "2026-12-09T13:01:45Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Restores Services Following Brief Outage",
-      "summary": "Apple resolved a brief service disruption that impacted several of its digital platforms, including the App Store and Apple Music.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007098324/apple-restores-certain-services-following-brief-outage",
-      "created_at": "2026-12-09T11:31:39Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Challenges EU's $2 Billion Antitrust Fine",
-      "summary": "Apple has appeared before the European Union's second-highest court to contest a 1.84 billion-euro ($2 billion) antitrust fine related to its App Store policies.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/dow-jones/202612092088/apple-challenges-eus-2-billion-antitrust-fine",
-      "created_at": "2026-12-09T11:31:39Z"
     }
   ]
 }
