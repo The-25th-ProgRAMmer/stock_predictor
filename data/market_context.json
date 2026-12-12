@@ -933,6 +933,16 @@
   "news": [
     {
       "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla Releases App Version 4.63.5 with Unreal Engine 3D Visuals",
+      "summary": "Tesla has begun rolling out version 4.63.5 of its mobile application, featuring an interactive 3D car model powered by Unreal Engine.",
+      "source": "fiscal.ai",
+      "url": "https://theelectricviking.com/tesla-app-update-adds-interactive-3d-car-view-said-use-unreal-engine/",
+      "created_at": "2026-12-12T14:01:27Z"
+    },
+    {
+      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA Faces Securities Class Action Lawsuits",
@@ -1090,26 +1100,6 @@
       "source": "fiscal.ai",
       "url": "https://www.newswire.com/newsroom",
       "created_at": "2026-12-10T21:31:17Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Pay Support Returns to Walmart App and Website",
-      "summary": "Walmart has reinstated support for Apple Pay across its digital platforms, allowing customers to use the payment service on its website and mobile application.",
-      "source": "fiscal.ai",
-      "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
-      "created_at": "2026-12-10T16:01:35Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
-      "summary": "Matthews International and Tesla have entered into a settlement agreement to resolve their ongoing litigation regarding dry battery electrode (DBE) technology.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d",
-      "created_at": "2026-12-10T16:01:23Z"
     }
   ]
 }
