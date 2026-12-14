@@ -1,0 +1,93 @@
+==============================================================================
+DAILY REVIEW - 2026-12-11
+==============================================================================
+
+OCTOBER GOAL:
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-12: $98,738.17  (-1.26%, -25% of the way)
+  Peak $99,999.88, now -1.26% from peak
+  Goal window closed $6,261.83 short.
+
+TRADES CLOSED:
+  Since 2026-12-11: 4 closed, 3 profitable / 1 not (75% win rate), net $+79.39
+    avg win  $+86.74
+    avg loss $-180.82
+    profit factor 1.44 (gross wins / gross losses; above 1.0 makes money)
+    2026-12-11  AAPL   long  stop      held 2s  $  -180.82 (-2.16%)
+    2026-12-11  GOOGL  short target    held 2s  $   +89.95 (+4.59%)
+    2026-12-11  MSFT   short target    held 2s  $   +84.07 (+3.69%)
+    2026-12-11  META   long  target    held 2s  $   +86.19 (+4.45%)
+  October to date: 16 closed, 5 profitable / 11 not (31% win rate), net $-1,519.90
+    avg win  $+124.46
+    avg loss $-194.74
+    profit factor 0.29 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+    2026-12-11  AAPL   long  stop      held 2s  $  -180.82 (-2.16%)
+    2026-12-11  GOOGL  short target    held 2s  $   +89.95 (+4.59%)
+    2026-12-11  MSFT   short target    held 2s  $   +84.07 (+3.69%)
+    2026-12-11  META   long  target    held 2s  $   +86.19 (+4.45%)
+
+PREDICTIONS:
+Predictions graded today: 10
+Correct: 3/10 = 30%
+Baseline 'always up': 70%
+Your edge vs always_up: -40%
+
+CORRECT (3):
+  AAPL   called down@50%  -> down (-0.83%)
+    Close $341.34 is below SMA20 $351.16 and SMA50 $345.67 (net -1/3, SMA20 still ab
+  GOOGL  called down@50%  -> down (-1.20%)
+    Close $271.98 is below SMA20 $283.73 and SMA50 $306.23, a net -3/3 trend vote, w
+  MSFT   called down@50%  -> down (-0.40%)
+    Close $441.51 is below SMA20 $486.05 and SMA50 $511.85, a net -3/3 trend vote, w
+
+WRONG (7):
+  AMZN   called down@50%  -> up   (+0.96%)
+    Signals: close<SMA20, close<SMA50 (-1/3), SMA50 slope +0.50%/10d
+    Close $249.87 is below SMA20 $257.30 and SMA50 $256.41 (net -1/3, SMA20 still ab
+  META   called down@50%  -> up   (+5.80%)
+    Signals: close>SMA20, SMA20<SMA50 (-1/3), SMA50 slope -2.55%/10d
+    Close $649.56 is above SMA20 $625.23 but below SMA50 $655.30, SMA20 below SMA50,
+  NVDA   called down@50%  -> up   (+1.55%)
+    Signals: close<SMA20<SMA50 (-3/3), SMA50 slope -8.21%/10d
+    Close $125.44 is below SMA20 $147.47 and SMA50 $186.65, a net -3/3 trend vote, w
+  QQQ    called down@50%  -> up   (+1.26%)
+    Signals: close<SMA20<SMA50 (-3/3), SMA50 slope -2.30%/10d
+    Close $632.21 is below SMA20 $653.82 and SMA50 $690.76, a net -3/3 trend vote, w
+  SMH    called down@50%  -> up   (+3.35%)
+    Signals: close<SMA20<SMA50 (-3/3), SMA50 slope -5.72%/10d
+    Close $413.47 is below SMA20 $447.09 and SMA50 $510.15, a net -3/3 trend vote, w
+  SPY    called down@50%  -> up   (+0.27%)
+    Signals: close<SMA20<SMA50 (-3/3), SMA50 slope -1.02%/10d
+    Close $703.47 is below SMA20 $727.94 and SMA50 $750.13, a net -3/3 trend vote, w
+  TSLA   called down@50%  -> up   (+0.38%)
+    Signals: close<SMA20, close<SMA50 (-1/3), SMA50 slope +1.32%/10d
+    Close $347.77 is below SMA20 $386.52 and SMA50 $382.14 (net -1/3, SMA20 still ab
+
+WHAT WENT WELL:
+  Most reliable signals today:
+    - close<SMA20<SMA50 (-3/3): 2/3 correct predictions
+    - close<SMA20, close<SMA50 (-1/3): 1/3 correct predictions
+    - SMA50 slope +0.81%/10d: 1/3 correct predictions
+
+WHAT WENT WRONG:
+  Signals that led to misses:
+    - close<SMA20<SMA50 (-3/3): 4/7 wrong predictions
+    - close<SMA20, close<SMA50 (-1/3): 2/7 wrong predictions
+    - SMA50 slope -1.02%/10d: 1/7 wrong predictions
+  Biggest magnitude misses:
+    - SMH: called down, actual up (+3.35%)
+    - META: called down, actual up (+5.80%)
+
+==============================================================================
