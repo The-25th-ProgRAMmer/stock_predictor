@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-14",
-  "for_date": "2026-12-15",
+  "as_of": "2026-12-15",
+  "for_date": "2026-12-16",
   "anchor": "SPY",
   "targets": [
     "SPY",
@@ -18,31 +18,23 @@
   "missing_symbols": [],
   "target_data": {
     "SPY": {
-      "latest_close": 697.4,
-      "prev_close": 705.35,
+      "latest_close": 688.52,
+      "prev_close": 697.4,
       "prev_day_direction": "down",
-      "prev_day_pct": -1.127,
-      "pct_5d": -3.285,
-      "pct_20d": -7.54,
+      "prev_day_pct": -1.273,
+      "pct_5d": -4.975,
+      "pct_20d": -6.962,
       "indicators": {
-        "sma20": 722.51,
-        "sma50": 747.51,
-        "close_vs_sma20_pct": -3.475,
-        "close_vs_sma50_pct": -6.704,
+        "sma20": 719.93,
+        "sma50": 745.78,
+        "close_vs_sma20_pct": -4.363,
+        "close_vs_sma50_pct": -7.678,
         "sma20_vs_sma50": "below",
-        "rsi14": 33.91,
-        "macd_hist": -1.8989,
-        "atr14_pct_of_close": 1.657
+        "rsi14": 31.13,
+        "macd_hist": -2.7867,
+        "atr14_pct_of_close": 1.708
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 718.06,
-          "h": 725.58,
-          "l": 702.76,
-          "c": 703.47,
-          "v": 1738860
-        },
         {
           "t": "2026-12-11",
           "o": 702.9,
@@ -58,6 +50,14 @@
           "l": 697.35,
           "c": 697.4,
           "v": 1435970
+        },
+        {
+          "t": "2026-12-15",
+          "o": 701.27,
+          "h": 701.77,
+          "l": 688.49,
+          "c": 688.52,
+          "v": 1635394
         }
       ],
       "signal": {
@@ -71,48 +71,42 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 722.51,
-          "sma50": 747.51,
-          "sma50_slope_10d_pct": -1.21,
-          "rsi14": 33.9,
-          "stretch_atr_from_sma20": -2.17,
-          "relative_volume_20d": 0.94,
-          "up_down_volume_ratio_20d": 0.48,
+          "sma20": 719.93,
+          "sma50": 745.78,
+          "sma50_slope_10d_pct": -1.349,
+          "rsi14": 31.1,
+          "stretch_atr_from_sma20": -2.67,
+          "relative_volume_20d": 1.08,
+          "up_down_volume_ratio_20d": 0.49,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -7.54,
+          "pct_20d": -6.96,
           "spy_regime": "below_sma50"
         },
-        "notes": []
+        "notes": [
+          "Price is -2.7 ATRs from SMA20 - stretched. Context only."
+        ]
       },
       "material_news": []
     },
     "QQQ": {
-      "latest_close": 631.77,
-      "prev_close": 640.19,
+      "latest_close": 626.38,
+      "prev_close": 631.77,
       "prev_day_direction": "down",
-      "prev_day_pct": -1.315,
-      "pct_5d": -1.919,
-      "pct_20d": -7.094,
+      "prev_day_pct": -0.853,
+      "pct_5d": -3.619,
+      "pct_20d": -5.352,
       "indicators": {
-        "sma20": 649.01,
-        "sma50": 686.36,
-        "close_vs_sma20_pct": -2.656,
-        "close_vs_sma50_pct": -7.954,
+        "sma20": 647.24,
+        "sma50": 683.77,
+        "close_vs_sma20_pct": -3.223,
+        "close_vs_sma50_pct": -8.393,
         "sma20_vs_sma50": "below",
-        "rsi14": 40.47,
-        "macd_hist": 0.0676,
-        "atr14_pct_of_close": 2.517
+        "rsi14": 39.04,
+        "macd_hist": -0.5873,
+        "atr14_pct_of_close": 2.456
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 646.88,
-          "h": 657.27,
-          "l": 631.66,
-          "c": 632.21,
-          "v": 754505
-        },
         {
           "t": "2026-12-11",
           "o": 633.79,
@@ -128,6 +122,14 @@
           "l": 631.77,
           "c": 631.77,
           "v": 499779
+        },
+        {
+          "t": "2026-12-15",
+          "o": 638.0,
+          "h": 639.05,
+          "l": 626.36,
+          "c": 626.38,
+          "v": 545857
         }
       ],
       "signal": {
@@ -141,16 +143,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 649.01,
-          "sma50": 686.36,
-          "sma50_slope_10d_pct": -2.573,
-          "rsi14": 40.5,
-          "stretch_atr_from_sma20": -1.08,
-          "relative_volume_20d": 0.75,
+          "sma20": 647.24,
+          "sma50": 683.77,
+          "sma50_slope_10d_pct": -2.744,
+          "rsi14": 39.0,
+          "stretch_atr_from_sma20": -1.36,
+          "relative_volume_20d": 0.82,
           "up_down_volume_ratio_20d": 0.65,
           "obv_10d": "falling",
-          "macd_hist_sign": "positive",
-          "pct_20d": -7.09,
+          "macd_hist_sign": "negative",
+          "pct_20d": -5.35,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -158,31 +160,23 @@
       "material_news": []
     },
     "AAPL": {
-      "latest_close": 332.58,
-      "prev_close": 338.5,
+      "latest_close": 327.67,
+      "prev_close": 332.58,
       "prev_day_direction": "down",
-      "prev_day_pct": -1.749,
-      "pct_5d": -4.817,
-      "pct_20d": -6.684,
+      "prev_day_pct": -1.478,
+      "pct_5d": -7.461,
+      "pct_20d": -7.119,
       "indicators": {
-        "sma20": 349.15,
-        "sma50": 345.82,
-        "close_vs_sma20_pct": -4.745,
-        "close_vs_sma50_pct": -3.829,
+        "sma20": 347.89,
+        "sma50": 345.72,
+        "close_vs_sma20_pct": -5.814,
+        "close_vs_sma50_pct": -5.222,
         "sma20_vs_sma50": "above",
-        "rsi14": 36.31,
-        "macd_hist": -2.2612,
-        "atr14_pct_of_close": 2.055
+        "rsi14": 33.16,
+        "macd_hist": -2.8587,
+        "atr14_pct_of_close": 2.027
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 348.21,
-          "h": 351.77,
-          "l": 340.97,
-          "c": 341.34,
-          "v": 1310768
-        },
         {
           "t": "2026-12-11",
           "o": 341.05,
@@ -198,6 +192,14 @@
           "l": 331.29,
           "c": 332.58,
           "v": 2077097
+        },
+        {
+          "t": "2026-12-15",
+          "o": 332.49,
+          "h": 333.38,
+          "l": 327.65,
+          "c": 327.67,
+          "v": 1435211
         }
       ],
       "signal": {
@@ -211,50 +213,42 @@
           "sma20_vs_sma50": 1
         },
         "evidence": {
-          "sma20": 349.15,
-          "sma50": 345.82,
-          "sma50_slope_10d_pct": 0.626,
-          "rsi14": 36.3,
-          "stretch_atr_from_sma20": -2.42,
-          "relative_volume_20d": 1.55,
-          "up_down_volume_ratio_20d": 0.51,
+          "sma20": 347.89,
+          "sma50": 345.72,
+          "sma50_slope_10d_pct": 0.524,
+          "rsi14": 33.2,
+          "stretch_atr_from_sma20": -3.05,
+          "relative_volume_20d": 1.05,
+          "up_down_volume_ratio_20d": 0.49,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -6.68,
+          "pct_20d": -7.12,
           "spy_regime": "below_sma50"
         },
         "notes": [
-          "Volume 1.5x its 20-day average. Heavy volume has preceded reversals slightly more often than continuation; context only."
+          "Price is -3.0 ATRs from SMA20 - stretched. Context only."
         ]
       },
       "material_news": []
     },
     "MSFT": {
-      "latest_close": 428.23,
-      "prev_close": 439.73,
+      "latest_close": 422.34,
+      "prev_close": 428.23,
       "prev_day_direction": "down",
-      "prev_day_pct": -2.615,
-      "pct_5d": -6.661,
-      "pct_20d": -18.149,
+      "prev_day_pct": -1.375,
+      "pct_5d": -11.454,
+      "pct_20d": -18.346,
       "indicators": {
-        "sma20": 477.19,
-        "sma50": 508.65,
-        "close_vs_sma20_pct": -10.261,
-        "close_vs_sma50_pct": -15.81,
+        "sma20": 472.45,
+        "sma50": 506.61,
+        "close_vs_sma20_pct": -10.606,
+        "close_vs_sma50_pct": -16.635,
         "sma20_vs_sma50": "below",
-        "rsi14": 29.09,
-        "macd_hist": -4.3354,
-        "atr14_pct_of_close": 3.434
+        "rsi14": 27.79,
+        "macd_hist": -4.6978,
+        "atr14_pct_of_close": 3.513
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 453.25,
-          "h": 463.22,
-          "l": 440.86,
-          "c": 441.51,
-          "v": 727583
-        },
         {
           "t": "2026-12-11",
           "o": 436.36,
@@ -270,6 +264,14 @@
           "l": 427.96,
           "c": 428.23,
           "v": 882565
+        },
+        {
+          "t": "2026-12-15",
+          "o": 434.37,
+          "h": 436.16,
+          "l": 421.46,
+          "c": 422.34,
+          "v": 842146
         }
       ],
       "signal": {
@@ -283,51 +285,43 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 477.19,
-          "sma50": 508.65,
-          "sma50_slope_10d_pct": -1.902,
-          "rsi14": 29.1,
-          "stretch_atr_from_sma20": -3.33,
-          "relative_volume_20d": 0.89,
+          "sma20": 472.45,
+          "sma50": 506.61,
+          "sma50_slope_10d_pct": -2.198,
+          "rsi14": 27.8,
+          "stretch_atr_from_sma20": -3.38,
+          "relative_volume_20d": 0.85,
           "up_down_volume_ratio_20d": 0.42,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -18.15,
+          "pct_20d": -18.35,
           "spy_regime": "below_sma50"
         },
         "notes": [
-          "RSI 29.1 is oversold. Shown for context; it does not vote.",
-          "Price is -3.3 ATRs from SMA20 - stretched. Context only."
+          "RSI 27.8 is oversold. Shown for context; it does not vote.",
+          "Price is -3.4 ATRs from SMA20 - stretched. Context only."
         ]
       },
       "material_news": []
     },
     "GOOGL": {
-      "latest_close": 266.6,
-      "prev_close": 268.72,
+      "latest_close": 262.49,
+      "prev_close": 266.6,
       "prev_day_direction": "down",
-      "prev_day_pct": -0.789,
-      "pct_5d": -7.347,
-      "pct_20d": -9.804,
+      "prev_day_pct": -1.542,
+      "pct_5d": -7.675,
+      "pct_20d": -7.437,
       "indicators": {
-        "sma20": 280.8,
-        "sma50": 303.31,
-        "close_vs_sma20_pct": -5.056,
-        "close_vs_sma50_pct": -12.104,
+        "sma20": 279.74,
+        "sma50": 301.64,
+        "close_vs_sma20_pct": -6.167,
+        "close_vs_sma50_pct": -12.979,
         "sma20_vs_sma50": "below",
-        "rsi14": 36.07,
-        "macd_hist": -0.4682,
-        "atr14_pct_of_close": 3.568
+        "rsi14": 34.11,
+        "macd_hist": -1.0259,
+        "atr14_pct_of_close": 3.672
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 279.5,
-          "h": 282.27,
-          "l": 270.57,
-          "c": 271.98,
-          "v": 1012729
-        },
         {
           "t": "2026-12-11",
           "o": 266.02,
@@ -343,6 +337,14 @@
           "l": 266.58,
           "c": 266.6,
           "v": 1031087
+        },
+        {
+          "t": "2026-12-15",
+          "o": 268.86,
+          "h": 270.18,
+          "l": 262.25,
+          "c": 262.49,
+          "v": 826000
         }
       ],
       "signal": {
@@ -356,16 +358,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 280.8,
-          "sma50": 303.31,
-          "sma50_slope_10d_pct": -3.85,
-          "rsi14": 36.1,
-          "stretch_atr_from_sma20": -1.49,
-          "relative_volume_20d": 0.79,
-          "up_down_volume_ratio_20d": 0.44,
+          "sma20": 279.74,
+          "sma50": 301.64,
+          "sma50_slope_10d_pct": -4.047,
+          "rsi14": 34.1,
+          "stretch_atr_from_sma20": -1.79,
+          "relative_volume_20d": 0.65,
+          "up_down_volume_ratio_20d": 0.46,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -9.8,
+          "pct_20d": -7.44,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -373,31 +375,23 @@
       "material_news": []
     },
     "AMZN": {
-      "latest_close": 253.33,
-      "prev_close": 252.27,
-      "prev_day_direction": "up",
-      "prev_day_pct": 0.42,
-      "pct_5d": -0.764,
-      "pct_20d": -4.97,
+      "latest_close": 250.92,
+      "prev_close": 253.33,
+      "prev_day_direction": "down",
+      "prev_day_pct": -0.951,
+      "pct_5d": -3.206,
+      "pct_20d": -2.669,
       "indicators": {
-        "sma20": 255.88,
+        "sma20": 255.54,
         "sma50": 256.53,
-        "close_vs_sma20_pct": -0.998,
-        "close_vs_sma50_pct": -1.249,
+        "close_vs_sma20_pct": -1.808,
+        "close_vs_sma50_pct": -2.185,
         "sma20_vs_sma50": "below",
-        "rsi14": 47.46,
-        "macd_hist": -0.5993,
-        "atr14_pct_of_close": 3.075
+        "rsi14": 45.52,
+        "macd_hist": -0.7038,
+        "atr14_pct_of_close": 3.212
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 254.78,
-          "h": 258.52,
-          "l": 249.19,
-          "c": 249.87,
-          "v": 1126537
-        },
         {
           "t": "2026-12-11",
           "o": 250.87,
@@ -413,6 +407,14 @@
           "l": 250.72,
           "c": 253.33,
           "v": 1283546
+        },
+        {
+          "t": "2026-12-15",
+          "o": 257.95,
+          "h": 259.49,
+          "l": 250.84,
+          "c": 250.92,
+          "v": 1251592
         }
       ],
       "signal": {
@@ -426,16 +428,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 255.88,
+          "sma20": 255.54,
           "sma50": 256.53,
-          "sma50_slope_10d_pct": 0.488,
-          "rsi14": 47.5,
-          "stretch_atr_from_sma20": -0.33,
+          "sma50_slope_10d_pct": 0.452,
+          "rsi14": 45.5,
+          "stretch_atr_from_sma20": -0.57,
           "relative_volume_20d": 0.78,
-          "up_down_volume_ratio_20d": 0.83,
-          "obv_10d": "rising",
+          "up_down_volume_ratio_20d": 0.88,
+          "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -4.97,
+          "pct_20d": -2.67,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -443,31 +445,23 @@
       "material_news": []
     },
     "NVDA": {
-      "latest_close": 123.54,
-      "prev_close": 127.39,
+      "latest_close": 119.22,
+      "prev_close": 123.54,
       "prev_day_direction": "down",
-      "prev_day_pct": -3.022,
-      "pct_5d": -5.529,
-      "pct_20d": -24.013,
+      "prev_day_pct": -3.497,
+      "pct_5d": -8.13,
+      "pct_20d": -23.528,
       "indicators": {
-        "sma20": 143.6,
-        "sma50": 182.38,
-        "close_vs_sma20_pct": -13.969,
-        "close_vs_sma50_pct": -32.263,
+        "sma20": 141.77,
+        "sma50": 180.0,
+        "close_vs_sma20_pct": -15.903,
+        "close_vs_sma50_pct": -33.765,
         "sma20_vs_sma50": "below",
-        "rsi14": 31.07,
-        "macd_hist": -0.3451,
-        "atr14_pct_of_close": 6.807
+        "rsi14": 29.45,
+        "macd_hist": -0.4915,
+        "atr14_pct_of_close": 6.439
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 130.67,
-          "h": 132.85,
-          "l": 125.08,
-          "c": 125.44,
-          "v": 4550988
-        },
         {
           "t": "2026-12-11",
           "o": 125.34,
@@ -483,6 +477,14 @@
           "l": 123.54,
           "c": 123.54,
           "v": 6292923
+        },
+        {
+          "t": "2026-12-15",
+          "o": 123.1,
+          "h": 123.43,
+          "l": 119.15,
+          "c": 119.22,
+          "v": 6595563
         }
       ],
       "signal": {
@@ -496,48 +498,43 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 143.6,
-          "sma50": 182.38,
-          "sma50_slope_10d_pct": -9.073,
-          "rsi14": 31.1,
-          "stretch_atr_from_sma20": -2.39,
-          "relative_volume_20d": 0.69,
-          "up_down_volume_ratio_20d": 0.36,
+          "sma20": 141.77,
+          "sma50": 180.0,
+          "sma50_slope_10d_pct": -9.628,
+          "rsi14": 29.4,
+          "stretch_atr_from_sma20": -2.94,
+          "relative_volume_20d": 0.74,
+          "up_down_volume_ratio_20d": 0.38,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -24.01,
+          "pct_20d": -23.53,
           "spy_regime": "below_sma50"
         },
-        "notes": []
+        "notes": [
+          "RSI 29.4 is oversold. Shown for context; it does not vote.",
+          "Price is -2.9 ATRs from SMA20 - stretched. Context only."
+        ]
       },
       "material_news": []
     },
     "META": {
-      "latest_close": 659.07,
-      "prev_close": 686.69,
+      "latest_close": 657.98,
+      "prev_close": 659.07,
       "prev_day_direction": "down",
-      "prev_day_pct": -4.022,
-      "pct_5d": 1.384,
-      "pct_20d": 2.753,
+      "prev_day_pct": -0.165,
+      "pct_5d": -0.286,
+      "pct_20d": 5.073,
       "indicators": {
-        "sma20": 628.81,
-        "sma50": 652.66,
-        "close_vs_sma20_pct": 4.812,
-        "close_vs_sma50_pct": 0.982,
+        "sma20": 630.4,
+        "sma50": 651.0,
+        "close_vs_sma20_pct": 4.375,
+        "close_vs_sma50_pct": 1.072,
         "sma20_vs_sma50": "below",
-        "rsi14": 54.42,
-        "macd_hist": 6.8206,
-        "atr14_pct_of_close": 4.02
+        "rsi14": 54.13,
+        "macd_hist": 5.7137,
+        "atr14_pct_of_close": 4.084
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 654.74,
-          "h": 672.8,
-          "l": 642.51,
-          "c": 649.06,
-          "v": 660514
-        },
         {
           "t": "2026-12-11",
           "o": 666.67,
@@ -553,6 +550,14 @@
           "l": 657.2,
           "c": 659.07,
           "v": 621974
+        },
+        {
+          "t": "2026-12-15",
+          "o": 672.56,
+          "h": 678.33,
+          "l": 657.85,
+          "c": 657.98,
+          "v": 426394
         }
       ],
       "signal": {
@@ -566,16 +571,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 628.81,
-          "sma50": 652.66,
-          "sma50_slope_10d_pct": -2.619,
-          "rsi14": 54.4,
-          "stretch_atr_from_sma20": 1.14,
-          "relative_volume_20d": 1.03,
-          "up_down_volume_ratio_20d": 0.8,
+          "sma20": 630.4,
+          "sma50": 651.0,
+          "sma50_slope_10d_pct": -2.597,
+          "rsi14": 54.1,
+          "stretch_atr_from_sma20": 1.03,
+          "relative_volume_20d": 0.7,
+          "up_down_volume_ratio_20d": 0.79,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": 2.75,
+          "pct_20d": 5.07,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -590,31 +595,23 @@
       ]
     },
     "TSLA": {
-      "latest_close": 362.41,
-      "prev_close": 349.1,
+      "latest_close": 366.19,
+      "prev_close": 362.41,
       "prev_day_direction": "up",
-      "prev_day_pct": 3.813,
-      "pct_5d": -1.538,
-      "pct_20d": -7.132,
+      "prev_day_pct": 1.043,
+      "pct_5d": 0.457,
+      "pct_20d": -3.609,
       "indicators": {
-        "sma20": 382.71,
-        "sma50": 381.87,
-        "close_vs_sma20_pct": -5.304,
-        "close_vs_sma50_pct": -5.096,
+        "sma20": 382.02,
+        "sma50": 381.62,
+        "close_vs_sma20_pct": -4.145,
+        "close_vs_sma50_pct": -4.044,
         "sma20_vs_sma50": "above",
-        "rsi14": 43.88,
-        "macd_hist": -5.8955,
-        "atr14_pct_of_close": 5.215
+        "rsi14": 45.34,
+        "macd_hist": -4.8052,
+        "atr14_pct_of_close": 5.205
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 349.4,
-          "h": 362.36,
-          "l": 345.8,
-          "c": 347.77,
-          "v": 829744
-        },
         {
           "t": "2026-12-11",
           "o": 345.79,
@@ -630,6 +627,14 @@
           "l": 356.23,
           "c": 362.41,
           "v": 1332498
+        },
+        {
+          "t": "2026-12-15",
+          "o": 375.81,
+          "h": 379.01,
+          "l": 365.72,
+          "c": 366.19,
+          "v": 696663
         }
       ],
       "signal": {
@@ -643,16 +648,16 @@
           "sma20_vs_sma50": 1
         },
         "evidence": {
-          "sma20": 382.71,
-          "sma50": 381.87,
-          "sma50_slope_10d_pct": 0.799,
-          "rsi14": 43.9,
-          "stretch_atr_from_sma20": -1.07,
-          "relative_volume_20d": 1.49,
-          "up_down_volume_ratio_20d": 0.76,
+          "sma20": 382.02,
+          "sma50": 381.62,
+          "sma50_slope_10d_pct": 0.469,
+          "rsi14": 45.3,
+          "stretch_atr_from_sma20": -0.83,
+          "relative_volume_20d": 0.79,
+          "up_down_volume_ratio_20d": 0.91,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
-          "pct_20d": -7.13,
+          "pct_20d": -3.61,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -667,31 +672,23 @@
       ]
     },
     "SMH": {
-      "latest_close": 414.83,
-      "prev_close": 427.32,
+      "latest_close": 409.51,
+      "prev_close": 414.83,
       "prev_day_direction": "down",
-      "prev_day_pct": -2.924,
-      "pct_5d": -1.964,
-      "pct_20d": -14.749,
+      "prev_day_pct": -1.282,
+      "pct_5d": -3.195,
+      "pct_20d": -11.327,
       "indicators": {
-        "sma20": 439.77,
-        "sma50": 502.02,
-        "close_vs_sma20_pct": -5.672,
-        "close_vs_sma50_pct": -17.368,
+        "sma20": 437.16,
+        "sma50": 497.53,
+        "close_vs_sma20_pct": -6.324,
+        "close_vs_sma50_pct": -17.691,
         "sma20_vs_sma50": "below",
-        "rsi14": 40.2,
-        "macd_hist": 0.8571,
-        "atr14_pct_of_close": 5.405
+        "rsi14": 39.24,
+        "macd_hist": 0.3858,
+        "atr14_pct_of_close": 4.973
       },
       "last_3_days": [
-        {
-          "t": "2026-12-10",
-          "o": 428.35,
-          "h": 438.98,
-          "l": 413.18,
-          "c": 413.47,
-          "v": 438241
-        },
         {
           "t": "2026-12-11",
           "o": 416.03,
@@ -707,6 +704,14 @@
           "l": 414.69,
           "c": 414.83,
           "v": 274815
+        },
+        {
+          "t": "2026-12-15",
+          "o": 417.14,
+          "h": 422.04,
+          "l": 409.47,
+          "c": 409.51,
+          "v": 315756
         }
       ],
       "signal": {
@@ -720,16 +725,16 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 439.77,
-          "sma50": 502.02,
-          "sma50_slope_10d_pct": -6.366,
-          "rsi14": 40.2,
-          "stretch_atr_from_sma20": -1.11,
-          "relative_volume_20d": 0.63,
+          "sma20": 437.16,
+          "sma50": 497.53,
+          "sma50_slope_10d_pct": -6.756,
+          "rsi14": 39.2,
+          "stretch_atr_from_sma20": -1.36,
+          "relative_volume_20d": 0.73,
           "up_down_volume_ratio_20d": 0.54,
           "obv_10d": "falling",
           "macd_hist_sign": "positive",
-          "pct_20d": -14.75,
+          "pct_20d": -11.33,
           "spy_regime": "below_sma50"
         },
         "notes": []
@@ -740,192 +745,192 @@
   "context_data": {
     "volatility": {
       "VIXY": {
-        "close": 21.87,
-        "pct_1d": 2.484,
-        "pct_5d": 6.011,
-        "vs_sma20_pct": 4.21,
-        "rsi14": 56.0
+        "close": 22.37,
+        "pct_1d": 2.286,
+        "pct_5d": 13.323,
+        "vs_sma20_pct": 5.89,
+        "rsi14": 57.4
       },
       "VXX": {
-        "close": 22.86,
-        "pct_1d": 2.557,
-        "pct_5d": 5.882,
-        "vs_sma20_pct": 4.23,
-        "rsi14": 56.0
+        "close": 23.38,
+        "pct_1d": 2.275,
+        "pct_5d": 13.111,
+        "vs_sma20_pct": 5.89,
+        "rsi14": 57.5
       }
     },
     "metals": {
       "GLD": {
-        "close": 335.4,
-        "pct_1d": -1.547,
-        "pct_5d": -3.171,
-        "vs_sma20_pct": -0.93,
-        "rsi14": 41.9
+        "close": 339.15,
+        "pct_1d": 1.118,
+        "pct_5d": -1.587,
+        "vs_sma20_pct": 0.38,
+        "rsi14": 44.9
       },
       "SLV": {
-        "close": 37.78,
-        "pct_1d": -3.904,
-        "pct_5d": -7.605,
-        "vs_sma20_pct": -5.12,
-        "rsi14": 36.5
+        "close": 38.59,
+        "pct_1d": 2.13,
+        "pct_5d": -5.231,
+        "vs_sma20_pct": -2.63,
+        "rsi14": 39.7
       }
     },
     "bonds": {
       "TLT": {
-        "close": 82.35,
-        "pct_1d": 0.709,
-        "pct_5d": 2.14,
-        "vs_sma20_pct": 2.06,
-        "rsi14": 64.4
+        "close": 82.33,
+        "pct_1d": -0.024,
+        "pct_5d": 2.426,
+        "vs_sma20_pct": 1.83,
+        "rsi14": 64.2
       },
       "IEF": {
-        "close": 92.03,
-        "pct_1d": 0.343,
-        "pct_5d": 1.16,
-        "vs_sma20_pct": 1.14,
-        "rsi14": 65.3
+        "close": 92.17,
+        "pct_1d": 0.147,
+        "pct_5d": 1.436,
+        "vs_sma20_pct": 1.17,
+        "rsi14": 66.6
       }
     },
     "credit": {
       "HYG": {
-        "close": 76.09,
-        "pct_1d": -0.039,
-        "pct_5d": -0.085,
-        "vs_sma20_pct": -0.14,
-        "rsi14": 43.5
+        "close": 76.07,
+        "pct_1d": -0.026,
+        "pct_5d": -0.158,
+        "vs_sma20_pct": -0.15,
+        "rsi14": 42.9
       },
       "LQD": {
-        "close": 104.0,
-        "pct_1d": 0.207,
-        "pct_5d": 0.756,
-        "vs_sma20_pct": 0.74,
-        "rsi14": 62.0
+        "close": 104.05,
+        "pct_1d": 0.053,
+        "pct_5d": 0.809,
+        "vs_sma20_pct": 0.71,
+        "rsi14": 62.7
       }
     },
     "dollar": {
       "UUP": {
-        "close": 30.3,
-        "pct_1d": 0.414,
-        "pct_5d": 1.253,
-        "vs_sma20_pct": 1.51,
-        "rsi14": 73.3
+        "close": 30.27,
+        "pct_1d": -0.116,
+        "pct_5d": 1.069,
+        "vs_sma20_pct": 1.27,
+        "rsi14": 71.3
       }
     },
     "energy": {
       "USO": {
-        "close": 129.58,
-        "pct_1d": 0.551,
-        "pct_5d": -4.362,
-        "vs_sma20_pct": -5.77,
-        "rsi14": 35.7
+        "close": 127.39,
+        "pct_1d": -1.69,
+        "pct_5d": -7.137,
+        "vs_sma20_pct": -6.94,
+        "rsi14": 33.7
       }
     },
     "breadth": {
       "IWM": {
-        "close": 259.86,
-        "pct_1d": -0.87,
-        "pct_5d": -3.88,
-        "vs_sma20_pct": -3.18,
-        "rsi14": 36.1
+        "close": 256.59,
+        "pct_1d": -1.258,
+        "pct_5d": -4.751,
+        "vs_sma20_pct": -4.13,
+        "rsi14": 33.3
       }
     },
     "semis": {
       "AMD": {
-        "close": 408.61,
-        "pct_1d": -2.751,
-        "pct_5d": -4.668,
-        "vs_sma20_pct": -8.79,
-        "rsi14": 41.7
+        "close": 415.79,
+        "pct_1d": 1.756,
+        "pct_5d": -0.789,
+        "vs_sma20_pct": -6.26,
+        "rsi14": 43.0
       },
       "AVGO": {
-        "close": 348.23,
-        "pct_1d": -0.652,
-        "pct_5d": 12.202,
-        "vs_sma20_pct": 6.56,
-        "rsi14": 56.4
+        "close": 349.88,
+        "pct_1d": 0.475,
+        "pct_5d": 12.235,
+        "vs_sma20_pct": 6.81,
+        "rsi14": 56.9
       },
       "TSM": {
-        "close": 323.22,
-        "pct_1d": -2.262,
-        "pct_5d": -4.93,
-        "vs_sma20_pct": -7.74,
-        "rsi14": 37.4
+        "close": 317.43,
+        "pct_1d": -1.791,
+        "pct_5d": -5.732,
+        "vs_sma20_pct": -8.68,
+        "rsi14": 36.1
       },
       "MU": {
-        "close": 739.78,
-        "pct_1d": -2.236,
-        "pct_5d": 9.154,
-        "vs_sma20_pct": 6.25,
-        "rsi14": 49.9
+        "close": 743.51,
+        "pct_1d": 0.504,
+        "pct_5d": 11.764,
+        "vs_sma20_pct": 6.6,
+        "rsi14": 50.2
       },
       "INTC": {
-        "close": 51.83,
-        "pct_1d": -5.135,
-        "pct_5d": -6.823,
-        "vs_sma20_pct": -8.3,
-        "rsi14": 37.7
+        "close": 51.32,
+        "pct_1d": -0.974,
+        "pct_5d": -7.231,
+        "vs_sma20_pct": -8.86,
+        "rsi14": 37.2
       }
     }
   },
   "cross_asset": {
     "mag7_breadth": {
       "n": 7,
-      "up_today": 2,
+      "up_today": 1,
       "above_sma20": 1,
-      "median_move_pct": -1.749
+      "median_move_pct": -1.375
     },
     "semi_breadth": {
       "n": 6,
-      "up_today": 0,
+      "up_today": 3,
       "above_sma20": 2,
-      "median_move_pct": -2.506
+      "median_move_pct": -0.249
     },
     "ratios": [
       {
         "pair": "HYG/LQD",
-        "value": 0.7317,
-        "pct_1d": -0.246,
-        "pct_5d": -0.835,
+        "value": 0.7311,
+        "pct_1d": -0.079,
+        "pct_5d": -0.959,
         "percentile_60d": 0.0,
         "reads": "credit risk appetite; rising = risk-on"
       },
       {
         "pair": "IWM/SPY",
-        "value": 0.3726,
-        "pct_1d": 0.26,
-        "pct_5d": -0.615,
-        "percentile_60d": 83.1,
+        "value": 0.3727,
+        "pct_1d": 0.015,
+        "pct_5d": 0.236,
+        "percentile_60d": 84.7,
         "reads": "small-cap breadth; rising = broad participation"
       },
       {
         "pair": "GLD/SLV",
-        "value": 8.8765,
-        "pct_1d": 2.453,
-        "pct_5d": 4.798,
-        "percentile_60d": 100.0,
+        "value": 8.7885,
+        "pct_1d": -0.991,
+        "pct_5d": 3.845,
+        "percentile_60d": 94.9,
         "reads": "rising = defensive within metals"
       },
       {
         "pair": "QQQ/SPY",
-        "value": 0.9059,
-        "pct_1d": -0.19,
-        "pct_5d": 1.413,
-        "percentile_60d": 39.0,
+        "value": 0.9097,
+        "pct_1d": 0.426,
+        "pct_5d": 1.427,
+        "percentile_60d": 50.8,
         "reads": "rising = tech leadership, narrow market"
       }
     ],
     "volatility": {
-      "VIXY_pct_1d": 2.484,
-      "VIXY_pct_5d": 6.011,
-      "VIXY_percentile_60d": 89.8,
+      "VIXY_pct_1d": 2.286,
+      "VIXY_pct_5d": 13.323,
+      "VIXY_percentile_60d": 91.5,
       "note": "VIXY bleeds to contango - read the change and percentile, not the level",
-      "SPY_realized_vol_20d_annualized_pct": 27.49
+      "SPY_realized_vol_20d_annualized_pct": 27.13
     },
     "correlations_20d_vs_SPY": {
-      "TLT": -0.441,
-      "GLD": 0.694,
-      "HYG": 0.723,
-      "UUP": 0.074
+      "TLT": -0.451,
+      "GLD": 0.668,
+      "HYG": 0.704,
+      "UUP": 0.105
     },
     "risk_on_score": {
       "score": 2,
@@ -934,13 +939,63 @@
         "credit_risk_on": false,
         "breadth_risk_on": true,
         "vol_risk_on": false,
-        "rates_risk_on": false,
-        "gold_risk_on": true
+        "rates_risk_on": true,
+        "gold_risk_on": false
       },
       "reads": "count of cross-asset signals pointing risk-on today; 0-1 is risk-off, 4-5 risk-on"
     }
   },
   "news": [
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
+      "summary": "The UK Competition and Markets Authority (CMA) reported that Apple is effectively meeting its commitments regarding fair treatment of application developers in its App Store.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007655528/apple-google-executing-app-store-commitments-effectively-uk-regulator-says",
+      "created_at": "2026-12-15T19:01:45Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
+      "summary": "Amazon has expanded its 'Amazon Now' 30-minute delivery service to more than 300 communities across the United States.",
+      "source": "fiscal.ai",
+      "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/",
+      "created_at": "2026-12-15T19:01:42Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
+      "summary": "Independent agency Hyperquake has delivered immersive experience design, including UX and motion content, for Microsoft's invite-only destination on its Redmond campus.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/hyperquake-delivers-immersive-experience-design-for-microsoft-experience-center-one-302967430.html",
+      "created_at": "2026-12-15T19:01:41Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Recognizes KPI Partners as Fabric Featured Partner",
+      "summary": "Microsoft has designated KPI Partners as a Fabric Featured Partner and awarded it the Analytics on Microsoft Azure specialization.",
+      "source": "fiscal.ai",
+      "url": "https://natlawreview.com/press-releases/kpi-partners-earns-microsoft-fabric-featured-partner-status-and-analytics",
+      "created_at": "2026-12-15T16:01:48Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Begins Shipping Mac Mini Assembled in Houston",
+      "summary": "Apple has commenced shipping Mac mini computers assembled at its Houston, Texas facility, marking a milestone in its U.S. manufacturing commitment.",
+      "source": "fiscal.ai",
+      "url": "https://www.barchart.com/press-releases/9287516/apple-begins-mac-mini-final-assembly-in-houston",
+      "created_at": "2026-12-15T16:01:39Z"
+    },
     {
       "symbols": [
         "MSFT"
@@ -970,16 +1025,6 @@
       "source": "fiscal.ai",
       "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe",
       "created_at": "2026-12-15T12:31:44Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft to End Legacy BIOS Boot Support in Future Windows 11 Releases",
-      "summary": "Microsoft has announced plans to phase out support for Legacy BIOS booting in future versions of Windows 11, requiring UEFI firmware for upcoming releases.",
-      "source": "fiscal.ai",
-      "url": "https://www.systemtek.co.uk/2026/12/microsoft-to-end-legacy-bios-boot-support-in-future-windows-11-releases-from-2027/",
-      "created_at": "2026-12-15T12:31:35Z"
     },
     {
       "symbols": [
@@ -1013,16 +1058,6 @@
     },
     {
       "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Releases Emergency Windows 11 Hotpatch",
-      "summary": "Microsoft has issued an emergency out-of-band hotpatch, KB5144098, to resolve a startup issue affecting certain enterprise devices running Windows 11.",
-      "source": "fiscal.ai",
-      "url": "https://www.systemtek.co.uk/2026/12/microsoft-releases-emergency-windows-11-hotpatch-to-fix-startup-problems/",
-      "created_at": "2026-12-15T11:31:44Z"
-    },
-    {
-      "symbols": [
         "META"
       ],
       "headline": "Meta Platforms Fined \u20ac275 Million by French Competition Authority",
@@ -1040,16 +1075,6 @@
       "source": "fiscal.ai",
       "url": "https://www.businesswire.com/newsroom",
       "created_at": "2026-12-15T11:31:34Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Launches Apple Intelligence in China with Alibaba Integration",
-      "summary": "Apple has officially launched its \"Apple Intelligence\" suite in China, featuring integration with Alibaba's Qwen large language model.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/hans/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone",
-      "created_at": "2026-12-15T11:31:31Z"
     },
     {
       "symbols": [
@@ -1083,32 +1108,12 @@
     },
     {
       "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Releases watchOS 27.3, iOS 27.3, and tvOS 27.3",
-      "summary": "Apple has officially rolled out the latest software updates, including watchOS 27.3, iOS 27.3, and tvOS 27.3, to the public.",
-      "source": "fiscal.ai",
-      "url": "https://appleosophy.com/wire/vtv1l4y/",
-      "created_at": "2026-12-14T22:31:38Z"
-    },
-    {
-      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon and Santander Launch BNPL Partnership in Ireland",
       "summary": "Amazon and Santander have partnered to offer 'Buy Now, Pay Later' financing options to customers in Ireland through the Openbank Pay platform.",
       "source": "fiscal.ai",
       "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
-      "created_at": "2026-12-14T21:31:43Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Warehouse Workers in Redlands Launch Unionization Campaign",
-      "summary": "Warehouse workers at Amazon's DIB6 delivery station in Redlands, California, have announced a campaign to unionize with the Teamsters following an unfair labor practice strike.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/socal-amazon-workers-walk-out-announce-teamsters-union-drive-at-redlands-warehouse-302966976.html",
       "created_at": "2026-12-14T21:31:43Z"
     },
     {
