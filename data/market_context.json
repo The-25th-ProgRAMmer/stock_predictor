@@ -30,8 +30,8 @@
         "close_vs_sma20_pct": -4.363,
         "close_vs_sma50_pct": -7.678,
         "sma20_vs_sma50": "below",
-        "rsi14": 31.13,
-        "macd_hist": -2.7867,
+        "rsi14": 31.21,
+        "macd_hist": -2.7905,
         "atr14_pct_of_close": 1.708
       },
       "last_3_days": [
@@ -74,7 +74,7 @@
           "sma20": 719.93,
           "sma50": 745.78,
           "sma50_slope_10d_pct": -1.349,
-          "rsi14": 31.1,
+          "rsi14": 31.2,
           "stretch_atr_from_sma20": -2.67,
           "relative_volume_20d": 1.08,
           "up_down_volume_ratio_20d": 0.49,
@@ -102,8 +102,8 @@
         "close_vs_sma20_pct": -3.223,
         "close_vs_sma50_pct": -8.393,
         "sma20_vs_sma50": "below",
-        "rsi14": 39.04,
-        "macd_hist": -0.5873,
+        "rsi14": 39.12,
+        "macd_hist": -0.5962,
         "atr14_pct_of_close": 2.456
       },
       "last_3_days": [
@@ -146,7 +146,7 @@
           "sma20": 647.24,
           "sma50": 683.77,
           "sma50_slope_10d_pct": -2.744,
-          "rsi14": 39.0,
+          "rsi14": 39.1,
           "stretch_atr_from_sma20": -1.36,
           "relative_volume_20d": 0.82,
           "up_down_volume_ratio_20d": 0.65,
@@ -172,8 +172,8 @@
         "close_vs_sma20_pct": -5.814,
         "close_vs_sma50_pct": -5.222,
         "sma20_vs_sma50": "above",
-        "rsi14": 33.16,
-        "macd_hist": -2.8587,
+        "rsi14": 33.24,
+        "macd_hist": -2.8554,
         "atr14_pct_of_close": 2.027
       },
       "last_3_days": [
@@ -244,8 +244,8 @@
         "close_vs_sma20_pct": -10.606,
         "close_vs_sma50_pct": -16.635,
         "sma20_vs_sma50": "below",
-        "rsi14": 27.79,
-        "macd_hist": -4.6978,
+        "rsi14": 27.81,
+        "macd_hist": -4.6969,
         "atr14_pct_of_close": 3.513
       },
       "last_3_days": [
@@ -317,8 +317,8 @@
         "close_vs_sma20_pct": -6.167,
         "close_vs_sma50_pct": -12.979,
         "sma20_vs_sma50": "below",
-        "rsi14": 34.11,
-        "macd_hist": -1.0259,
+        "rsi14": 34.13,
+        "macd_hist": -1.026,
         "atr14_pct_of_close": 3.672
       },
       "last_3_days": [
@@ -387,8 +387,8 @@
         "close_vs_sma20_pct": -1.808,
         "close_vs_sma50_pct": -2.185,
         "sma20_vs_sma50": "below",
-        "rsi14": 45.52,
-        "macd_hist": -0.7038,
+        "rsi14": 45.74,
+        "macd_hist": -0.7052,
         "atr14_pct_of_close": 3.212
       },
       "last_3_days": [
@@ -431,7 +431,7 @@
           "sma20": 255.54,
           "sma50": 256.53,
           "sma50_slope_10d_pct": 0.452,
-          "rsi14": 45.5,
+          "rsi14": 45.7,
           "stretch_atr_from_sma20": -0.57,
           "relative_volume_20d": 0.78,
           "up_down_volume_ratio_20d": 0.88,
@@ -457,8 +457,8 @@
         "close_vs_sma20_pct": -15.903,
         "close_vs_sma50_pct": -33.765,
         "sma20_vs_sma50": "below",
-        "rsi14": 29.45,
-        "macd_hist": -0.4915,
+        "rsi14": 29.48,
+        "macd_hist": -0.4954,
         "atr14_pct_of_close": 6.439
       },
       "last_3_days": [
@@ -501,7 +501,7 @@
           "sma20": 141.77,
           "sma50": 180.0,
           "sma50_slope_10d_pct": -9.628,
-          "rsi14": 29.4,
+          "rsi14": 29.5,
           "stretch_atr_from_sma20": -2.94,
           "relative_volume_20d": 0.74,
           "up_down_volume_ratio_20d": 0.38,
@@ -511,7 +511,7 @@
           "spy_regime": "below_sma50"
         },
         "notes": [
-          "RSI 29.4 is oversold. Shown for context; it does not vote.",
+          "RSI 29.5 is oversold. Shown for context; it does not vote.",
           "Price is -2.9 ATRs from SMA20 - stretched. Context only."
         ]
       },
@@ -530,8 +530,8 @@
         "close_vs_sma20_pct": 4.375,
         "close_vs_sma50_pct": 1.072,
         "sma20_vs_sma50": "below",
-        "rsi14": 54.13,
-        "macd_hist": 5.7137,
+        "rsi14": 54.35,
+        "macd_hist": 5.6951,
         "atr14_pct_of_close": 4.084
       },
       "last_3_days": [
@@ -574,7 +574,7 @@
           "sma20": 630.4,
           "sma50": 651.0,
           "sma50_slope_10d_pct": -2.597,
-          "rsi14": 54.1,
+          "rsi14": 54.4,
           "stretch_atr_from_sma20": 1.03,
           "relative_volume_20d": 0.7,
           "up_down_volume_ratio_20d": 0.79,
@@ -607,8 +607,8 @@
         "close_vs_sma20_pct": -4.145,
         "close_vs_sma50_pct": -4.044,
         "sma20_vs_sma50": "above",
-        "rsi14": 45.34,
-        "macd_hist": -4.8052,
+        "rsi14": 45.52,
+        "macd_hist": -4.807,
         "atr14_pct_of_close": 5.205
       },
       "last_3_days": [
@@ -651,7 +651,7 @@
           "sma20": 382.02,
           "sma50": 381.62,
           "sma50_slope_10d_pct": 0.469,
-          "rsi14": 45.3,
+          "rsi14": 45.5,
           "stretch_atr_from_sma20": -0.83,
           "relative_volume_20d": 0.79,
           "up_down_volume_ratio_20d": 0.91,
@@ -684,8 +684,8 @@
         "close_vs_sma20_pct": -6.324,
         "close_vs_sma50_pct": -17.691,
         "sma20_vs_sma50": "below",
-        "rsi14": 39.24,
-        "macd_hist": 0.3858,
+        "rsi14": 39.32,
+        "macd_hist": 0.3682,
         "atr14_pct_of_close": 4.973
       },
       "last_3_days": [
@@ -728,7 +728,7 @@
           "sma20": 437.16,
           "sma50": 497.53,
           "sma50_slope_10d_pct": -6.756,
-          "rsi14": 39.2,
+          "rsi14": 39.3,
           "stretch_atr_from_sma20": -1.36,
           "relative_volume_20d": 0.73,
           "up_down_volume_ratio_20d": 0.54,
@@ -749,14 +749,14 @@
         "pct_1d": 2.286,
         "pct_5d": 13.323,
         "vs_sma20_pct": 5.89,
-        "rsi14": 57.4
+        "rsi14": 57.3
       },
       "VXX": {
         "close": 23.38,
         "pct_1d": 2.275,
         "pct_5d": 13.111,
         "vs_sma20_pct": 5.89,
-        "rsi14": 57.5
+        "rsi14": 57.4
       }
     },
     "metals": {
@@ -765,14 +765,14 @@
         "pct_1d": 1.118,
         "pct_5d": -1.587,
         "vs_sma20_pct": 0.38,
-        "rsi14": 44.9
+        "rsi14": 45.3
       },
       "SLV": {
         "close": 38.59,
         "pct_1d": 2.13,
         "pct_5d": -5.231,
         "vs_sma20_pct": -2.63,
-        "rsi14": 39.7
+        "rsi14": 40.1
       }
     },
     "bonds": {
@@ -781,14 +781,14 @@
         "pct_1d": -0.024,
         "pct_5d": 2.426,
         "vs_sma20_pct": 1.83,
-        "rsi14": 64.2
+        "rsi14": 64.4
       },
       "IEF": {
         "close": 92.17,
         "pct_1d": 0.147,
         "pct_5d": 1.436,
         "vs_sma20_pct": 1.17,
-        "rsi14": 66.6
+        "rsi14": 66.7
       }
     },
     "credit": {
@@ -797,14 +797,14 @@
         "pct_1d": -0.026,
         "pct_5d": -0.158,
         "vs_sma20_pct": -0.15,
-        "rsi14": 42.9
+        "rsi14": 43.1
       },
       "LQD": {
         "close": 104.05,
         "pct_1d": 0.053,
         "pct_5d": 0.809,
         "vs_sma20_pct": 0.71,
-        "rsi14": 62.7
+        "rsi14": 62.9
       }
     },
     "dollar": {
@@ -813,7 +813,7 @@
         "pct_1d": -0.116,
         "pct_5d": 1.069,
         "vs_sma20_pct": 1.27,
-        "rsi14": 71.3
+        "rsi14": 70.9
       }
     },
     "energy": {
@@ -831,7 +831,7 @@
         "pct_1d": -1.258,
         "pct_5d": -4.751,
         "vs_sma20_pct": -4.13,
-        "rsi14": 33.3
+        "rsi14": 33.4
       }
     },
     "semis": {
@@ -847,28 +847,28 @@
         "pct_1d": 0.475,
         "pct_5d": 12.235,
         "vs_sma20_pct": 6.81,
-        "rsi14": 56.9
+        "rsi14": 56.8
       },
       "TSM": {
         "close": 317.43,
         "pct_1d": -1.791,
         "pct_5d": -5.732,
         "vs_sma20_pct": -8.68,
-        "rsi14": 36.1
+        "rsi14": 36.2
       },
       "MU": {
         "close": 743.51,
         "pct_1d": 0.504,
         "pct_5d": 11.764,
         "vs_sma20_pct": 6.6,
-        "rsi14": 50.2
+        "rsi14": 50.4
       },
       "INTC": {
         "close": 51.32,
         "pct_1d": -0.974,
         "pct_5d": -7.231,
         "vs_sma20_pct": -8.86,
-        "rsi14": 37.2
+        "rsi14": 37.3
       }
     }
   },
@@ -948,6 +948,36 @@
   "news": [
     {
       "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
+      "summary": "Microsoft President Brad Smith has cautioned that AI-related cyber incidents could disrupt essential services, such as water and electricity, within the next 60 days.",
+      "source": "fiscal.ai",
+      "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/",
+      "created_at": "2026-12-16T03:01:42Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
+      "summary": "Microsoft has issued a security update to address a vulnerability in its Internet Information Services (IIS) web server software.",
+      "source": "fiscal.ai",
+      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
+      "created_at": "2026-12-16T01:01:31Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
+      "summary": "The Teamsters union organized simultaneous walkouts across three Amazon facilities in a single region, marking a new development in labor organizing efforts.",
+      "source": "fiscal.ai",
+      "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
+      "created_at": "2026-12-16T00:01:32Z"
+    },
+    {
+      "symbols": [
         "AAPL"
       ],
       "headline": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
@@ -978,16 +1008,6 @@
     },
     {
       "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Recognizes KPI Partners as Fabric Featured Partner",
-      "summary": "Microsoft has designated KPI Partners as a Fabric Featured Partner and awarded it the Analytics on Microsoft Azure specialization.",
-      "source": "fiscal.ai",
-      "url": "https://natlawreview.com/press-releases/kpi-partners-earns-microsoft-fabric-featured-partner-status-and-analytics",
-      "created_at": "2026-12-15T16:01:48Z"
-    },
-    {
-      "symbols": [
         "AAPL"
       ],
       "headline": "Apple Begins Shipping Mac Mini Assembled in Houston",
@@ -995,16 +1015,6 @@
       "source": "fiscal.ai",
       "url": "https://www.barchart.com/press-releases/9287516/apple-begins-mac-mini-final-assembly-in-houston",
       "created_at": "2026-12-15T16:01:39Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Vensure Employer Solutions Announces Strategic Collaboration with Microsoft",
-      "summary": "Vensure Employer Solutions has entered into a multi-year collaboration with Microsoft to integrate AI-powered automation and intelligence into its business applications.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/vensure-employer-solutions-announces-collaboration-with-microsoft-to-scale-ai-powered-workflows-across-the-enterprise-302967152.html",
-      "created_at": "2026-12-15T14:31:29Z"
     },
     {
       "symbols": [
@@ -1105,16 +1115,6 @@
       "source": "fiscal.ai",
       "url": "https://www.manilatimes.net/2026/12/15/business/top-business/festival-mall-to-host-tesla-charging-hub/2490050",
       "created_at": "2026-12-15T00:01:27Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon and Santander Launch BNPL Partnership in Ireland",
-      "summary": "Amazon and Santander have partnered to offer 'Buy Now, Pay Later' financing options to customers in Ireland through the Openbank Pay platform.",
-      "source": "fiscal.ai",
-      "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
-      "created_at": "2026-12-14T21:31:43Z"
     },
     {
       "symbols": [
