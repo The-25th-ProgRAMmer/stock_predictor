@@ -515,7 +515,20 @@
           "Price is -2.9 ATRs from SMA20 - stretched. Context only."
         ]
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
+          "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124",
+          "created_at": "2026-12-16T11:32:03Z"
+        },
+        {
+          "event": "deal",
+          "headline": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
+          "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c",
+          "created_at": "2026-12-16T11:32:03Z"
+        }
+      ]
     },
     "META": {
       "latest_close": 657.98,
@@ -948,6 +961,116 @@
   "news": [
     {
       "symbols": [
+        "AMZN"
+      ],
+      "headline": "AWS Partners with CelcomDigi to Launch AI Assistant in Malaysia",
+      "summary": "CelcomDigi Berhad has partnered with Amazon Web Services to offer 'AWS Quick Plus' to its subscribers in Malaysia.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/apac/news-releases/celcomdigi-brings-the-power-of-ai-to-20-million-customers-in-collaboration-with-aws-302969060.html",
+      "created_at": "2026-12-16T13:01:34Z"
+    },
+    {
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Expands Siri AI Capabilities and Language Support",
+      "summary": "Apple has introduced new Siri AI features and expanded language support across its device ecosystem, including new visual intelligence capabilities.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/apple-expands-siri-ai-capabilities-across-apps-and-devices-with-27-3-updates",
+      "created_at": "2026-12-16T13:01:33Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips",
+      "summary": "Law enforcement in Fontana, California, successfully recovered a shipment of NVIDIA chips valued at more than $200 million.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-s-over-200-million-stolen-chips-recovered-by-fontana-police-ce7850dfd180f422",
+      "created_at": "2026-12-16T12:32:15Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Reportedly Negotiates Extended Payment Terms for Nvidia AI Chips",
+      "summary": "Amazon has reportedly secured extended payment terms of up to 364 days for advanced AI chips from Nvidia.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/nvidia-reportedly-gives-amazon-nearly-a-year-to-pay-for-ai-chips",
+      "created_at": "2026-12-16T12:31:47Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
+      "summary": "Cybersecurity researchers have identified a phishing campaign using the 'Hostile Harbor' kit that has compromised over 2,800 Microsoft 365 accounts.",
+      "source": "fiscal.ai",
+      "url": "https://htsyndication.com/hindustan-delhi/article/18-%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A4%82%E0%A4%A1-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B9%E0%A5%88%E0%A4%95-%E0%A4%B9%E0%A5%8B-%E0%A4%B0%E0%A4%B9%E0%A4%BE-microsoft-%E0%A4%85%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F--2%2C800-%E0%A4%B8%E0%A5%87-%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%BE-%E0%A4%85%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%AA%E0%A4%B0-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%85%E0%A4%9F%E0%A5%88%E0%A4%95/107096950",
+      "created_at": "2026-12-16T12:31:35Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Platforms Launches Muse AI in India",
+      "summary": "Meta has introduced its Muse AI agent in India, featuring specific integrations with local applications.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/meta-platforms-launches-muse-ai-in-india-ce7850dfde81f421",
+      "created_at": "2026-12-16T11:32:35Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Nvidia Grants Meta 90-Day Payment Terms for AI Chips",
+      "summary": "Reports indicate that Nvidia has provided Meta Platforms with a 90-day window to pay for graphics processing units.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850dfd18bf722",
+      "created_at": "2026-12-16T11:32:35Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Oracle Leases AI Chips Previously Used by Microsoft at a Premium",
+      "summary": "Oracle has secured a new customer for a cluster of AI processors previously utilized by Microsoft to support Bing, leasing the capacity at a 12% premium.",
+      "source": "fiscal.ai",
+      "url": "https://www.varindia.com/news/oracle-leases-ai-chips-previously-used-by-microsoft-at-a-12-premium",
+      "created_at": "2026-12-16T11:32:35Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
+      "summary": "NVIDIA is reportedly under investigation by New York authorities concerning CEO Jensen Huang's personal relationships and specific business dealings referred to as 'Megaspeed'.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124",
+      "created_at": "2026-12-16T11:32:03Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
+      "summary": "A European court has ruled in favor of NVIDIA, annulling the European Commission's decision to review the company's acquisition of the AI startup Run:ai.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c",
+      "created_at": "2026-12-16T11:32:03Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Web Services signs multi-billion dollar optical technology contract with STMicroelectronics",
+      "summary": "Amazon Web Services has entered into a multi-year commercial agreement with STMicroelectronics for the supply of optical interconnect technologies for data centers.",
+      "source": "fiscal.ai",
+      "url": "https://www.abcbourse.com/marches/stmicroelectronics-decroche-un-nouveau-contrat-avec-amazon-et-se-renforce-dans-l_707741",
+      "created_at": "2026-12-16T11:31:24Z"
+    },
+    {
+      "symbols": [
         "MSFT"
       ],
       "headline": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
@@ -955,26 +1078,6 @@
       "source": "fiscal.ai",
       "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/",
       "created_at": "2026-12-16T03:01:42Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
-      "summary": "Microsoft has issued a security update to address a vulnerability in its Internet Information Services (IIS) web server software.",
-      "source": "fiscal.ai",
-      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
-      "created_at": "2026-12-16T01:01:31Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
-      "summary": "The Teamsters union organized simultaneous walkouts across three Amazon facilities in a single region, marking a new development in labor organizing efforts.",
-      "source": "fiscal.ai",
-      "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
-      "created_at": "2026-12-16T00:01:32Z"
     },
     {
       "symbols": [
@@ -988,26 +1091,6 @@
     },
     {
       "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
-      "summary": "Amazon has expanded its 'Amazon Now' 30-minute delivery service to more than 300 communities across the United States.",
-      "source": "fiscal.ai",
-      "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/",
-      "created_at": "2026-12-15T19:01:42Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
-      "summary": "Independent agency Hyperquake has delivered immersive experience design, including UX and motion content, for Microsoft's invite-only destination on its Redmond campus.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/hyperquake-delivers-immersive-experience-design-for-microsoft-experience-center-one-302967430.html",
-      "created_at": "2026-12-15T19:01:41Z"
-    },
-    {
-      "symbols": [
         "AAPL"
       ],
       "headline": "Apple Begins Shipping Mac Mini Assembled in Houston",
@@ -1015,26 +1098,6 @@
       "source": "fiscal.ai",
       "url": "https://www.barchart.com/press-releases/9287516/apple-begins-mac-mini-final-assembly-in-houston",
       "created_at": "2026-12-15T16:01:39Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Begins Mac Mini Final Assembly in Houston",
-      "summary": "Apple has commenced the final assembly of its Mac Mini computers at a new facility located in Houston.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/apple-begins-mac-mini-final-assembly-at-houston-facility-ce7850ded080ff26",
-      "created_at": "2026-12-15T13:02:07Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
-      "summary": "SWI Compute has partnered with GIGABYTE to deploy nearly 9,000 NVIDIA GPUs across its European AI infrastructure.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe",
-      "created_at": "2026-12-15T12:31:44Z"
     },
     {
       "symbols": [
@@ -1048,26 +1111,6 @@
     },
     {
       "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA Extends Payment Terms for Key Cloud Partners",
-      "summary": "NVIDIA has reportedly allowed major cloud customers, including Amazon and Meta, to delay payments for AI chip purchases.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721",
-      "created_at": "2026-12-15T11:32:04Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "NVIDIA Halts Shipments of Lower-End Chips to China",
-      "summary": "NVIDIA has reportedly stopped the shipment of certain lower-end chip models to the Chinese market.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/nvidia-halts-shipments-of-lower-end-chips-to-china-ce7850dede80f22d",
-      "created_at": "2026-12-15T11:32:04Z"
-    },
-    {
-      "symbols": [
         "META"
       ],
       "headline": "Meta Platforms Fined \u20ac275 Million by French Competition Authority",
@@ -1075,16 +1118,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/hans/news/post/1007632547/meta-fined-275-million-euros-in-france-for-abusing-dominant",
       "created_at": "2026-12-15T11:31:37Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Triton Digital Integrates Sounder AI with Amazon Ads for Podcast Brand Safety",
-      "summary": "Triton Digital has partnered with Amazon Ads to provide pre-bid brand safety scanning for podcast inventory within the DVA+ platform using its AI-powered Sounder technology.",
-      "source": "fiscal.ai",
-      "url": "https://www.businesswire.com/newsroom",
-      "created_at": "2026-12-15T11:31:34Z"
     },
     {
       "symbols": [
@@ -1098,16 +1131,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
-      "summary": "The UK's competition watchdog has mandated that Meta must allow rival AI agents to operate on WhatsApp while it conducts an ongoing investigation.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425",
-      "created_at": "2026-12-15T00:02:16Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "Tesla Expands Charging Infrastructure in the Philippines",
@@ -1115,16 +1138,6 @@
       "source": "fiscal.ai",
       "url": "https://www.manilatimes.net/2026/12/15/business/top-business/festival-mall-to-host-tesla-charging-hub/2490050",
       "created_at": "2026-12-15T00:01:27Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Platforms Services Experience Global Outage",
-      "summary": "Meta Platforms, Inc. experienced a widespread global service disruption affecting users of Facebook, Instagram, WhatsApp, and its business platforms on December 14, 2026.",
-      "source": "fiscal.ai",
-      "url": "https://themalaysianreserve.com/2026/12/14/instagram-facebook-whatsapp-recovering-from-global-outage/",
-      "created_at": "2026-12-14T11:35:28Z"
     }
   ]
 }
