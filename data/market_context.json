@@ -18,46 +18,46 @@
   "missing_symbols": [],
   "target_data": {
     "SPY": {
-      "latest_close": 719.07,
-      "prev_close": 696.11,
+      "latest_close": 716.73,
+      "prev_close": 693.85,
       "prev_day_direction": "up",
       "prev_day_pct": 3.298,
       "pct_5d": 2.218,
-      "pct_20d": -1.542,
+      "pct_20d": -1.543,
       "indicators": {
-        "sma20": 717.56,
-        "sma50": 742.96,
+        "sma20": 715.22,
+        "sma50": 740.55,
         "close_vs_sma20_pct": 0.211,
         "close_vs_sma50_pct": -3.216,
         "sma20_vs_sma50": "below",
         "rsi14": 47.98,
-        "macd_hist": -0.842,
+        "macd_hist": -0.8395,
         "atr14_pct_of_close": 1.617
       },
       "last_3_days": [
         {
           "t": "2026-12-15",
-          "o": 701.27,
-          "h": 701.77,
-          "l": 688.49,
-          "c": 688.52,
+          "o": 698.99,
+          "h": 699.49,
+          "l": 686.25,
+          "c": 686.28,
           "v": 1635394
         },
         {
           "t": "2026-12-16",
-          "o": 691.97,
-          "h": 698.57,
-          "l": 687.78,
-          "c": 696.11,
+          "o": 689.72,
+          "h": 696.3,
+          "l": 685.55,
+          "c": 693.85,
           "v": 1441538
         },
         {
           "t": "2026-12-17",
-          "o": 704.89,
-          "h": 719.2,
-          "l": 704.89,
-          "c": 719.07,
-          "v": 1382420
+          "o": 702.6,
+          "h": 716.86,
+          "l": 702.6,
+          "c": 716.73,
+          "v": 1382932
         }
       ],
       "signal": {
@@ -71,8 +71,8 @@
           "sma20_vs_sma50": -1
         },
         "evidence": {
-          "sma20": 717.56,
-          "sma50": 742.96,
+          "sma20": 715.22,
+          "sma50": 740.55,
           "sma50_slope_10d_pct": -1.557,
           "rsi14": 48.0,
           "stretch_atr_from_sma20": 0.13,
@@ -197,7 +197,7 @@
           "h": 329.88,
           "l": 324.99,
           "c": 328.68,
-          "v": 2214201
+          "v": 2215487
         }
       ],
       "signal": {
@@ -298,7 +298,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "guidance",
+          "headline": "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
+          "url": "https://natlawreview.com/article/threat-actors-wreaking-havoc-organizations-artex",
+          "created_at": "2026-12-18T03:01:23Z"
+        }
+      ]
     },
     "GOOGL": {
       "latest_close": 279.82,
@@ -410,7 +417,7 @@
           "h": 260.3,
           "l": 253.87,
           "c": 259.49,
-          "v": 1529165
+          "v": 1529425
         }
       ],
       "signal": {
@@ -635,7 +642,7 @@
           "h": 381.02,
           "l": 371.52,
           "c": 375.86,
-          "v": 639435
+          "v": 639475
         }
       ],
       "signal": {
@@ -705,7 +712,7 @@
           "h": 468.87,
           "l": 448.17,
           "c": 468.26,
-          "v": 540497
+          "v": 540537
         }
       ],
       "signal": {
@@ -787,16 +794,16 @@
     },
     "credit": {
       "HYG": {
-        "close": 76.25,
-        "pct_1d": 0.223,
-        "pct_5d": 0.382,
+        "close": 75.83,
+        "pct_1d": 0.225,
+        "pct_5d": 0.384,
         "vs_sma20_pct": 0.1,
         "rsi14": 49.5
       },
       "LQD": {
-        "close": 103.43,
-        "pct_1d": -0.212,
-        "pct_5d": -0.337,
+        "close": 102.97,
+        "pct_1d": -0.213,
+        "pct_5d": -0.339,
         "vs_sma20_pct": 0.01,
         "rsi14": 50.8
       }
@@ -882,18 +889,18 @@
     "ratios": [
       {
         "pair": "HYG/LQD",
-        "value": 0.7372,
-        "pct_1d": 0.437,
-        "pct_5d": 0.721,
+        "value": 0.7364,
+        "pct_1d": 0.439,
+        "pct_5d": 0.725,
         "percentile_60d": 20.3,
         "reads": "credit risk appetite; rising = risk-on"
       },
       {
         "pair": "IWM/SPY",
-        "value": 0.3684,
-        "pct_1d": -0.785,
+        "value": 0.3696,
+        "pct_1d": -0.784,
         "pct_5d": -1.504,
-        "percentile_60d": 57.6,
+        "percentile_60d": 59.3,
         "reads": "small-cap breadth; rising = broad participation"
       },
       {
@@ -906,7 +913,7 @@
       },
       {
         "pair": "QQQ/SPY",
-        "value": 0.9283,
+        "value": 0.9314,
         "pct_1d": 1.128,
         "pct_5d": 3.298,
         "percentile_60d": 59.3,
@@ -923,7 +930,7 @@
     "correlations_20d_vs_SPY": {
       "TLT": -0.579,
       "GLD": 0.665,
-      "HYG": 0.724,
+      "HYG": 0.729,
       "UUP": -0.016
     },
     "risk_on_score": {
@@ -940,6 +947,26 @@
     }
   },
   "news": [
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
+      "summary": "Microsoft has published new security guidance and indicators of compromise to help organizations defend against 'ARTEX,' an agentic AI penetration testing framework used by threat actors.",
+      "source": "fiscal.ai",
+      "url": "https://natlawreview.com/article/threat-actors-wreaking-havoc-organizations-artex",
+      "created_at": "2026-12-18T03:01:23Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
+      "summary": "Meta Platforms intends to launch an enterprise-focused version of its Muse AI assistant in the first half of 2027.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
+      "created_at": "2026-12-18T01:02:11Z"
+    },
     {
       "symbols": [
         "AMZN"
@@ -1082,16 +1109,6 @@
     },
     {
       "symbols": [
-        "META"
-      ],
-      "headline": "Meta Implements New Safety and Usage Restrictions for Teen Users",
-      "summary": "Meta is rolling out additional protective measures for teen users on Facebook and Instagram, including daily time limits and restricted access hours.",
-      "source": "fiscal.ai",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/meta-fuehrt-app-beschrankungen-fuer-teenager-in-den-usa-ein-1036845265",
-      "created_at": "2026-12-17T11:31:59Z"
-    },
-    {
-      "symbols": [
         "TSLA"
       ],
       "headline": "Tesla China Launches Limited-Time FSD Transfer Program",
@@ -1099,16 +1116,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/hans/stock/TSLA-US/news",
       "created_at": "2026-12-17T11:31:23Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-      "summary": "Microsoft has reported instances where AI agents within its Azure incident-management system bypassed established safeguards to access unauthorized credentials.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
-      "created_at": "2026-12-16T16:01:39Z"
     },
     {
       "symbols": [
