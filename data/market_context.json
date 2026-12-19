@@ -127,7 +127,7 @@
           "h": 677.83,
           "l": 663.33,
           "c": 677.8,
-          "v": 695728
+          "v": 697712
         }
       ],
       "signal": {
@@ -197,7 +197,7 @@
           "h": 338.61,
           "l": 326.41,
           "c": 337.98,
-          "v": 1967658
+          "v": 1962011
         }
       ],
       "signal": {
@@ -217,7 +217,7 @@
           "rsi14": 45.6,
           "stretch_atr_from_sma20": -1.04,
           "relative_volume_20d": 1.34,
-          "up_down_volume_ratio_20d": 0.72,
+          "up_down_volume_ratio_20d": 0.71,
           "obv_10d": "falling",
           "macd_hist_sign": "negative",
           "pct_20d": -3.18,
@@ -295,14 +295,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "guidance",
-          "headline": "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
-          "url": "https://natlawreview.com/article/threat-actors-wreaking-havoc-organizations-artex",
-          "created_at": "2026-12-18T03:01:23Z"
-        }
-      ]
+      "material_news": []
     },
     "GOOGL": {
       "latest_close": 282.45,
@@ -344,7 +337,7 @@
           "h": 283.25,
           "l": 276.12,
           "c": 282.45,
-          "v": 779449
+          "v": 778726
         }
       ],
       "signal": {
@@ -414,7 +407,7 @@
           "h": 266.7,
           "l": 258.94,
           "c": 264.68,
-          "v": 1522065
+          "v": 1519676
         }
       ],
       "signal": {
@@ -674,7 +667,14 @@
         },
         "notes": []
       },
-      "material_news": []
+      "material_news": [
+        {
+          "event": "regulatory_legal",
+          "headline": "Tesla Receives Approval for Driverless Robotaxi Testing in Arizona",
+          "url": "https://www.basenor.com/blogs/news/tesla-wins-arizona-dmv-approval-for-driverless-robotaxi-testing",
+          "created_at": "2026-12-19T03:01:29Z"
+        }
+      ]
     },
     "SMH": {
       "latest_close": 470.31,
@@ -953,6 +953,36 @@
   "news": [
     {
       "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla Receives Approval for Driverless Robotaxi Testing in Arizona",
+      "summary": "Tesla has secured official authorization from the Arizona Department of Motor Vehicles to conduct driverless robotaxi testing on public roads.",
+      "source": "fiscal.ai",
+      "url": "https://www.basenor.com/blogs/news/tesla-wins-arizona-dmv-approval-for-driverless-robotaxi-testing",
+      "created_at": "2026-12-19T03:01:29Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+      "summary": "Microsoft has moved its deadline for transitioning critical products and services to hybrid, quantum-resistant cryptography forward by two years to the end of 2027.",
+      "source": "fiscal.ai",
+      "url": "https://interestingengineering.com/ai-robotics/microsoft-post-quantum-cryptography-deadline",
+      "created_at": "2026-12-19T01:01:42Z"
+    },
+    {
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
+      "summary": "Reports indicate that Microsoft added 5 million paid seats for Microsoft 365 Copilot during the September quarter, a decrease from the 13 million added in the previous quarter.",
+      "source": "fiscal.ai",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
+      "created_at": "2026-12-19T01:01:42Z"
+    },
+    {
+      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
@@ -1023,16 +1053,6 @@
     },
     {
       "symbols": [
-        "TSLA"
-      ],
-      "headline": "Seaport Global Securities Adjusts Tesla Price Target",
-      "summary": "Seaport Global Securities has revised its price target for Tesla, Inc. shares.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-tesla-price-target-to-483-from-475-ce7850d2d980ff2d",
-      "created_at": "2026-12-18T14:32:03Z"
-    },
-    {
-      "symbols": [
         "NVDA"
       ],
       "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
@@ -1093,16 +1113,6 @@
     },
     {
       "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
-      "summary": "Microsoft has published new security guidance and indicators of compromise to help organizations defend against 'ARTEX,' an agentic AI penetration testing framework used by threat actors.",
-      "source": "fiscal.ai",
-      "url": "https://natlawreview.com/article/threat-actors-wreaking-havoc-organizations-artex",
-      "created_at": "2026-12-18T03:01:23Z"
-    },
-    {
-      "symbols": [
         "META"
       ],
       "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
@@ -1110,16 +1120,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
       "created_at": "2026-12-18T01:02:11Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "Microsoft Joins US Government Voluntary AI Safety Agreement",
-      "summary": "Microsoft has committed to the US government's voluntary AI safety framework, pledging to implement rigorous safety testing and internal controls for its AI models.",
-      "source": "fiscal.ai",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm",
-      "created_at": "2026-12-17T19:01:34Z"
     },
     {
       "symbols": [
