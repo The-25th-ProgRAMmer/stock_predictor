@@ -127,7 +127,7 @@
           "h": 670.22,
           "l": 663.36,
           "c": 669.15,
-          "v": 494662
+          "v": 496407
         }
       ],
       "signal": {
@@ -521,6 +521,12 @@
       },
       "material_news": [
         {
+          "event": "deal",
+          "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+          "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+          "created_at": "2026-12-23T03:01:28Z"
+        },
+        {
           "event": "guidance",
           "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
           "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
@@ -531,12 +537,6 @@
           "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
           "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports",
           "created_at": "2026-12-22T16:01:30Z"
-        },
-        {
-          "event": "regulatory_legal",
-          "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
-          "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925",
-          "created_at": "2026-12-22T11:31:30Z"
         }
       ]
     },
@@ -959,6 +959,16 @@
   "news": [
     {
       "symbols": [
+        "NVDA"
+      ],
+      "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+      "summary": "Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.",
+      "source": "fiscal.ai",
+      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+      "created_at": "2026-12-23T03:01:28Z"
+    },
+    {
+      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
@@ -1086,16 +1096,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/meta-platforms-faces-india-scrutiny-over-decision-to-bar-rival-ai-agents-from-whatsapp-ce7850d3de8ff727",
       "created_at": "2026-12-22T11:31:53Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
-      "summary": "The US Congress has passed legislation imposing strict export controls on advanced microchips and production equipment to countries including China, impacting major semiconductor companies like NVIDIA.",
-      "source": "fiscal.ai",
-      "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925",
-      "created_at": "2026-12-22T11:31:30Z"
     },
     {
       "symbols": [
