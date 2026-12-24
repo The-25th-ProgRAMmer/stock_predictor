@@ -525,12 +525,6 @@
           "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
           "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
           "created_at": "2026-12-23T16:01:27Z"
-        },
-        {
-          "event": "deal",
-          "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
-          "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225",
-          "created_at": "2026-12-23T11:31:45Z"
         }
       ]
     },
@@ -967,6 +961,16 @@
   "news": [
     {
       "symbols": [
+        "NVDA"
+      ],
+      "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
+      "summary": "Freedom Holding Corp. plans to purchase approximately $400 million in NVIDIA computing equipment to support its AI infrastructure projects in Kazakhstan.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html",
+      "created_at": "2026-12-24T03:01:27Z"
+    },
+    {
+      "symbols": [
         "TSLA"
       ],
       "headline": "Tesla Delivers First Cybercab to Private Customer",
@@ -1067,16 +1071,6 @@
     },
     {
       "symbols": [
-        "NVDA"
-      ],
-      "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
-      "summary": "Reports indicate that SpaceX is expected to purchase approximately $250 billion worth of NVIDIA chips in 2027.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225",
-      "created_at": "2026-12-23T11:31:45Z"
-    },
-    {
-      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
@@ -1134,16 +1128,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/news/post/1008285151/keybanc-maintains-meta-platforms-metaus-with-buy-rating-cuts-target",
       "created_at": "2026-12-22T12:31:34Z"
-    },
-    {
-      "symbols": [
-        "AAPL"
-      ],
-      "headline": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
-      "summary": "Apple has rolled out security-focused software updates for watchOS, visionOS, and tvOS devices.",
-      "source": "fiscal.ai",
-      "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/",
-      "created_at": "2026-12-22T03:01:22Z"
     }
   ]
 }
