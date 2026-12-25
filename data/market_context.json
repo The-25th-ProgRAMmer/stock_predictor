@@ -940,6 +940,16 @@
   "news": [
     {
       "symbols": [
+        "META"
+      ],
+      "headline": "Meta to Appeal Dutch Court Ruling Halting Smart Glasses Sales",
+      "summary": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands due to privacy concerns, prompting the company to announce plans to appeal the decision.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/meta-to-appeal-dutch-ban-on-smartglasses-sale-ce7959dbdb89f624",
+      "created_at": "2026-12-25T03:01:30Z"
+    },
+    {
+      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon Air Implements Volan Technology for Asset Tracking",
@@ -1006,16 +1016,6 @@
       "summary": "A Dutch court has issued an order requiring Meta Platforms to stop selling its smart glasses in the Netherlands due to privacy-related concerns.",
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22",
-      "created_at": "2026-12-24T11:32:02Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million",
-      "summary": "Meta Platforms Chief Operating Officer Javier Olivan sold 1,466 shares of the company's stock for approximately $1.06 million, according to a recent SEC filing.",
-      "source": "fiscal.ai",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/meta-platforms-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-062-850-usd-ce7959dbd98ff12d",
       "created_at": "2026-12-24T11:32:02Z"
     },
     {
