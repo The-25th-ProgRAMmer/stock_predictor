@@ -30,8 +30,8 @@
         "close_vs_sma20_pct": 2.694,
         "close_vs_sma50_pct": 0.489,
         "sma20_vs_sma50": "below",
-        "rsi14": 57.4,
-        "macd_hist": 4.7045,
+        "rsi14": 57.39,
+        "macd_hist": 4.703,
         "atr14_pct_of_close": 1.569
       },
       "last_3_days": [
@@ -100,8 +100,8 @@
         "close_vs_sma20_pct": 3.765,
         "close_vs_sma50_pct": 1.337,
         "sma20_vs_sma50": "below",
-        "rsi14": 56.83,
-        "macd_hist": 5.9837,
+        "rsi14": 56.89,
+        "macd_hist": 5.9799,
         "atr14_pct_of_close": 2.132
       },
       "last_3_days": [
@@ -144,7 +144,7 @@
           "sma20": 656.07,
           "sma50": 671.79,
           "sma50_slope_10d_pct": -2.576,
-          "rsi14": 56.8,
+          "rsi14": 56.9,
           "stretch_atr_from_sma20": 1.7,
           "relative_volume_20d": 0.52,
           "up_down_volume_ratio_20d": 1.89,
@@ -170,8 +170,8 @@
         "close_vs_sma20_pct": 0.726,
         "close_vs_sma50_pct": 0.067,
         "sma20_vs_sma50": "below",
-        "rsi14": 53.42,
-        "macd_hist": 0.4354,
+        "rsi14": 53.19,
+        "macd_hist": 0.4394,
         "atr14_pct_of_close": 1.837
       },
       "last_3_days": [
@@ -214,7 +214,7 @@
           "sma20": 343.34,
           "sma50": 345.6,
           "sma50_slope_10d_pct": -0.022,
-          "rsi14": 53.4,
+          "rsi14": 53.2,
           "stretch_atr_from_sma20": 0.39,
           "relative_volume_20d": 0.36,
           "up_down_volume_ratio_20d": 0.6,
@@ -240,8 +240,8 @@
         "close_vs_sma20_pct": 2.235,
         "close_vs_sma50_pct": -5.739,
         "sma20_vs_sma50": "below",
-        "rsi14": 49.94,
-        "macd_hist": 4.5061,
+        "rsi14": 49.72,
+        "macd_hist": 4.5129,
         "atr14_pct_of_close": 2.854
       },
       "last_3_days": [
@@ -284,7 +284,7 @@
           "sma20": 456.58,
           "sma50": 495.21,
           "sma50_slope_10d_pct": -3.251,
-          "rsi14": 49.9,
+          "rsi14": 49.7,
           "stretch_atr_from_sma20": 0.77,
           "relative_volume_20d": 0.24,
           "up_down_volume_ratio_20d": 0.61,
@@ -295,14 +295,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "regulatory_legal",
-          "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
-          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
-          "created_at": "2026-12-23T20:01:26Z"
-        }
-      ]
+      "material_news": []
     },
     "GOOGL": {
       "latest_close": 293.04,
@@ -317,8 +310,8 @@
         "close_vs_sma20_pct": 3.699,
         "close_vs_sma50_pct": 0.207,
         "sma20_vs_sma50": "below",
-        "rsi14": 56.3,
-        "macd_hist": 3.0279,
+        "rsi14": 55.98,
+        "macd_hist": 3.0327,
         "atr14_pct_of_close": 2.744
       },
       "last_3_days": [
@@ -361,7 +354,7 @@
           "sma20": 282.59,
           "sma50": 292.44,
           "sma50_slope_10d_pct": -4.506,
-          "rsi14": 56.3,
+          "rsi14": 56.0,
           "stretch_atr_from_sma20": 1.3,
           "relative_volume_20d": 0.44,
           "up_down_volume_ratio_20d": 0.97,
@@ -387,8 +380,8 @@
         "close_vs_sma20_pct": 5.633,
         "close_vs_sma50_pct": 6.433,
         "sma20_vs_sma50": "above",
-        "rsi14": 63.96,
-        "macd_hist": 2.3231,
+        "rsi14": 63.49,
+        "macd_hist": 2.3312,
         "atr14_pct_of_close": 2.198
       },
       "last_3_days": [
@@ -431,7 +424,7 @@
           "sma20": 259.65,
           "sma50": 257.7,
           "sma50_slope_10d_pct": 0.502,
-          "rsi14": 64.0,
+          "rsi14": 63.5,
           "stretch_atr_from_sma20": 2.43,
           "relative_volume_20d": 0.27,
           "up_down_volume_ratio_20d": 1.71,
@@ -457,8 +450,8 @@
         "close_vs_sma20_pct": 3.158,
         "close_vs_sma50_pct": -15.065,
         "sma20_vs_sma50": "below",
-        "rsi14": 47.26,
-        "macd_hist": 3.494,
+        "rsi14": 47.54,
+        "macd_hist": 3.4856,
         "atr14_pct_of_close": 4.942
       },
       "last_3_days": [
@@ -501,7 +494,7 @@
           "sma20": 137.51,
           "sma50": 167.01,
           "sma50_slope_10d_pct": -10.522,
-          "rsi14": 47.3,
+          "rsi14": 47.5,
           "stretch_atr_from_sma20": 0.62,
           "relative_volume_20d": 0.42,
           "up_down_volume_ratio_20d": 1.26,
@@ -527,8 +520,8 @@
         "close_vs_sma20_pct": 9.791,
         "close_vs_sma50_pct": 13.734,
         "sma20_vs_sma50": "above",
-        "rsi14": 69.05,
-        "macd_hist": 9.0071,
+        "rsi14": 68.95,
+        "macd_hist": 9.0125,
         "atr14_pct_of_close": 3.237
       },
       "last_3_days": [
@@ -571,7 +564,7 @@
           "sma20": 671.81,
           "sma50": 648.52,
           "sma50_slope_10d_pct": -0.959,
-          "rsi14": 69.1,
+          "rsi14": 69.0,
           "stretch_atr_from_sma20": 2.75,
           "relative_volume_20d": 0.29,
           "up_down_volume_ratio_20d": 1.71,
@@ -599,8 +592,8 @@
         "close_vs_sma20_pct": 2.056,
         "close_vs_sma50_pct": 2.725,
         "sma20_vs_sma50": "above",
-        "rsi14": 55.13,
-        "macd_hist": 2.6597,
+        "rsi14": 55.46,
+        "macd_hist": 2.6551,
         "atr14_pct_of_close": 4.333
       },
       "last_3_days": [
@@ -643,7 +636,7 @@
           "sma20": 385.47,
           "sma50": 382.96,
           "sma50_slope_10d_pct": 0.216,
-          "rsi14": 55.1,
+          "rsi14": 55.5,
           "stretch_atr_from_sma20": 0.46,
           "relative_volume_20d": 0.28,
           "up_down_volume_ratio_20d": 1.06,
@@ -654,14 +647,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "regulatory_legal",
-          "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
-          "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c",
-          "created_at": "2026-12-23T12:32:59Z"
-        }
-      ]
+      "material_news": []
     },
     "SMH": {
       "latest_close": 448.71,
@@ -676,8 +662,8 @@
         "close_vs_sma20_pct": 1.654,
         "close_vs_sma50_pct": -5.683,
         "sma20_vs_sma50": "below",
-        "rsi14": 48.81,
-        "macd_hist": 5.7392,
+        "rsi14": 48.99,
+        "macd_hist": 5.7237,
         "atr14_pct_of_close": 4.349
       },
       "last_3_days": [
@@ -720,7 +706,7 @@
           "sma20": 441.41,
           "sma50": 475.75,
           "sma50_slope_10d_pct": -6.497,
-          "rsi14": 48.8,
+          "rsi14": 49.0,
           "stretch_atr_from_sma20": 0.37,
           "relative_volume_20d": 0.44,
           "up_down_volume_ratio_20d": 1.18,
@@ -741,14 +727,14 @@
         "pct_1d": -2.335,
         "pct_5d": -9.666,
         "vs_sma20_pct": -11.07,
-        "rsi14": 41.6
+        "rsi14": 41.5
       },
       "VXX": {
         "close": 18.37,
         "pct_1d": -2.287,
         "pct_5d": -9.641,
         "vs_sma20_pct": -11.09,
-        "rsi14": 41.6
+        "rsi14": 41.5
       }
     },
     "metals": {
@@ -757,14 +743,14 @@
         "pct_1d": 0.338,
         "pct_5d": -1.97,
         "vs_sma20_pct": -1.54,
-        "rsi14": 42.1
+        "rsi14": 42.4
       },
       "SLV": {
         "close": 38.3,
         "pct_1d": 1.149,
         "pct_5d": -2.532,
         "vs_sma20_pct": -2.72,
-        "rsi14": 41.6
+        "rsi14": 41.9
       }
     },
     "bonds": {
@@ -773,14 +759,14 @@
         "pct_1d": -0.25,
         "pct_5d": -0.698,
         "vs_sma20_pct": -0.98,
-        "rsi14": 43.0
+        "rsi14": 42.9
       },
       "IEF": {
         "close": 90.71,
         "pct_1d": -0.022,
         "pct_5d": -0.121,
         "vs_sma20_pct": -0.16,
-        "rsi14": 48.9
+        "rsi14": 49.0
       }
     },
     "credit": {
@@ -789,14 +775,14 @@
         "pct_1d": 0.256,
         "pct_5d": 0.732,
         "vs_sma20_pct": 0.67,
-        "rsi14": 63.9
+        "rsi14": 64.1
       },
       "LQD": {
         "close": 103.04,
         "pct_1d": 0.01,
         "pct_5d": 0.068,
         "vs_sma20_pct": 0.03,
-        "rsi14": 51.4
+        "rsi14": 51.6
       }
     },
     "dollar": {
@@ -805,7 +791,7 @@
         "pct_1d": -0.235,
         "pct_5d": 0.135,
         "vs_sma20_pct": 0.76,
-        "rsi14": 65.0
+        "rsi14": 64.7
       }
     },
     "energy": {
@@ -814,7 +800,7 @@
         "pct_1d": -1.04,
         "pct_5d": 0.015,
         "vs_sma20_pct": -0.48,
-        "rsi14": 46.8
+        "rsi14": 47.0
       }
     },
     "breadth": {
@@ -823,7 +809,7 @@
         "pct_1d": 0.457,
         "pct_5d": 1.178,
         "vs_sma20_pct": 0.07,
-        "rsi14": 49.9
+        "rsi14": 50.0
       }
     },
     "semis": {
@@ -832,7 +818,7 @@
         "pct_1d": -1.204,
         "pct_5d": -5.042,
         "vs_sma20_pct": 6.13,
-        "rsi14": 52.0
+        "rsi14": 52.1
       },
       "AVGO": {
         "close": 398.42,
@@ -846,21 +832,21 @@
         "pct_1d": -0.447,
         "pct_5d": -2.492,
         "vs_sma20_pct": 0.09,
-        "rsi14": 47.3
+        "rsi14": 47.4
       },
       "MU": {
         "close": 760.75,
         "pct_1d": -1.258,
         "pct_5d": -11.75,
         "vs_sma20_pct": 2.24,
-        "rsi14": 50.0
+        "rsi14": 50.1
       },
       "INTC": {
         "close": 57.08,
         "pct_1d": -1.501,
         "pct_5d": -2.594,
         "vs_sma20_pct": -0.07,
-        "rsi14": 46.4
+        "rsi14": 46.5
       }
     }
   },
@@ -942,6 +928,36 @@
       "symbols": [
         "META"
       ],
+      "headline": "Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration",
+      "summary": "Amazon is reportedly in talks with Meta Platforms and OpenAI to explore potential integration of their AI agents into the Amazon platform, despite previous efforts to restrict third-party AI shopping tools.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/hans/news/post/1008577099",
+      "created_at": "2026-12-25T12:31:22Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "US President Signs Legislation Restricting AI Chip Exports to China",
+      "summary": "The US President has signed a new law package that imposes stricter controls on the export of high-performance artificial intelligence chips to China, directly impacting NVIDIA's operations.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887",
+      "created_at": "2026-12-25T11:31:25Z"
+    },
+    {
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "Reports Suggest Upcoming NVIDIA GeForce RTX 60 Series Launch",
+      "summary": "Industry reports and leaks indicate that NVIDIA may unveil its next-generation GeForce RTX 60 series graphics cards, based on the Rubin architecture, at CES in January 2027.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1008569046/a-surge-of-leaks-surrounding-nvidia-s-new-rtx-60",
+      "created_at": "2026-12-25T11:31:25Z"
+    },
+    {
+      "symbols": [
+        "META"
+      ],
       "headline": "Meta to Appeal Dutch Court Ruling Halting Smart Glasses Sales",
       "summary": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands due to privacy concerns, prompting the company to announce plans to appeal the decision.",
       "source": "fiscal.ai",
@@ -990,36 +1006,6 @@
     },
     {
       "symbols": [
-        "NVDA"
-      ],
-      "headline": "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
-      "summary": "Investigations have identified numerous contracts signed by Chinese firms for NVIDIA chips that are subject to U.S. export restrictions.",
-      "source": "fiscal.ai",
-      "url": "https://www.kucoin.com/es/news/flash/chinese-firms-signed-512m-deals-for-banned-nvidia-chips-report-reveals",
-      "created_at": "2026-12-24T14:31:39Z"
-    },
-    {
-      "symbols": [
-        "NVDA"
-      ],
-      "headline": "Tigress Financial Partners Adjusts NVIDIA Price Target",
-      "summary": "Analyst Ivan Feinseth of Tigress Financial Partners lowered the price target for NVIDIA Corporation from $425 to $360.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1008511824/mp-materials-nvidia-strategy-and-other-stocks-that-explain-today",
-      "created_at": "2026-12-24T13:01:38Z"
-    },
-    {
-      "symbols": [
-        "META"
-      ],
-      "headline": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
-      "summary": "A Dutch court has issued an order requiring Meta Platforms to stop selling its smart glasses in the Netherlands due to privacy-related concerns.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22",
-      "created_at": "2026-12-24T11:32:02Z"
-    },
-    {
-      "symbols": [
         "AMZN"
       ],
       "headline": "Amazon Declines to Release Film About OpenAI Amid Growing Business Ties",
@@ -1027,46 +1013,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325",
       "created_at": "2026-12-24T11:31:52Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Delivers First Cybercab to Private Customer",
-      "summary": "Tesla has completed the first delivery of its Cybercab autonomous vehicle to a private individual.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time",
-      "created_at": "2026-12-23T21:31:40Z"
-    },
-    {
-      "symbols": [
-        "MSFT"
-      ],
-      "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
-      "summary": "The UK Competition and Markets Authority (CMA) is currently investigating whether Microsoft should be designated as having strategic market status (SMS) regarding its business software ecosystem.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
-      "created_at": "2026-12-23T20:01:26Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Launches FSD (Supervised) in Germany",
-      "summary": "Tesla has officially begun the rollout of its FSD (Supervised) system, marketed as Tesla Assisted Driving, to customers in Germany.",
-      "source": "fiscal.ai",
-      "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country",
-      "created_at": "2026-12-23T16:01:28Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
-      "summary": "Tesla is facing a new lawsuit regarding a fatal 2025 vehicle crash in Illinois, with allegations centered on the performance of its driver-assistance technology.",
-      "source": "fiscal.ai",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c",
-      "created_at": "2026-12-23T12:32:59Z"
     }
   ]
 }
