@@ -4,16 +4,19 @@ DAILY REVIEW - 2026-12-24
 
 OCTOBER GOAL:
   Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
-  Equity 2026-12-26: $97,840.02  (-2.16%, -43% of the way)
-  Peak $99,999.88, now -2.16% from peak
-  Goal window closed $7,159.98 short.
+  Equity 2026-12-29: $97,764.76  (-2.24%, -45% of the way)
+  Peak $99,999.88, now -2.24% from peak
+  Goal window closed $7,235.24 short.
 
 TRADES CLOSED:
-  Since 2026-12-24: no closed trades yet
-  October to date: 32 closed, 11 profitable / 21 not (34% win rate), net $-2,052.17
+  Since 2026-12-24: 1 closed, 0 profitable / 1 not (0% win rate), net $-169.91
+    avg loss $-169.91
+    profit factor 0.00 (gross wins / gross losses; above 1.0 makes money)
+    2026-12-28  AAPL   short stop      held 4s  $  -169.91 (-1.79%)
+  October to date: 33 closed, 11 profitable / 22 not (33% win rate), net $-2,222.08
     avg win  $+163.18
-    avg loss $-183.20
-    profit factor 0.47 (gross wins / gross losses; above 1.0 makes money)
+    avg loss $-182.59
+    profit factor 0.45 (gross wins / gross losses; above 1.0 makes money)
     2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
     2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
     2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
@@ -46,6 +49,7 @@ TRADES CLOSED:
     2026-12-18  MSFT   short stop      held 1s  $  -206.72 (-3.96%)
     2026-12-21  META   long  target    held 5s  $  +126.57 (+6.15%)
     2026-12-23  SPY    short stop      held 3s  $   -94.28 (-2.64%)
+    2026-12-28  AAPL   short stop      held 4s  $  -169.91 (-1.79%)
 
 PREDICTIONS:
 Predictions graded today: 10
