@@ -57,7 +57,7 @@
           "h": 738.63,
           "l": 734.55,
           "c": 736.21,
-          "v": 782653
+          "v": 782666
         }
       ],
       "signal": {
@@ -638,7 +638,7 @@
           "h": 389.57,
           "l": 383.04,
           "c": 384.1,
-          "v": 230797
+          "v": 231167
         }
       ],
       "signal": {
@@ -711,11 +711,11 @@
         },
         {
           "t": "2026-12-29",
-          "o": 447.55,
+          "o": 447.81,
           "h": 450.58,
           "l": 442.57,
           "c": 444.2,
-          "v": 163662
+          "v": 163829
         }
       ],
       "signal": {
@@ -952,6 +952,16 @@
   "news": [
     {
       "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
+      "summary": "Barron's has identified Microsoft as a key addition to its 'Forgotten Forty' list, highlighting the company's strong financial position among major technology firms.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1008733779/microsoft-joins-the-forgotten-forty-and-what-else-to-buy",
+      "created_at": "2026-12-30T03:01:18Z"
+    },
+    {
+      "symbols": [
         "AAPL"
       ],
       "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
@@ -1099,16 +1109,6 @@
       "source": "fiscal.ai",
       "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
       "created_at": "2026-12-28T11:31:55Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel",
-      "summary": "Tesla is set to develop a new 12-seater electric van specifically designed for The Boring Company's upcoming airport tunnel project in Southern California.",
-      "source": "fiscal.ai",
-      "url": "https://mashable.com/article/tesla-boring-company-electric-van/?europe=true&utm_source=feedly&utm_medium=webfeeds",
-      "created_at": "2026-12-28T02:01:45Z"
     }
   ]
 }
