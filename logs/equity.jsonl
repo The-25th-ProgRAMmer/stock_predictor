@@ -303,3 +303,4 @@
 {"date": "2026-12-30", "taken_at": "2026-12-30T20:27:17.934262+00:00", "equity": 97592.77, "last_equity": 97730.89, "cash": 87215.26, "long_market_value": 14093.08, "short_market_value": -3715.57}
 {"date": "2026-12-30", "taken_at": "2026-12-30T20:53:10.618628+00:00", "equity": 97606.94, "last_equity": 97730.89, "cash": 87215.26, "long_market_value": 14121.8, "short_market_value": -3730.12}
 {"date": "2026-12-31", "taken_at": "2026-12-31T00:34:01.212783+00:00", "equity": 97613.57, "last_equity": 97730.89, "cash": 87215.26, "long_market_value": 14119.62, "short_market_value": -3721.31}
+{"date": "2026-12-31", "taken_at": "2026-12-31T01:10:29.334478+00:00", "equity": 97608.98, "last_equity": 97730.89, "cash": 87215.26, "long_market_value": 14119.04, "short_market_value": -3725.32}
