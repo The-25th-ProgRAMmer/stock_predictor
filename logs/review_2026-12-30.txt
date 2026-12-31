@@ -1,0 +1,101 @@
+==============================================================================
+DAILY REVIEW - 2026-12-30
+==============================================================================
+
+OCTOBER GOAL:
+  Goal: $100,000 -> $105,000 (+5.0%) by 2026-10-30
+  Equity 2026-12-31: $97,608.98  (-2.39%, -48% of the way)
+  Peak $99,999.88, now -2.39% from peak
+  Goal window closed $7,391.02 short.
+
+TRADES CLOSED:
+  Since 2026-12-30: no closed trades yet
+  October to date: 33 closed, 11 profitable / 22 not (33% win rate), net $-2,222.08
+    avg win  $+163.18
+    avg loss $-182.59
+    profit factor 0.45 (gross wins / gross losses; above 1.0 makes money)
+    2026-10-07  QQQ    long  stop      held 1s  $  -206.99 (-1.43%)
+    2026-10-08  SMH    long  stop      held 2s  $  -243.40 (-3.81%)
+    2026-10-08  NVDA   long  stop      held 2s  $  -204.41 (-3.67%)
+    2026-10-08  SPY    long  stop      held 2s  $  -204.64 (-1.01%)
+    2026-10-08  MSFT   long  stop      held 2s  $  -205.70 (-2.41%)
+    2026-10-09  AMZN   short stop      held 3s  $  -101.97 (-2.35%)
+    2026-10-14  TSLA   long  stop      held 6s  $  -200.33 (-4.05%)
+    2026-10-16  META   long  stop      held 8s  $  -195.30 (-4.40%)
+    2026-10-19  AMZN   short stop      held 0s  $  -208.08 (-2.39%)
+    2026-10-21  SMH    short stop      held 1s  $  -190.55 (-3.20%)
+    2026-10-22  NVDA   short target    held 1s  $  +206.40 (+2.60%)
+    2026-10-30  NVDA   short target    held 3s  $  +155.68 (+4.46%)
+    2026-12-11  AAPL   long  stop      held 2s  $  -180.82 (-2.16%)
+    2026-12-11  GOOGL  short target    held 2s  $   +89.95 (+4.59%)
+    2026-12-11  MSFT   short target    held 2s  $   +84.07 (+3.69%)
+    2026-12-11  META   long  target    held 2s  $   +86.19 (+4.45%)
+    2026-12-14  SPY    short target    held 3s  $  +101.20 (+2.35%)
+    2026-12-15  TSLA   short stop      held 4s  $   -77.88 (-5.52%)
+    2026-12-15  NVDA   short target    held 4s  $  +198.96 (+8.94%)
+    2026-12-16  GOOGL  short target    held 2s  $  +210.44 (+4.07%)
+    2026-12-16  AAPL   short immediate held 2s  $  +336.17 (+4.14%)
+    2026-12-16  MSFT   short target    held 2s  $  +199.36 (+4.14%)
+    2026-12-17  SPY    short stop      held 1s  $  -209.88 (-2.53%)
+    2026-12-17  NVDA   short stop      held 1s  $  -210.72 (-9.53%)
+    2026-12-17  SMH    short stop      held 6s  $  -202.12 (-7.90%)
+    2026-12-18  AMZN   short stop      held 5s  $   -92.23 (-4.04%)
+    2026-12-18  AAPL   short stop      held 1s  $  -202.86 (-2.39%)
+    2026-12-18  QQQ    short stop      held 7s  $  -200.64 (-3.87%)
+    2026-12-18  GOOGL  short stop      held 1s  $  -207.64 (-4.02%)
+    2026-12-18  MSFT   short stop      held 1s  $  -206.72 (-3.96%)
+    2026-12-21  META   long  target    held 5s  $  +126.57 (+6.15%)
+    2026-12-23  SPY    short stop      held 3s  $   -94.28 (-2.64%)
+    2026-12-28  AAPL   short stop      held 4s  $  -169.91 (-1.79%)
+
+PREDICTIONS:
+Predictions graded today: 10
+Correct: 5/10 = 50%
+Baseline 'always up': 20%
+Your edge vs always_up: +30%
+
+CORRECT (5):
+  AAPL   called down@50%  -> down (-1.07%)
+    Close 343.42 is above SMA20 (342.14) but below SMA50 (345.65), net -1/3 trend vo
+  GOOGL  called down@50%  -> down (-1.30%)
+    Close 285.50 is above SMA20 (282.91) but below SMA50 (290.16, -1.6%), net -1/3 t
+  NVDA   called down@50%  -> down (-2.51%)
+    Close 140.12 is above SMA20 (136.48) but far below SMA50 (164.04, -14.6%), net -
+  SMH    called down@50%  -> down (-1.50%)
+    Close 444.20 is above SMA20 (441.82) but well below SMA50 (471.58, -5.8%), net -
+  TSLA   called up  @52%  -> up   (+0.86%)
+    Close 384.10 is above both SMA20 (383.27) and SMA50 (384.02), net +1/3 trend vot
+
+WRONG (5):
+  AMZN   called up  @52%  -> down (-0.84%)
+    Signals: close>SMA20, close>SMA50, SMA20>SMA50
+    Close 274.01 is above both SMA20 (261.44) and SMA50 (258.57), net +3/3 trend vot
+  META   called up  @52%  -> down (-2.29%)
+    Signals: close>SMA20, close>SMA50, SMA20>SMA50
+    Close 722.10 is above both SMA20 (681.28) and SMA50 (648.64), net +3/3 trend vot
+  MSFT   called down@50%  -> up   (+0.08%)
+    Signals: close>SMA20, close<SMA50, SMA20<SMA50
+    Close 461.80 is above SMA20 (453.92) but well below SMA50 (492.39, -6.2%), net -
+  QQQ    called up  @52%  -> down (-0.77%)
+    Signals: close>SMA20, close>SMA50, SMA20<SMA50
+    Close 674.69 sits above both SMA20 (658.41) and SMA50 (670.14), net +1/3 trend v
+  SPY    called up  @52%  -> down (-0.90%)
+    Signals: close>SMA20, close>SMA50, SMA20<SMA50
+    Close 736.21 sits above both SMA20 (721.60) and SMA50 (735.37), net +1/3 trend v
+
+WHAT WENT WELL:
+  Most reliable signals today:
+    - close>SMA20: 5/5 correct predictions
+    - SMA20<SMA50: 5/5 correct predictions
+    - close<SMA50: 4/5 correct predictions
+
+WHAT WENT WRONG:
+  Signals that led to misses:
+    - close>SMA20: 5/5 wrong predictions
+    - close>SMA50: 4/5 wrong predictions
+    - OBV rising 10d: 4/5 wrong predictions
+  Biggest magnitude misses:
+    - SPY: called up, actual down (-0.90%)
+    - META: called up, actual down (-2.29%)
+
+==============================================================================
