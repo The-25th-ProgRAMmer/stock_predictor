@@ -30,8 +30,8 @@
         "close_vs_sma20_pct": 0.347,
         "close_vs_sma50_pct": -1.464,
         "sma20_vs_sma50": "below",
-        "rsi14": 47.99,
-        "macd_hist": 2.6697,
+        "rsi14": 47.97,
+        "macd_hist": 2.6672,
         "atr14_pct_of_close": 1.398
       },
       "last_3_days": [
@@ -100,8 +100,8 @@
         "close_vs_sma20_pct": 0.624,
         "close_vs_sma50_pct": -0.855,
         "sma20_vs_sma50": "below",
-        "rsi14": 49.19,
-        "macd_hist": 2.6491,
+        "rsi14": 49.16,
+        "macd_hist": 2.6503,
         "atr14_pct_of_close": 1.97
       },
       "last_3_days": [
@@ -170,8 +170,8 @@
         "close_vs_sma20_pct": -1.148,
         "close_vs_sma50_pct": -2.486,
         "sma20_vs_sma50": "below",
-        "rsi14": 43.44,
-        "macd_hist": 0.2736,
+        "rsi14": 43.6,
+        "macd_hist": 0.2666,
         "atr14_pct_of_close": 1.645
       },
       "last_3_days": [
@@ -214,7 +214,7 @@
           "sma20": 340.86,
           "sma50": 345.54,
           "sma50_slope_10d_pct": -0.012,
-          "rsi14": 43.4,
+          "rsi14": 43.6,
           "stretch_atr_from_sma20": -0.71,
           "relative_volume_20d": 0.62,
           "up_down_volume_ratio_20d": 0.59,
@@ -240,8 +240,8 @@
         "close_vs_sma20_pct": 1.124,
         "close_vs_sma50_pct": -6.564,
         "sma20_vs_sma50": "below",
-        "rsi14": 45.12,
-        "macd_hist": 4.1721,
+        "rsi14": 45.2,
+        "macd_hist": 4.1631,
         "atr14_pct_of_close": 2.215
       },
       "last_3_days": [
@@ -284,7 +284,7 @@
           "sma20": 452.3,
           "sma50": 489.51,
           "sma50_slope_10d_pct": -2.967,
-          "rsi14": 45.1,
+          "rsi14": 45.2,
           "stretch_atr_from_sma20": 0.5,
           "relative_volume_20d": 0.43,
           "up_down_volume_ratio_20d": 0.63,
@@ -310,8 +310,8 @@
         "close_vs_sma20_pct": -0.243,
         "close_vs_sma50_pct": -2.416,
         "sma20_vs_sma50": "below",
-        "rsi14": 46.36,
-        "macd_hist": 1.2518,
+        "rsi14": 46.46,
+        "macd_hist": 1.2486,
         "atr14_pct_of_close": 2.603
       },
       "last_3_days": [
@@ -354,7 +354,7 @@
           "sma20": 281.47,
           "sma50": 287.74,
           "sma50_slope_10d_pct": -4.088,
-          "rsi14": 46.4,
+          "rsi14": 46.5,
           "stretch_atr_from_sma20": -0.09,
           "relative_volume_20d": 0.5,
           "up_down_volume_ratio_20d": 0.52,
@@ -380,8 +380,8 @@
         "close_vs_sma20_pct": 2.995,
         "close_vs_sma50_pct": 4.336,
         "sma20_vs_sma50": "above",
-        "rsi14": 58.05,
-        "macd_hist": 1.2363,
+        "rsi14": 58.01,
+        "macd_hist": 1.2359,
         "atr14_pct_of_close": 1.945
       },
       "last_3_days": [
@@ -450,8 +450,8 @@
         "close_vs_sma20_pct": 0.102,
         "close_vs_sma50_pct": -16.191,
         "sma20_vs_sma50": "below",
-        "rsi14": 42.56,
-        "macd_hist": 2.5022,
+        "rsi14": 42.41,
+        "macd_hist": 2.5036,
         "atr14_pct_of_close": 4.492
       },
       "last_3_days": [
@@ -494,7 +494,7 @@
           "sma20": 134.63,
           "sma50": 160.81,
           "sma50_slope_10d_pct": -9.497,
-          "rsi14": 42.6,
+          "rsi14": 42.4,
           "stretch_atr_from_sma20": 0.02,
           "relative_volume_20d": 0.5,
           "up_down_volume_ratio_20d": 0.9,
@@ -533,8 +533,8 @@
         "close_vs_sma20_pct": 2.434,
         "close_vs_sma50_pct": 8.464,
         "sma20_vs_sma50": "above",
-        "rsi14": 56.58,
-        "macd_hist": 0.8336,
+        "rsi14": 56.49,
+        "macd_hist": 0.8388,
         "atr14_pct_of_close": 2.94
       },
       "last_3_days": [
@@ -577,7 +577,7 @@
           "sma20": 687.07,
           "sma50": 648.87,
           "sma50_slope_10d_pct": -0.14,
-          "rsi14": 56.6,
+          "rsi14": 56.5,
           "stretch_atr_from_sma20": 0.81,
           "relative_volume_20d": 0.62,
           "up_down_volume_ratio_20d": 1.11,
@@ -603,8 +603,8 @@
         "close_vs_sma20_pct": 2.711,
         "close_vs_sma50_pct": 1.359,
         "sma20_vs_sma50": "below",
-        "rsi14": 53.13,
-        "macd_hist": 1.4383,
+        "rsi14": 53.78,
+        "macd_hist": 1.4192,
         "atr14_pct_of_close": 3.196
       },
       "last_3_days": [
@@ -647,7 +647,7 @@
           "sma20": 379.67,
           "sma50": 384.73,
           "sma50_slope_10d_pct": 0.906,
-          "rsi14": 53.1,
+          "rsi14": 53.8,
           "stretch_atr_from_sma20": 0.83,
           "relative_volume_20d": 0.64,
           "up_down_volume_ratio_20d": 0.82,
@@ -658,14 +658,7 @@
         },
         "notes": []
       },
-      "material_news": [
-        {
-          "event": "corporate",
-          "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
-          "url": "https://www.nottesla.com/reported-cybercab-order-deal-bars-resale-without-written-approval/",
-          "created_at": "2026-12-31T20:01:35Z"
-        }
-      ]
+      "material_news": []
     },
     "SMH": {
       "latest_close": 431.26,
@@ -680,8 +673,8 @@
         "close_vs_sma20_pct": -1.828,
         "close_vs_sma50_pct": -7.679,
         "sma20_vs_sma50": "below",
-        "rsi14": 44.49,
-        "macd_hist": 2.0309,
+        "rsi14": 44.41,
+        "macd_hist": 2.0431,
         "atr14_pct_of_close": 3.99
       },
       "last_3_days": [
@@ -724,7 +717,7 @@
           "sma20": 439.29,
           "sma50": 467.13,
           "sma50_slope_10d_pct": -5.061,
-          "rsi14": 44.5,
+          "rsi14": 44.4,
           "stretch_atr_from_sma20": -0.47,
           "relative_volume_20d": 0.62,
           "up_down_volume_ratio_20d": 0.83,
@@ -761,7 +754,7 @@
         "pct_1d": 1.446,
         "pct_5d": -1.34,
         "vs_sma20_pct": -2.75,
-        "rsi14": 40.6
+        "rsi14": 40.5
       },
       "SLV": {
         "close": 38.03,
@@ -809,7 +802,7 @@
         "pct_1d": 0.484,
         "pct_5d": 1.227,
         "vs_sma20_pct": 1.69,
-        "rsi14": 75.3
+        "rsi14": 75.1
       }
     },
     "energy": {
@@ -818,7 +811,7 @@
         "pct_1d": 4.499,
         "pct_5d": -0.906,
         "vs_sma20_pct": 0.71,
-        "rsi14": 48.6
+        "rsi14": 48.8
       }
     },
     "breadth": {
@@ -827,7 +820,7 @@
         "pct_1d": -0.979,
         "pct_5d": -2.601,
         "vs_sma20_pct": -2.26,
-        "rsi14": 39.2
+        "rsi14": 39.1
       }
     },
     "semis": {
@@ -843,28 +836,28 @@
         "pct_1d": -1.802,
         "pct_5d": -3.151,
         "vs_sma20_pct": 6.4,
-        "rsi14": 59.3
+        "rsi14": 59.4
       },
       "TSM": {
         "close": 339.31,
         "pct_1d": -0.686,
         "pct_5d": -2.993,
         "vs_sma20_pct": -1.16,
-        "rsi14": 44.2
+        "rsi14": 44.1
       },
       "MU": {
         "close": 680.49,
         "pct_1d": -2.53,
         "pct_5d": -11.658,
         "vs_sma20_pct": -8.83,
-        "rsi14": 41.8
+        "rsi14": 41.5
       },
       "INTC": {
         "close": 55.52,
         "pct_1d": -1.804,
         "pct_5d": -4.193,
         "vs_sma20_pct": -1.84,
-        "rsi14": 44.3
+        "rsi14": 44.6
       }
     }
   },
@@ -944,6 +937,46 @@
   "news": [
     {
       "symbols": [
+        "AMZN"
+      ],
+      "headline": "ARK Invest Reduces Holdings in Amazon",
+      "summary": "ARK Invest's funds, specifically ARKK and ARKW, sold a combined 25,869 shares of Amazon as part of a year-end 2026 portfolio rebalancing.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase",
+      "created_at": "2027-01-02T01:01:21Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla Unveils Optimus Gen 3 Humanoid Robot Videos",
+      "summary": "Tesla released two videos showcasing its third-generation humanoid robot, Optimus, demonstrating tasks including a soccer match.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1009003511/tesla-s-optimus-gen-3-is-finally-here-why-it",
+      "created_at": "2027-01-02T00:01:25Z"
+    },
+    {
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "SpaceXSI Launches Grok 5 Beta AI Model",
+      "summary": "SpaceXSI has launched the beta version of its Grok 5 AI model, which reportedly outperforms other models on engineering benchmarks developed using data from Tesla and SpaceX.",
+      "source": "fiscal.ai",
+      "url": "https://htsyndication.com/mint/article/spacexsi-launches-grok-5-beta%3A-elon-musk-claims-ai-model-beats-claude-opus-5.6-in-tesla-and-spacex-engineering-tests/107586237",
+      "created_at": "2027-01-01T12:31:37Z"
+    },
+    {
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "New E-commerce Consumer Protection Rules Take Effect in India",
+      "summary": "As of January 1, 2027, new government regulations under the Consumer Protection (E-commerce) Amendment Rules, 2026, have been implemented in India, requiring e-commerce platforms like Amazon to provide accurate pricing and discount information to cus",
+      "source": "fiscal.ai",
+      "url": "https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979",
+      "created_at": "2027-01-01T11:31:29Z"
+    },
+    {
+      "symbols": [
         "MSFT"
       ],
       "headline": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
@@ -1014,26 +1047,6 @@
     },
     {
       "symbols": [
-        "TSLA"
-      ],
-      "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
-      "summary": "Tesla's order agreement for the $29,990 Cybercab restricts owners from reselling or placing liens on the vehicle without written consent and grants Tesla buyback rights.",
-      "source": "fiscal.ai",
-      "url": "https://www.nottesla.com/reported-cybercab-order-deal-bars-resale-without-written-approval/",
-      "created_at": "2026-12-31T20:01:35Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Amazon Schedules Next Project Kuiper Mission for January 7",
-      "summary": "Amazon has announced that its next Project Kuiper 'Leo' mission is scheduled to launch on January 7, 2027.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/amazon-says-next-leo-mission-to-launch-jan-7-ce7959d9da8cff23",
-      "created_at": "2026-12-31T19:01:59Z"
-    },
-    {
-      "symbols": [
         "META"
       ],
       "headline": "Federal Judge Denies Meta's Bid to Block California Child Safety Law",
@@ -1061,16 +1074,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/meta-platforms-insider-sold-shares-worth-1-063-979-according-to-a-recent-sec-filing-ce7959d9d88ef72d",
       "created_at": "2026-12-31T13:02:21Z"
-    },
-    {
-      "symbols": [
-        "TSLA"
-      ],
-      "headline": "Baird Analysts Outline 2027 Catalysts for Tesla",
-      "summary": "Baird analysts highlighted several key milestones for Tesla in 2027, including the expansion of robotaxi services and the ramp-up of Optimus robot manufacturing.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1008940717/auto-transport-roundup-market-talk",
-      "created_at": "2026-12-31T13:01:32Z"
     },
     {
       "symbols": [
@@ -1111,16 +1114,6 @@
       "source": "fiscal.ai",
       "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623",
       "created_at": "2026-12-31T11:31:42Z"
-    },
-    {
-      "symbols": [
-        "AMZN"
-      ],
-      "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
-      "summary": "Quantum X Labs successfully completed an end-to-end encryption experiment on a quantum processor accessed through Amazon's cloud-based quantum computing service, Amazon Braket.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
-      "created_at": "2026-12-30T20:01:23Z"
     }
   ]
 }
